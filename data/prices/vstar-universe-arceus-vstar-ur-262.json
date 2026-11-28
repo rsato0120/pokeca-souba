@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-arceus-vstar-ur-262",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 13000,
+      "high": 18000,
+      "avg": 15325,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 66,
+      "ask_low": 15000,
+      "ask_mid": 16000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 27157,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 13000,
       "high": 18000,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 34039
-    },
-    {
-      "date": "2026-08-29",
-      "low": 16705,
-      "high": 20417,
-      "avg": 18561,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 77,
-      "ask_low": 17000,
-      "ask_mid": 17000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 33403
     }
   ],
   "sales_by_day": {
@@ -1397,7 +1398,8 @@
     "2026-11-19": 1,
     "2026-11-23": 1,
     "2026-11-24": 2,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-11-28": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 5,
@@ -1425,7 +1427,6 @@
     "2026-08-04": 1,
     "2026-08-02": 1,
     "2026-07-31": 10,
-    "2026-07-30": 1,
     "2026-08-28": 2,
     "2026-09-02": 7,
     "2026-09-01": 4,
@@ -1518,7 +1519,7 @@
     "2026-11-28": 2,
     "2026-11-27": 2
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 33656,
@@ -1531,7 +1532,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 8,
-    "updated_at": "2026-08-27"
+    "records": 9,
+    "updated_at": "2026-08-29"
   }
 }

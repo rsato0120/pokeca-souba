@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-charizard-v-sar-211",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 4000,
+      "high": 5800,
+      "avg": 4934,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 169,
+      "ask_low": 3800,
+      "ask_mid": 4000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 16217,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 4000,
       "high": 5800,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 19440
-    },
-    {
-      "date": "2026-08-29",
-      "low": 5882,
-      "high": 7189,
-      "avg": 6535,
-      "source": "snkrdunk",
-      "sample_count": 15,
-      "on_sale": 174,
-      "ask_low": 3500,
-      "ask_mid": 5300,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 19440
     }
   ],
   "sales_by_day": {
@@ -1502,7 +1503,7 @@
     "2026-11-28": 2,
     "2026-11-27": 4
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 23212,
@@ -1510,12 +1511,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 19475,
-      "date": "2026-08-27",
+      "value": 19440,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 8,
-    "updated_at": "2026-08-27"
+    "records": 9,
+    "updated_at": "2026-08-29"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-lucario-vstar-sar-226",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 3000,
+      "high": 3600,
+      "avg": 3233,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 193,
+      "ask_low": 2500,
+      "ask_mid": 2700,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 9031,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 3200,
       "high": 3600,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 13716
-    },
-    {
-      "date": "2026-08-29",
-      "low": 4901,
-      "high": 5991,
-      "avg": 5446,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 165,
-      "ask_low": 3990,
-      "ask_mid": 4000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13716
     }
   ],
   "sales_by_day": {
@@ -1404,7 +1405,6 @@
     "2026-08-02": 1,
     "2026-08-01": 6,
     "2026-07-31": 1,
-    "2026-07-30": 1,
     "2026-09-02": 4,
     "2026-09-01": 5,
     "2026-09-03": 11,
@@ -1487,9 +1487,9 @@
     "2026-11-25": 4,
     "2026-11-26": 5,
     "2026-11-27": 13,
-    "2026-11-28": 2
+    "2026-11-28": 21
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 19249,
@@ -1497,12 +1497,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 13739,
-      "date": "2026-08-27",
+      "value": 13716,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 8,
-    "updated_at": "2026-08-27"
+    "records": 9,
+    "updated_at": "2026-08-29"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-saanaito-ex-ma",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 1000,
+      "high": 1014,
+      "avg": 1014,
+      "source": "snkrdunk",
+      "sample_count": 7,
+      "on_sale": 142,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4507,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 1000,
       "high": 1014,
@@ -1327,22 +1342,6 @@
       "ask_source": "mercari",
       "on_sale_source": "snkrdunk",
       "psa10": 4360
-    },
-    {
-      "date": "2026-08-29",
-      "low": 500,
-      "high": 600,
-      "avg": 592,
-      "source": "mercari",
-      "sample_count": 41,
-      "sold_total": 3774,
-      "oldest_sale_days": 14,
-      "on_sale": 160,
-      "ask_low": 699,
-      "ask_mid": 900,
-      "ask_source": "mercari",
-      "on_sale_source": "snkrdunk",
-      "psa10": 4445
     }
   ],
   "sales_by_day": {
@@ -1405,7 +1404,6 @@
     "2026-08-02": 7,
     "2026-08-01": 11,
     "2026-07-31": 1,
-    "2026-07-30": 5,
     "2026-09-02": 9,
     "2026-09-01": 12,
     "2026-08-31": 13,
@@ -1496,9 +1494,9 @@
     "2026-11-25": 22,
     "2026-11-26": 17,
     "2026-11-27": 25,
-    "2026-11-28": 1
+    "2026-11-28": 30
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 13344,
@@ -1506,12 +1504,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 4777,
-      "date": "2026-08-27",
+      "value": 4445,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 34,
-    "updated_at": "2026-08-27"
+    "records": 35,
+    "updated_at": "2026-08-29"
   }
 }

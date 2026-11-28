@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-meowth-ex-sar",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 6800,
+      "high": 7100,
+      "avg": 6873,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 217,
+      "ask_low": 6500,
+      "ask_mid": 6700,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 11119,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 6500,
       "high": 7100,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 21045
-    },
-    {
-      "date": "2026-08-29",
-      "low": 9183,
-      "high": 11223,
-      "avg": 10203,
-      "source": "snkrdunk",
-      "sample_count": 24,
-      "on_sale": 178,
-      "ask_low": 8990,
-      "ask_mid": 9045,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16734
     }
   ],
   "sales_by_day": {
@@ -1436,7 +1437,6 @@
     "2026-08-02": 2,
     "2026-08-01": 19,
     "2026-07-31": 8,
-    "2026-07-30": 6,
     "2026-09-02": 20,
     "2026-09-01": 12,
     "2026-08-31": 28,
@@ -1527,9 +1527,9 @@
     "2026-11-25": 3,
     "2026-11-26": 6,
     "2026-11-27": 9,
-    "2026-11-28": 1
+    "2026-11-28": 5
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 33499,
@@ -1542,7 +1542,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 64,
-    "updated_at": "2026-08-27"
+    "records": 65,
+    "updated_at": "2026-08-29"
   }
 }

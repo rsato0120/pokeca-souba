@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-airisu-no-toushi-sar",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 1599,
+      "high": 2000,
+      "avg": 1712,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 143,
+      "ask_low": 1400,
+      "ask_mid": 1500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6651,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 1650,
       "high": 2000,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 10371
-    },
-    {
-      "date": "2026-08-29",
-      "low": 1755,
-      "high": 2145,
-      "avg": 1950,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 129,
-      "ask_low": 1280,
-      "ask_mid": 1390,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 10371
     }
   ],
   "sales_by_day": {
@@ -1374,7 +1375,8 @@
     "2026-11-22": 2,
     "2026-11-23": 2,
     "2026-11-25": 1,
-    "2026-11-26": 1
+    "2026-11-26": 1,
+    "2026-11-29": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 1,
@@ -1473,9 +1475,10 @@
     "2026-11-23": 19,
     "2026-11-24": 2,
     "2026-11-26": 2,
-    "2026-11-27": 4
+    "2026-11-27": 4,
+    "2026-11-28": 1
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 16475,
@@ -1483,12 +1486,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 10571,
-      "date": "2026-08-26",
+      "value": 10371,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 62,
-    "updated_at": "2026-08-27"
+    "records": 63,
+    "updated_at": "2026-08-29"
   }
 }

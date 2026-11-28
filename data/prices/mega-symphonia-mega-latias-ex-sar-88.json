@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-mega-latias-ex-sar-88",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 2000,
+      "high": 2500,
+      "avg": 2304,
+      "source": "snkrdunk",
+      "sample_count": 27,
+      "on_sale": 140,
+      "ask_low": 2300,
+      "ask_mid": 3500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 9443,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 2000,
       "high": 2500,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 11612
-    },
-    {
-      "date": "2026-08-29",
-      "low": 3318,
-      "high": 4056,
-      "avg": 3687,
-      "source": "snkrdunk",
-      "sample_count": 26,
-      "on_sale": 117,
-      "ask_low": 3000,
-      "ask_mid": 3490,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11652
     }
   ],
   "sales_by_day": {
@@ -1445,7 +1446,6 @@
     "2026-08-02": 2,
     "2026-08-01": 4,
     "2026-07-31": 12,
-    "2026-07-30": 2,
     "2026-09-03": 7,
     "2026-09-02": 7,
     "2026-09-01": 2,
@@ -1528,9 +1528,10 @@
     "2026-11-24": 3,
     "2026-11-26": 5,
     "2026-11-25": 2,
-    "2026-11-27": 4
+    "2026-11-27": 4,
+    "2026-11-28": 2
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 17232,
@@ -1538,12 +1539,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 11920,
-      "date": "2026-08-27",
+      "value": 11652,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 13,
-    "updated_at": "2026-08-27"
+    "records": 14,
+    "updated_at": "2026-08-29"
   }
 }

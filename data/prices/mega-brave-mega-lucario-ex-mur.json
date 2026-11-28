@@ -2,6 +2,21 @@
   "card_id": "mega-brave-mega-lucario-ex-mur",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 25980,
+      "high": 39999,
+      "avg": 33807,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 100,
+      "ask_low": 27000,
+      "ask_mid": 30000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 125302,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 25980,
       "high": 39999,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 143315
-    },
-    {
-      "date": "2026-08-29",
-      "low": 47040,
-      "high": 57494,
-      "avg": 52267,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 91,
-      "ask_low": 30000,
-      "ask_mid": 33000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 143065
     }
   ],
   "sales_by_day": {
@@ -1428,7 +1429,7 @@
     "2026-11-25": 3,
     "2026-11-26": 2,
     "2026-11-27": 3,
-    "2026-11-28": 1
+    "2026-11-28": 3
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
@@ -1454,7 +1455,6 @@
     "2026-08-02": 9,
     "2026-08-01": 3,
     "2026-07-31": 6,
-    "2026-07-30": 5,
     "2026-09-02": 1,
     "2026-08-31": 2,
     "2026-08-30": 2,
@@ -1533,11 +1533,11 @@
     "2026-11-26": 3,
     "2026-11-28": 1
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
-      "value": 142353,
-      "date": "2026-06-24",
+      "value": 143065,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "low": {
@@ -1546,7 +1546,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 62,
-    "updated_at": "2026-08-27"
+    "records": 63,
+    "updated_at": "2026-08-29"
   }
 }

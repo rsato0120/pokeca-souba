@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-jacinthe-sar",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 53,
+      "ask_low": 1000,
+      "ask_mid": 1125,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6265,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 1000,
       "high": 1000,
@@ -1324,19 +1339,6 @@
       "ask_low": 1111,
       "ask_mid": 1599,
       "psa10": 10493
-    },
-    {
-      "date": "2026-08-25",
-      "low": 933,
-      "high": 1004,
-      "avg": 1004,
-      "source": "mercari",
-      "sample_count": 71,
-      "sold_total": 1214,
-      "oldest_sale_days": 51,
-      "ask_low": 1199,
-      "ask_mid": 1600,
-      "psa10": 10493
     }
   ],
   "sales_by_day": {
@@ -1414,7 +1416,7 @@
     "2026-11-23": 1,
     "2026-11-28": 1
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 17364,
@@ -1422,12 +1424,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 11733,
-      "date": "2026-08-24",
+      "value": 10493,
+      "date": "2026-08-25",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 59,
-    "updated_at": "2026-08-24"
+    "records": 60,
+    "updated_at": "2026-08-25"
   }
 }

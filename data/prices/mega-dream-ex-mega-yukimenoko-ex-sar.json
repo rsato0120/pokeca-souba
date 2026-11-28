@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-yukimenoko-ex-sar",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 1800,
+      "high": 2000,
+      "avg": 1959,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 59,
+      "ask_low": 1700,
+      "ask_mid": 1925,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6065,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 1800,
       "high": 2000,
@@ -1309,17 +1324,6 @@
       "ask_low": 2000,
       "ask_mid": 2500,
       "psa10": 6601
-    },
-    {
-      "date": "2026-08-26",
-      "low": 1781,
-      "high": 2177,
-      "avg": 1979,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "ask_low": 2000,
-      "ask_mid": 2500,
-      "psa10": 6601
     }
   ],
   "sales_by_day": {
@@ -1352,7 +1356,8 @@
     "2026-11-21": 1,
     "2026-11-24": 2,
     "2026-11-25": 2,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-11-28": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 5,
@@ -1374,7 +1379,6 @@
     "2026-08-06": 4,
     "2026-08-05": 12,
     "2026-08-04": 2,
-    "2026-07-30": 1,
     "2026-09-03": 6,
     "2026-09-02": 10,
     "2026-09-01": 6,
@@ -1439,7 +1443,7 @@
     "2026-11-27": 2,
     "2026-11-28": 1
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 10701,
@@ -1447,12 +1451,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 6813,
-      "date": "2026-08-25",
+      "value": 6601,
+      "date": "2026-08-26",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 60,
-    "updated_at": "2026-08-25"
+    "records": 61,
+    "updated_at": "2026-08-26"
   }
 }

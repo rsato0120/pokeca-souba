@@ -2,6 +2,21 @@
   "card_id": "paradise-dragona-latias-ex-sar-87",
   "history": [
     {
+      "date": "2026-11-29",
+      "low": 14000,
+      "high": 25500,
+      "avg": 20083,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 22,
+      "ask_low": 26480,
+      "ask_mid": 26480,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 42480,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-11-28",
       "low": 14000,
       "high": 25500,
@@ -1315,20 +1330,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 44112
-    },
-    {
-      "date": "2026-08-29",
-      "low": 20779,
-      "high": 25397,
-      "avg": 23088,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 24,
-      "ask_low": 29000,
-      "ask_mid": 29000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 44112
     }
   ],
   "sales_by_day": {
@@ -1382,7 +1383,6 @@
     "2026-08-08": 1,
     "2026-08-05": 1,
     "2026-07-31": 4,
-    "2026-07-30": 1,
     "2026-09-03": 3,
     "2026-09-04": 5,
     "2026-09-05": 3,
@@ -1443,9 +1443,10 @@
     "2026-11-22": 2,
     "2026-11-23": 6,
     "2026-11-24": 4,
-    "2026-11-27": 2
+    "2026-11-27": 2,
+    "2026-11-28": 3
   },
-  "sales_fetched_at": "2026-11-28",
+  "sales_fetched_at": "2026-11-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 44235,
@@ -1453,12 +1454,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 44235,
-      "date": "2026-08-27",
+      "value": 44112,
+      "date": "2026-08-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 1,
-    "updated_at": "2026-08-27"
+    "records": 2,
+    "updated_at": "2026-08-29"
   }
 }
