@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-daigo-no-metagurosu-ex-sar",
   "history": [
     {
+      "date": "2026-11-30",
+      "low": 2000,
+      "high": 2850,
+      "avg": 2503,
+      "source": "snkrdunk",
+      "sample_count": 12,
+      "on_sale": 76,
+      "ask_low": 2200,
+      "ask_mid": 2500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6843,
+      "psa10_as_of": "2026-11-30"
+    },
+    {
       "date": "2026-11-29",
       "low": 2000,
       "high": 2850,
@@ -1316,20 +1331,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 8351
-    },
-    {
-      "date": "2026-08-30",
-      "low": 2500,
-      "high": 3200,
-      "avg": 2868,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 85,
-      "ask_low": 2700,
-      "ask_mid": 2750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 8366
     }
   ],
   "sales_by_day": {
@@ -1497,9 +1498,11 @@
     "2026-11-26": 1,
     "2026-11-25": 5,
     "2026-11-27": 2,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-30": 1,
+    "2026-11-29": 6
   },
-  "sales_fetched_at": "2026-11-29",
+  "sales_fetched_at": "2026-11-30",
   "psa10_archived_extremes": {
     "high": {
       "value": 15453,
@@ -1507,12 +1510,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 8372,
-      "date": "2026-08-29",
+      "value": 8366,
+      "date": "2026-08-30",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 64,
-    "updated_at": "2026-08-29"
+    "records": 65,
+    "updated_at": "2026-08-30"
   }
 }
