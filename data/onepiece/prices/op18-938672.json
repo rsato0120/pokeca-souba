@@ -1,30 +1,38 @@
 {
   "product_id": "op18-938672",
-  "fetched_at": "2026-11-30T10:38:00.441Z",
+  "fetched_at": "2026-12-01T05:09:23.134Z",
   "history": [
     {
+      "date": "2026-12-01",
+      "avg": 8818,
+      "low": 6850,
+      "high": 9800,
+      "source": "snkrdunk",
+      "sample_count": 30
+    },
+    {
       "date": "2026-11-30",
-      "avg": 9029,
+      "avg": 9042,
       "low": 8780,
       "high": 9990,
       "source": "snkrdunk",
-      "sample_count": 34
+      "sample_count": 35
     },
     {
       "date": "2026-11-29",
-      "avg": 9106,
-      "low": 8780,
+      "avg": 9282,
+      "low": 8888,
       "high": 9999,
       "source": "snkrdunk",
-      "sample_count": 34
+      "sample_count": 30
     },
     {
       "date": "2026-11-28",
-      "avg": 9493,
-      "low": 9100,
+      "avg": 9564,
+      "low": 9400,
       "high": 10000,
       "source": "snkrdunk",
-      "sample_count": 43
+      "sample_count": 42
     },
     {
       "date": "2026-11-27",
@@ -36,11 +44,11 @@
     },
     {
       "date": "2026-11-26",
-      "avg": 9679,
-      "low": 9400,
-      "high": 10399,
+      "avg": 9683,
+      "low": 9500,
+      "high": 10000,
       "source": "snkrdunk",
-      "sample_count": 35
+      "sample_count": 36
     },
     {
       "date": "2026-11-25",
@@ -85,22 +93,23 @@
   ],
   "raw_archived_extremes": null,
   "sales_by_day": {
-    "2026-11-30": 5,
-    "2026-11-29": 8,
-    "2026-11-28": 6,
-    "2026-11-27": 2,
-    "2026-11-26": 7,
+    "2026-11-30": 10,
+    "2026-11-29": 5,
+    "2026-11-28": 5,
+    "2026-11-27": 1,
+    "2026-11-26": 8,
     "2026-11-25": 6,
     "2026-11-24": 5,
     "2026-11-23": 17,
     "2026-11-22": 15,
     "2026-11-21": 15,
-    "2026-11-20": 1
+    "2026-11-20": 1,
+    "2026-12-01": 1
   },
   "coverage_start": "2026-11-20",
   "complete": true,
   "psa10_history": [],
   "psa10_sales_by_day": {},
   "psa10_archived_extremes": null,
-  "psa10_fetched_at": "2026-11-30T10:52:15.773Z"
+  "psa10_fetched_at": "2026-12-01T05:24:12.940Z"
 }
