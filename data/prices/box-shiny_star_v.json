@@ -2,6 +2,17 @@
   "card_id": "box-shiny_star_v",
   "history": [
     {
+      "date": "2026-12-01",
+      "low": 19000,
+      "high": 20000,
+      "avg": 19500,
+      "source": "mercari",
+      "sold_total": 227,
+      "oldest_sale_days": 27,
+      "on_sale": 24,
+      "psa10": null
+    },
+    {
       "date": "2026-11-30",
       "low": 19000,
       "high": 20000,
@@ -978,17 +989,6 @@
       "oldest_sale_days": 89,
       "on_sale": 12,
       "psa10": null
-    },
-    {
-      "date": "2026-08-31",
-      "low": 19481,
-      "high": 20000,
-      "avg": 19741,
-      "source": "mercari",
-      "sold_total": 247,
-      "oldest_sale_days": 88,
-      "on_sale": 13,
-      "psa10": null
     }
   ],
   "sales_by_day": {
@@ -1076,7 +1076,9 @@
     "2026-11-26": 3,
     "2026-11-27": 3,
     "2026-11-29": 8,
-    "2026-11-28": 3
+    "2026-11-28": 3,
+    "2026-12-01": 3,
+    "2026-11-30": 1
   },
-  "sales_fetched_at": "2026-11-30"
+  "sales_fetched_at": "2026-12-01"
 }
