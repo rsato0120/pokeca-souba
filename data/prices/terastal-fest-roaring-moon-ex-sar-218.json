@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-roaring-moon-ex-sar-218",
   "history": [
     {
+      "date": "2026-12-02",
+      "low": 1300,
+      "high": 3200,
+      "avg": 2378,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 168,
+      "ask_low": 2599,
+      "ask_mid": 2749,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10714,
+      "psa10_as_of": "2026-12-01"
+    },
+    {
       "date": "2026-12-01",
       "low": 1300,
       "high": 3100,
@@ -1318,26 +1333,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 12161
-    },
-    {
-      "date": "2026-09-01",
-      "low": 3000,
-      "high": 3809,
-      "avg": 3651,
-      "source": "snkrdunk",
-      "sample_count": 16,
-      "on_sale": 153,
-      "ask_low": 3300,
-      "ask_mid": 3350,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12436
     }
   ],
   "sales_by_day": {
     "2026-08-29": 1,
     "2026-08-10": 2,
-    "2026-08-02": 1,
     "2026-08-22": 1,
     "2026-08-15": 1,
     "2026-08-06": 1,
@@ -1371,7 +1371,8 @@
     "2026-11-26": 1,
     "2026-11-28": 3,
     "2026-11-27": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-12-01": 1
   },
   "psa10_sales_by_day": {
     "2026-08-29": 1,
@@ -1394,7 +1395,6 @@
     "2026-08-05": 5,
     "2026-08-04": 1,
     "2026-08-03": 5,
-    "2026-08-02": 2,
     "2026-09-02": 6,
     "2026-09-01": 3,
     "2026-09-04": 4,
@@ -1481,9 +1481,9 @@
     "2026-11-27": 4,
     "2026-11-28": 3,
     "2026-11-30": 1,
-    "2026-12-01": 1
+    "2026-12-01": 3
   },
-  "sales_fetched_at": "2026-12-01",
+  "sales_fetched_at": "2026-12-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 12841,
@@ -1491,12 +1491,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 12841,
-      "date": "2026-08-29",
+      "value": 12436,
+      "date": "2026-09-01",
       "source": "snkrdunk"
     },
     "since": "2026-08-29",
-    "records": 3,
-    "updated_at": "2026-08-31"
+    "records": 4,
+    "updated_at": "2026-09-01"
   }
 }

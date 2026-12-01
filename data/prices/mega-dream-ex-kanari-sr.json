@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-kanari-sr",
   "history": [
     {
+      "date": "2026-12-02",
+      "low": 1380,
+      "high": 2100,
+      "avg": 1448,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 107,
+      "ask_low": 1000,
+      "ask_mid": 1095,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5916,
+      "psa10_as_of": "2026-12-01"
+    },
+    {
       "date": "2026-12-01",
       "low": 1380,
       "high": 1437,
@@ -1325,29 +1340,12 @@
       "ask_source": "mercari",
       "on_sale_source": "snkrdunk",
       "psa10": 6789
-    },
-    {
-      "date": "2026-08-31",
-      "low": 999,
-      "high": 1100,
-      "avg": 1080,
-      "source": "mercari",
-      "sample_count": 13,
-      "sold_total": 3129,
-      "oldest_sale_days": 22,
-      "on_sale": 114,
-      "ask_low": 1099,
-      "ask_mid": 1699,
-      "ask_source": "mercari",
-      "on_sale_source": "snkrdunk",
-      "psa10": 6789
     }
   ],
   "sales_by_day": {
     "2026-08-23": 3,
     "2026-08-11": 1,
     "2026-08-05": 1,
-    "2026-08-02": 1,
     "2026-08-22": 3,
     "2026-08-29": 5,
     "2026-08-28": 1,
@@ -1406,7 +1404,6 @@
     "2026-08-09": 1,
     "2026-08-06": 2,
     "2026-08-05": 1,
-    "2026-08-02": 2,
     "2026-09-02": 4,
     "2026-08-31": 6,
     "2026-09-03": 1,
@@ -1477,9 +1474,9 @@
     "2026-11-18": 4,
     "2026-11-19": 1,
     "2026-11-28": 1,
-    "2026-12-01": 1
+    "2026-12-01": 2
   },
-  "sales_fetched_at": "2026-12-01",
+  "sales_fetched_at": "2026-12-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 13720,
@@ -1487,12 +1484,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 6889,
-      "date": "2026-08-29",
+      "value": 6789,
+      "date": "2026-08-31",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 59,
-    "updated_at": "2026-08-30"
+    "records": 60,
+    "updated_at": "2026-08-31"
   }
 }

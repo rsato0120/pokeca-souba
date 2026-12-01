@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-mega-emboar-ex-sar-762",
   "history": [
     {
+      "date": "2026-12-02",
+      "low": 4800,
+      "high": 5999,
+      "avg": 5340,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 48,
+      "ask_low": 5000,
+      "ask_mid": 5000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 12346,
+      "psa10_as_of": "2026-12-01"
+    },
+    {
       "date": "2026-12-01",
       "low": 5000,
       "high": 5999,
@@ -1318,20 +1333,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 18485
-    },
-    {
-      "date": "2026-09-01",
-      "low": 6500,
-      "high": 8999,
-      "avg": 8020,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 67,
-      "ask_low": 6000,
-      "ask_mid": 6315,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 18625
     }
   ],
   "sales_by_day": {
@@ -1380,7 +1381,8 @@
     "2026-11-14": 3,
     "2026-11-15": 1,
     "2026-11-16": 1,
-    "2026-11-17": 1
+    "2026-11-17": 1,
+    "2026-12-01": 1
   },
   "psa10_sales_by_day": {
     "2026-08-20": 2,
@@ -1444,10 +1446,11 @@
     "2026-11-19": 1,
     "2026-11-23": 1,
     "2026-11-24": 1,
-    "2026-11-27": 2,
-    "2026-11-28": 3
+    "2026-11-27": 3,
+    "2026-11-28": 3,
+    "2026-12-01": 1
   },
-  "sales_fetched_at": "2026-12-01",
+  "sales_fetched_at": "2026-12-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 33799,
@@ -1460,7 +1463,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 15,
-    "updated_at": "2026-08-31"
+    "records": 16,
+    "updated_at": "2026-09-01"
   }
 }
