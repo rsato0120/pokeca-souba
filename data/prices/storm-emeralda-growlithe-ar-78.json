@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-growlithe-ar-78",
   "history": [
     {
+      "date": "2026-12-03",
+      "low": 1000,
+      "high": 1500,
+      "avg": 1248,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 96,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 8533,
+      "psa10_as_of": "2026-11-19"
+    },
+    {
       "date": "2026-12-02",
       "low": 1000,
       "high": 1500,
@@ -1284,22 +1299,6 @@
       "ask_source": "mercari",
       "on_sale_source": "snkrdunk",
       "psa10": null
-    },
-    {
-      "date": "2026-09-02",
-      "low": 500,
-      "high": 590,
-      "avg": 559,
-      "source": "mercari",
-      "sample_count": 71,
-      "sold_total": 247,
-      "oldest_sale_days": 3,
-      "on_sale": 106,
-      "ask_low": 600,
-      "ask_mid": 777,
-      "ask_source": "mercari",
-      "on_sale_source": "snkrdunk",
-      "psa10": null
     }
   ],
   "sales_by_day": {
@@ -1314,7 +1313,6 @@
     "2026-08-06": 3,
     "2026-08-05": 1,
     "2026-08-04": 3,
-    "2026-08-03": 7,
     "2026-08-31": 2,
     "2026-09-02": 1,
     "2026-08-30": 2,
@@ -1338,9 +1336,10 @@
     "2026-11-07": 4,
     "2026-11-08": 5,
     "2026-11-09": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-02": 1
   },
-  "sales_fetched_at": "2026-12-02",
+  "sales_fetched_at": "2026-12-03",
   "psa10_sales_by_day": {
     "2026-10-29": 1,
     "2026-10-30": 1,

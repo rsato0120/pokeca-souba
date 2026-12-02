@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-mimikyu-ar-341",
   "history": [
     {
+      "date": "2026-12-03",
+      "low": 3300,
+      "high": 3500,
+      "avg": 3447,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 27,
+      "ask_low": 3499,
+      "ask_mid": 4250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 11297,
+      "psa10_as_of": "2026-12-02"
+    },
+    {
       "date": "2026-12-02",
       "low": 3300,
       "high": 3500,
@@ -1317,20 +1332,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 13784
-    },
-    {
-      "date": "2026-08-31",
-      "low": 2549,
-      "high": 3115,
-      "avg": 2832,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 27,
-      "ask_low": 3400,
-      "ask_mid": 3450,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12600
     }
   ],
   "sales_by_day": {
@@ -1380,7 +1381,6 @@
     "2026-08-28": 1,
     "2026-08-27": 1,
     "2026-08-29": 2,
-    "2026-08-03": 1,
     "2026-09-02": 3,
     "2026-09-01": 11,
     "2026-08-31": 10,
@@ -1451,9 +1451,10 @@
     "2026-11-28": 3,
     "2026-11-29": 1,
     "2026-11-30": 1,
-    "2026-12-01": 4
+    "2026-12-01": 4,
+    "2026-12-02": 2
   },
-  "sales_fetched_at": "2026-12-02",
+  "sales_fetched_at": "2026-12-03",
   "psa10_archived_extremes": {
     "high": {
       "value": 14525,
@@ -1466,7 +1467,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 10,
-    "updated_at": "2026-08-30"
+    "records": 11,
+    "updated_at": "2026-08-31"
   }
 }

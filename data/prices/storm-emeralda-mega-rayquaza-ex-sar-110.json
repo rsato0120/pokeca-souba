@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-mega-rayquaza-ex-sar-110",
   "history": [
     {
+      "date": "2026-12-03",
+      "low": 19000,
+      "high": 22800,
+      "avg": 21111,
+      "source": "snkrdunk",
+      "sample_count": 33,
+      "on_sale": 280,
+      "ask_low": 16000,
+      "ask_mid": 18994,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 51470,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-02",
       "low": 19000,
       "high": 22800,
@@ -1319,20 +1334,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 117828
-    },
-    {
-      "date": "2026-09-02",
-      "low": 43980,
-      "high": 53000,
-      "avg": 48707,
-      "source": "snkrdunk",
-      "sample_count": 41,
-      "on_sale": 273,
-      "ask_low": 40000,
-      "ask_mid": 42000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 119150
     }
   ],
   "sales_by_day": {
@@ -1351,7 +1352,6 @@
     "2026-08-07": 31,
     "2026-08-06": 30,
     "2026-08-04": 45,
-    "2026-08-03": 74,
     "2026-08-05": 33,
     "2026-08-26": 25,
     "2026-08-27": 16,
@@ -1457,7 +1457,8 @@
     "2026-11-29": 11,
     "2026-11-30": 7,
     "2026-12-01": 23,
-    "2026-12-02": 3
+    "2026-12-02": 21,
+    "2026-12-03": 12
   },
   "psa10_sales_by_day": {
     "2026-08-25": 13,
@@ -1563,9 +1564,10 @@
     "2026-11-29": 5,
     "2026-11-30": 9,
     "2026-12-01": 12,
-    "2026-12-02": 23
+    "2026-12-02": 27,
+    "2026-12-03": 7
   },
-  "sales_fetched_at": "2026-12-02",
+  "sales_fetched_at": "2026-12-03",
   "psa10_archived_extremes": {
     "high": {
       "value": 265000,
@@ -1573,12 +1575,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 123015,
-      "date": "2026-09-01",
+      "value": 119150,
+      "date": "2026-09-02",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 9,
-    "updated_at": "2026-09-01"
+    "records": 10,
+    "updated_at": "2026-09-02"
   }
 }

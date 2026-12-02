@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-mega-zeraora-ex-sar",
   "history": [
     {
+      "date": "2026-12-03",
+      "low": 1800,
+      "high": 2400,
+      "avg": 2068,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 65,
+      "ask_low": 1000,
+      "ask_mid": 2100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 12791,
+      "psa10_as_of": "2026-11-28"
+    },
+    {
       "date": "2026-12-02",
       "low": 1800,
       "high": 2400,
@@ -1319,20 +1334,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 29389
-    },
-    {
-      "date": "2026-09-02",
-      "low": 2199,
-      "high": 2700,
-      "avg": 2431,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 71,
-      "ask_low": 1900,
-      "ask_mid": 2000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 30812
     }
   ],
   "sales_by_day": {
@@ -1348,7 +1349,6 @@
     "2026-08-12": 2,
     "2026-08-08": 3,
     "2026-08-04": 2,
-    "2026-08-03": 11,
     "2026-08-25": 2,
     "2026-08-09": 1,
     "2026-08-07": 3,
@@ -1416,12 +1416,11 @@
     "2026-11-28": 2,
     "2026-11-29": 1,
     "2026-12-01": 1,
-    "2026-12-02": 2
+    "2026-12-02": 3
   },
   "psa10_sales_by_day": {
     "2026-08-07": 1,
     "2026-08-04": 1,
-    "2026-08-03": 1,
     "2026-08-27": 1,
     "2026-09-02": 2,
     "2026-09-03": 1,
@@ -1463,7 +1462,7 @@
     "2026-11-28": 1,
     "2026-11-29": 1
   },
-  "sales_fetched_at": "2026-12-02",
+  "sales_fetched_at": "2026-12-03",
   "psa10_archived_extremes": {
     "high": {
       "value": 34000,
@@ -1476,7 +1475,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-22",
-    "records": 41,
-    "updated_at": "2026-09-01"
+    "records": 42,
+    "updated_at": "2026-09-02"
   }
 }

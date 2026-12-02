@@ -2,6 +2,21 @@
   "card_id": "clay-burst-maushold-ar-81",
   "history": [
     {
+      "date": "2026-12-03",
+      "low": 1800,
+      "high": 2800,
+      "avg": 2269,
+      "source": "snkrdunk",
+      "sample_count": 7,
+      "on_sale": 38,
+      "ask_low": 2500,
+      "ask_mid": 3000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 9301,
+      "psa10_as_of": "2026-12-02"
+    },
+    {
       "date": "2026-12-02",
       "low": 1800,
       "high": 2800,
@@ -1319,20 +1334,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 10688
-    },
-    {
-      "date": "2026-09-02",
-      "low": 2100,
-      "high": 3490,
-      "avg": 2799,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 27,
-      "ask_low": 2990,
-      "ask_mid": 3240,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 10770
     }
   ],
   "sales_by_day": {
@@ -1449,9 +1450,10 @@
     "2026-11-28": 3,
     "2026-11-29": 3,
     "2026-12-01": 2,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-02": 1
   },
-  "sales_fetched_at": "2026-12-02",
+  "sales_fetched_at": "2026-12-03",
   "psa10_archived_extremes": {
     "high": {
       "value": 15044,
@@ -1464,7 +1466,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-08",
-    "records": 23,
-    "updated_at": "2026-09-01"
+    "records": 24,
+    "updated_at": "2026-09-02"
   }
 }

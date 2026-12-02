@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-mew-ur-30",
   "history": [
     {
+      "date": "2026-12-03",
+      "low": 13000,
+      "high": 33000,
+      "avg": 22700,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 221,
+      "ask_low": 12200,
+      "ask_mid": 18900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 62663,
+      "psa10_as_of": "2026-12-02"
+    },
+    {
       "date": "2026-12-02",
       "low": 12999,
       "high": 36000,
@@ -1319,26 +1334,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 65794
-    },
-    {
-      "date": "2026-09-02",
-      "low": 20000,
-      "high": 35555,
-      "avg": 27337,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 214,
-      "ask_low": 19500,
-      "ask_mid": 20000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 65937
     }
   ],
   "sales_by_day": {
     "2026-08-25": 1,
     "2026-08-04": 1,
-    "2026-08-03": 1,
     "2026-08-22": 1,
     "2026-08-16": 1,
     "2026-08-17": 1,
@@ -1399,7 +1399,6 @@
     "2026-08-06": 2,
     "2026-08-05": 7,
     "2026-08-04": 3,
-    "2026-08-03": 8,
     "2026-08-27": 2,
     "2026-09-02": 3,
     "2026-09-01": 1,
@@ -1488,9 +1487,9 @@
     "2026-11-25": 1,
     "2026-11-22": 1,
     "2026-12-01": 3,
-    "2026-12-02": 1
+    "2026-12-02": 4
   },
-  "sales_fetched_at": "2026-12-02",
+  "sales_fetched_at": "2026-12-03",
   "psa10_archived_extremes": {
     "high": {
       "value": 83708,
@@ -1498,12 +1497,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 66737,
-      "date": "2026-09-01",
+      "value": 65937,
+      "date": "2026-09-02",
       "source": "snkrdunk"
     },
     "since": "2026-08-21",
-    "records": 10,
-    "updated_at": "2026-09-01"
+    "records": 11,
+    "updated_at": "2026-09-02"
   }
 }
