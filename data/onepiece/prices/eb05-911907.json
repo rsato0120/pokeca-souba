@@ -1,7 +1,15 @@
 {
   "product_id": "eb05-911907",
-  "fetched_at": "2026-12-01T05:13:54.374Z",
+  "fetched_at": "2026-12-02T12:46:14.969Z",
   "history": [
+    {
+      "date": "2026-12-02",
+      "avg": 1504,
+      "low": 1000,
+      "high": 1800,
+      "source": "snkrdunk",
+      "sample_count": 31
+    },
     {
       "date": "2026-12-01",
       "avg": 1443,
@@ -237,8 +245,10 @@
   ],
   "raw_archived_extremes": null,
   "sales_by_day": {
+    "2026-12-02": 4,
     "2026-12-01": 2,
-    "2026-11-30": 2,
+    "2026-11-30": 1,
+    "2026-11-29": 1,
     "2026-11-27": 1,
     "2026-11-23": 1,
     "2026-11-22": 5,
@@ -268,5 +278,5 @@
   "psa10_history": [],
   "psa10_sales_by_day": {},
   "psa10_archived_extremes": null,
-  "psa10_fetched_at": "2026-12-01T05:25:43.818Z"
+  "psa10_fetched_at": "2026-12-02T12:56:00.402Z"
 }
