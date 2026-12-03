@@ -1,6 +1,6 @@
 {
   "product_id": "op07-202914",
-  "fetched_at": "2026-12-02T12:45:26.507Z",
+  "fetched_at": "2026-12-03T16:58:42.167Z",
   "history": [
     {
       "date": "2026-11-15",
@@ -228,6 +228,15 @@
   "complete": true,
   "psa10_history": [
     {
+      "date": "2026-12-03",
+      "avg": 15814,
+      "low": 14000,
+      "high": 17480,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "psa10": 15814
+    },
+    {
       "date": "2026-12-02",
       "avg": 16201,
       "low": 14800,
@@ -235,6 +244,15 @@
       "source": "snkrdunk",
       "sample_count": 30,
       "psa10": 16201
+    },
+    {
+      "date": "2026-12-01",
+      "avg": 16384,
+      "low": 15000,
+      "high": 18000,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": 16384
     },
     {
       "date": "2026-11-30",
@@ -1288,24 +1306,6 @@
       "source": "snkrdunk",
       "sample_count": 4,
       "psa10": 75278
-    },
-    {
-      "date": "2026-06-08",
-      "avg": 67211,
-      "low": 65000,
-      "high": 69999,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "psa10": 67211
-    },
-    {
-      "date": "2026-06-07",
-      "avg": 66700,
-      "low": 64000,
-      "high": 68299,
-      "source": "snkrdunk",
-      "sample_count": 3,
-      "psa10": 66700
     }
   ],
   "psa10_sales_by_day": {
@@ -1348,8 +1348,8 @@
     "2026-07-28": 2,
     "2026-08-03": 2,
     "2026-08-04": 2,
-    "2026-12-02": 1,
-    "2026-11-30": 3,
+    "2026-12-03": 4,
+    "2026-12-01": 3,
     "2026-11-29": 2,
     "2026-11-28": 1,
     "2026-11-26": 1,
@@ -1421,8 +1421,8 @@
   },
   "psa10_archived_extremes": {
     "high": {
-      "value": 61894,
-      "date": "2026-06-06",
+      "value": 67211,
+      "date": "2026-06-08",
       "source": "snkrdunk"
     },
     "low": {
@@ -1431,8 +1431,8 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-06",
-    "records": 1,
-    "updated_at": "2026-06-06"
+    "records": 3,
+    "updated_at": "2026-06-08"
   },
-  "psa10_fetched_at": "2026-12-02T12:55:45.088Z"
+  "psa10_fetched_at": "2026-12-03T17:09:40.357Z"
 }
