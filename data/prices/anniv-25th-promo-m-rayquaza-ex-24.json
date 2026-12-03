@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-m-rayquaza-ex-24",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 7800,
+      "high": 10000,
+      "avg": 9275,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 300,
+      "ask_low": 6500,
+      "ask_mid": 8700,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17563,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-03",
       "low": 7800,
       "high": 10000,
@@ -1299,17 +1314,6 @@
       "ask_low": 13700,
       "ask_mid": 24490,
       "psa10": 32361
-    },
-    {
-      "date": "2026-08-22",
-      "low": 19868,
-      "high": 24283,
-      "avg": 22075,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "ask_low": 13800,
-      "ask_mid": 25000,
-      "psa10": 32407
     }
   ],
   "sales_by_day": {
@@ -1366,7 +1370,6 @@
     "2026-08-07": 5,
     "2026-08-06": 5,
     "2026-08-05": 32,
-    "2026-08-04": 3,
     "2026-09-03": 12,
     "2026-09-02": 15,
     "2026-09-01": 13,
@@ -1459,7 +1462,23 @@
     "2026-11-29": 13,
     "2026-11-30": 8,
     "2026-12-01": 11,
-    "2026-12-02": 4
+    "2026-12-02": 4,
+    "2026-12-03": 1
   },
-  "sales_fetched_at": "2026-12-03"
+  "sales_fetched_at": "2026-12-04",
+  "psa10_archived_extremes": {
+    "high": {
+      "value": 32407,
+      "date": "2026-08-22",
+      "source": "snkrdunk"
+    },
+    "low": {
+      "value": 32407,
+      "date": "2026-08-22",
+      "source": "snkrdunk"
+    },
+    "since": "2026-08-22",
+    "records": 1,
+    "updated_at": "2026-08-22"
+  }
 }

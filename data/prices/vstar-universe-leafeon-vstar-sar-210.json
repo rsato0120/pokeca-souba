@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-leafeon-vstar-sar-210",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 3800,
+      "high": 4750,
+      "avg": 4218,
+      "source": "snkrdunk",
+      "sample_count": 20,
+      "on_sale": 136,
+      "ask_low": 3000,
+      "ask_mid": 3900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 11347,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-03",
       "low": 3800,
       "high": 4750,
@@ -1320,20 +1335,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 12398
-    },
-    {
-      "date": "2026-09-03",
-      "low": 5050,
-      "high": 5222,
-      "avg": 5148,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 167,
-      "ask_low": 5100,
-      "ask_mid": 5150,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12916
     }
   ],
   "sales_by_day": {
@@ -1424,7 +1425,6 @@
     "2026-08-07": 1,
     "2026-08-06": 7,
     "2026-08-05": 4,
-    "2026-08-04": 6,
     "2026-09-03": 11,
     "2026-09-02": 4,
     "2026-08-31": 1,
@@ -1515,9 +1515,9 @@
     "2026-12-01": 1,
     "2026-11-30": 2,
     "2026-12-02": 14,
-    "2026-12-03": 1
+    "2026-12-03": 15
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
       "value": 17176,
@@ -1525,12 +1525,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 13645,
-      "date": "2026-09-02",
+      "value": 12916,
+      "date": "2026-09-03",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 13,
-    "updated_at": "2026-09-02"
+    "records": 14,
+    "updated_at": "2026-09-03"
   }
 }

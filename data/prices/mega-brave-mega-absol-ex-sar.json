@@ -2,6 +2,21 @@
   "card_id": "mega-brave-mega-absol-ex-sar",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 1800,
+      "high": 2000,
+      "avg": 1843,
+      "source": "snkrdunk",
+      "sample_count": 20,
+      "on_sale": 52,
+      "ask_low": 1900,
+      "ask_mid": 1900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 7088,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-03",
       "low": 1800,
       "high": 2000,
@@ -1320,20 +1335,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 11225
-    },
-    {
-      "date": "2026-09-03",
-      "low": 1700,
-      "high": 2800,
-      "avg": 2467,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 47,
-      "ask_low": 1190,
-      "ask_mid": 2299,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 9741
     }
   ],
   "sales_by_day": {
@@ -1342,7 +1343,6 @@
     "2026-08-19": 1,
     "2026-08-13": 1,
     "2026-08-08": 1,
-    "2026-08-04": 1,
     "2026-08-17": 1,
     "2026-08-26": 1,
     "2026-08-25": 1,
@@ -1499,9 +1499,10 @@
     "2026-11-29": 1,
     "2026-11-30": 1,
     "2026-12-01": 2,
-    "2026-12-02": 3
+    "2026-12-02": 3,
+    "2026-12-03": 2
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
       "value": 15203,
@@ -1514,7 +1515,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 68,
-    "updated_at": "2026-09-02"
+    "records": 69,
+    "updated_at": "2026-09-03"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-origin-palkia-vstar-ur-259",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 9500,
+      "high": 12500,
+      "avg": 11124,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 51,
+      "ask_low": 9000,
+      "ask_mid": 9500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 26688,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-03",
       "low": 9500,
       "high": 12500,
@@ -1320,20 +1335,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 26454
-    },
-    {
-      "date": "2026-09-03",
-      "low": 10000,
-      "high": 14500,
-      "avg": 12224,
-      "source": "snkrdunk",
-      "sample_count": 17,
-      "on_sale": 43,
-      "ask_low": 12000,
-      "ask_mid": 12000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 26454
     }
   ],
   "sales_by_day": {
@@ -1500,13 +1501,14 @@
     "2026-11-28": 2,
     "2026-11-27": 1,
     "2026-11-29": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
-      "value": 26441,
-      "date": "2026-09-01",
+      "value": 26454,
+      "date": "2026-09-03",
       "source": "snkrdunk"
     },
     "low": {
@@ -1515,7 +1517,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 13,
-    "updated_at": "2026-09-02"
+    "records": 14,
+    "updated_at": "2026-09-03"
   }
 }

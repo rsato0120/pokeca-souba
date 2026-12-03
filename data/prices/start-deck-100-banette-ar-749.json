@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-banette-ar-749",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 1999,
+      "high": 3700,
+      "avg": 2425,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 34,
+      "ask_low": 1050,
+      "ask_mid": 1999,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 8978,
+      "psa10_as_of": "2026-12-02"
+    },
+    {
       "date": "2026-12-03",
       "low": 1999,
       "high": 3700,
@@ -1317,20 +1332,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 17330
-    },
-    {
-      "date": "2026-08-31",
-      "low": 1900,
-      "high": 2650,
-      "avg": 2225,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 36,
-      "ask_low": 1999,
-      "ask_mid": 1999,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 18027
     }
   ],
   "sales_by_day": {
@@ -1368,7 +1369,8 @@
     "2026-11-11": 1,
     "2026-11-16": 2,
     "2026-11-17": 2,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 1,
@@ -1391,7 +1393,7 @@
     "2026-12-01": 1,
     "2026-12-02": 1
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
       "value": 21733,
@@ -1399,12 +1401,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 18559,
-      "date": "2026-08-27",
+      "value": 18027,
+      "date": "2026-08-31",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 14,
-    "updated_at": "2026-08-30"
+    "records": 15,
+    "updated_at": "2026-08-31"
   }
 }

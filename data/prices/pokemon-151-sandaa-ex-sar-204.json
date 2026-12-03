@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-sandaa-ex-sar-204",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 11950,
+      "high": 20000,
+      "avg": 14510,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 125,
+      "ask_low": 9999,
+      "ask_mid": 10480,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 23484,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-03",
       "low": 11950,
       "high": 20000,
@@ -1320,20 +1335,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 30179
-    },
-    {
-      "date": "2026-09-03",
-      "low": 12000,
-      "high": 18800,
-      "avg": 14288,
-      "source": "snkrdunk",
-      "sample_count": 10,
-      "on_sale": 116,
-      "ask_low": 12700,
-      "ask_mid": 16100,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 30329
     }
   ],
   "sales_by_day": {
@@ -1473,9 +1474,9 @@
     "2026-11-30": 3,
     "2026-12-01": 3,
     "2026-12-02": 3,
-    "2026-12-03": 2
+    "2026-12-03": 4
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
       "value": 35208,
@@ -1488,7 +1489,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-29",
-    "records": 62,
-    "updated_at": "2026-09-02"
+    "records": 63,
+    "updated_at": "2026-09-03"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "tag-bolt-pikachu-zekrom-gx-sr-100",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 10000,
+      "high": 25000,
+      "avg": 15250,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 49,
+      "ask_low": 14000,
+      "ask_mid": 19500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 61033,
+      "psa10_as_of": "2026-12-03"
+    },
+    {
       "date": "2026-12-03",
       "low": 10000,
       "high": 25000,
@@ -1272,18 +1287,6 @@
       "ask_low": 13999,
       "ask_mid": 21750,
       "psa10": 100752
-    },
-    {
-      "date": "2026-08-02",
-      "low": 12000,
-      "high": 15000,
-      "avg": 14524,
-      "source": "mercari",
-      "sample_count": 31,
-      "sold_total": 621,
-      "ask_low": 15990,
-      "ask_mid": 20500,
-      "psa10": 100752
     }
   ],
   "sales_by_day": {
@@ -1349,9 +1352,10 @@
     "2026-11-24": 3,
     "2026-11-29": 1,
     "2026-11-30": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-03": 1
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
       "value": 100752,
@@ -1364,7 +1368,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-28",
-    "records": 5,
-    "updated_at": "2026-08-01"
+    "records": 6,
+    "updated_at": "2026-08-02"
   }
 }

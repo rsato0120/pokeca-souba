@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-mega-greninja-ex-sr",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 51,
+      "ask_low": 1000,
+      "ask_mid": 1250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4348,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-03",
       "low": 1000,
       "high": 1000,
@@ -1326,19 +1341,6 @@
       "ask_low": 1399,
       "ask_mid": 2145,
       "psa10": 9185
-    },
-    {
-      "date": "2026-08-26",
-      "low": 1199,
-      "high": 1225,
-      "avg": 1225,
-      "source": "mercari",
-      "sample_count": 10,
-      "sold_total": 2284,
-      "oldest_sale_days": 16,
-      "ask_low": 1400,
-      "ask_mid": 2100,
-      "psa10": 9185
     }
   ],
   "sales_by_day": {
@@ -1459,9 +1461,10 @@
     "2026-11-30": 4,
     "2026-12-01": 7,
     "2026-12-02": 6,
-    "2026-12-03": 4
+    "2026-12-03": 5,
+    "2026-12-04": 9
   },
-  "sales_fetched_at": "2026-12-03",
+  "sales_fetched_at": "2026-12-04",
   "psa10_archived_extremes": {
     "high": {
       "value": 23662,
@@ -1469,12 +1472,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 9490,
-      "date": "2026-08-25",
+      "value": 9185,
+      "date": "2026-08-26",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 63,
-    "updated_at": "2026-08-25"
+    "records": 64,
+    "updated_at": "2026-08-26"
   }
 }
