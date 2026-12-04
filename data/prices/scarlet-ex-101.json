@@ -2,6 +2,16 @@
   "card_id": "scarlet-ex-101",
   "history": [
     {
+      "date": "2026-12-04",
+      "low": 23000,
+      "high": 23000,
+      "avg": 23000,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-03",
       "low": 23000,
       "high": 23000,
@@ -886,16 +896,6 @@
       "low": 13500,
       "high": 13500,
       "avg": 13500,
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2025-02-03",
-      "low": 9500,
-      "high": 9500,
-      "avg": 9500,
       "source": "snkrdunk",
       "sample_count": 1,
       "oldest_sale_days": 0,
@@ -2070,7 +2070,8 @@
     "2026-11-04": 1,
     "2026-11-10": 1,
     "2026-11-11": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-04": 1
   },
   "psa10_sales_by_day": {
     "2026-10-20": 1,
@@ -2521,5 +2522,5 @@
     "2026-12-02": 1,
     "2026-12-03": 1
   },
-  "sales_fetched_at": "2026-12-04"
+  "sales_fetched_at": "2026-12-05"
 }

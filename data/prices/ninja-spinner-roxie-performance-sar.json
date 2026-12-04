@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-roxie-performance-sar",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 49,
+      "ask_low": 1000,
+      "ask_mid": 1050,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5703,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-04",
       "low": 1000,
       "high": 1000,
@@ -1208,17 +1223,6 @@
       "ask_low": 1250,
       "ask_mid": 1700,
       "psa10": 23712
-    },
-    {
-      "date": "2026-07-22",
-      "low": 1400,
-      "high": 1711,
-      "avg": 1555,
-      "source": "snkrdunk",
-      "sample_count": 21,
-      "ask_low": 1280,
-      "ask_mid": 1700,
-      "psa10": 23712
     }
   ],
   "sales_by_day": {
@@ -1274,9 +1278,10 @@
     "2026-11-14": 1,
     "2026-11-12": 1,
     "2026-11-10": 2,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-04": 1
   },
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "psa10_archived_extremes": {
     "high": {
       "value": 26069,
@@ -1289,7 +1294,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 27,
-    "updated_at": "2026-07-21"
+    "records": 28,
+    "updated_at": "2026-07-22"
   }
 }

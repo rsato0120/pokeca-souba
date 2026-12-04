@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-mega-rayquaza-ex-sar-110",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 20000,
+      "high": 23500,
+      "avg": 21672,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 272,
+      "ask_low": 19998,
+      "ask_mid": 21100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 51878,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-04",
       "low": 19000,
       "high": 23456,
@@ -1321,20 +1336,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 120033
-    },
-    {
-      "date": "2026-09-04",
-      "low": 39999,
-      "high": 49000,
-      "avg": 44306,
-      "source": "snkrdunk",
-      "sample_count": 40,
-      "on_sale": 284,
-      "ask_low": 37500,
-      "ask_mid": 37777,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 117728
     }
   ],
   "sales_by_day": {
@@ -1352,7 +1353,6 @@
     "2026-08-08": 20,
     "2026-08-07": 31,
     "2026-08-06": 30,
-    "2026-08-05": 33,
     "2026-08-26": 25,
     "2026-08-27": 16,
     "2026-08-29": 10,
@@ -1459,7 +1459,8 @@
     "2026-12-01": 23,
     "2026-12-02": 21,
     "2026-12-03": 29,
-    "2026-12-04": 3
+    "2026-12-04": 28,
+    "2026-12-05": 2
   },
   "psa10_sales_by_day": {
     "2026-08-25": 13,
@@ -1567,9 +1568,9 @@
     "2026-12-01": 12,
     "2026-12-02": 27,
     "2026-12-03": 38,
-    "2026-12-04": 2
+    "2026-12-04": 11
   },
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "psa10_archived_extremes": {
     "high": {
       "value": 265000,
@@ -1577,12 +1578,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 117828,
-      "date": "2026-09-03",
+      "value": 117728,
+      "date": "2026-09-04",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 11,
-    "updated_at": "2026-09-03"
+    "records": 12,
+    "updated_at": "2026-09-04"
   }
 }

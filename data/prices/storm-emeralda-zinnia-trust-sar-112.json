@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-zinnia-trust-sar-112",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 1200,
+      "high": 1500,
+      "avg": 1416,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 58,
+      "ask_low": 1000,
+      "ask_mid": 1146,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 15983,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-04",
       "low": 1200,
       "high": 1500,
@@ -1282,20 +1297,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": null
-    },
-    {
-      "date": "2026-09-04",
-      "low": 2500,
-      "high": 3000,
-      "avg": 2668,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 46,
-      "ask_low": 1800,
-      "ask_mid": 1800,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": null
     }
   ],
   "sales_by_day": {
@@ -1315,7 +1316,6 @@
     "2026-08-08": 13,
     "2026-08-07": 10,
     "2026-08-06": 5,
-    "2026-08-05": 14,
     "2026-08-25": 3,
     "2026-08-26": 5,
     "2026-08-27": 6,
@@ -1404,9 +1404,9 @@
     "2026-12-01": 1,
     "2026-12-02": 1,
     "2026-12-03": 2,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "psa10_sales_by_day": {
     "2026-10-30": 2,
     "2026-10-31": 2,
@@ -1416,6 +1416,7 @@
     "2026-11-09": 1,
     "2026-11-14": 1,
     "2026-11-15": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-04": 1
   }
 }

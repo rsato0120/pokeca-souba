@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-vaporeon-ex-sar-205",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 5000,
+      "high": 6800,
+      "avg": 5783,
+      "source": "snkrdunk",
+      "sample_count": 25,
+      "on_sale": 113,
+      "ask_low": 4600,
+      "ask_mid": 5550,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 13780,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-04",
       "low": 5000,
       "high": 6800,
@@ -1321,20 +1336,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 14976
-    },
-    {
-      "date": "2026-09-04",
-      "low": 7000,
-      "high": 8192,
-      "avg": 7533,
-      "source": "snkrdunk",
-      "sample_count": 27,
-      "on_sale": 114,
-      "ask_low": 7980,
-      "ask_mid": 7990,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 15347
     }
   ],
   "sales_by_day": {
@@ -1419,7 +1420,8 @@
     "2026-11-26": 2,
     "2026-11-27": 3,
     "2026-11-28": 1,
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-04": 1
   },
   "psa10_sales_by_day": {
     "2026-08-27": 6,
@@ -1539,9 +1541,10 @@
     "2026-11-30": 1,
     "2026-12-02": 6,
     "2026-12-01": 2,
-    "2026-12-03": 18
+    "2026-12-03": 18,
+    "2026-12-04": 22
   },
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "psa10_archived_extremes": {
     "high": {
       "value": 16843,
@@ -1549,12 +1552,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 16375,
-      "date": "2026-08-29",
+      "value": 15347,
+      "date": "2026-09-04",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 7,
-    "updated_at": "2026-09-03"
+    "records": 8,
+    "updated_at": "2026-09-04"
   }
 }

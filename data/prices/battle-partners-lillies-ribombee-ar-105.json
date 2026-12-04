@@ -2,6 +2,21 @@
   "card_id": "battle-partners-lillies-ribombee-ar-105",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 1000,
+      "high": 1700,
+      "avg": 1397,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 155,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5380,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-04",
       "low": 1200,
       "high": 1980,
@@ -1321,25 +1336,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 7435
-    },
-    {
-      "date": "2026-09-04",
-      "low": 777,
-      "high": 849,
-      "avg": 807,
-      "source": "mercari",
-      "sample_count": 63,
-      "sold_total": 2702,
-      "oldest_sale_days": 19,
-      "on_sale": 171,
-      "ask_low": 1000,
-      "ask_mid": 1462,
-      "ask_source": "mercari",
-      "on_sale_source": "snkrdunk",
-      "psa10": 7514
     }
   ],
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "sales_by_day": {
     "2026-08-30": 1,
     "2026-08-23": 1,
@@ -1371,7 +1370,8 @@
     "2026-11-10": 1,
     "2026-11-20": 1,
     "2026-11-21": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-12-04": 1
   },
   "psa10_sales_by_day": {
     "2026-09-02": 5,
@@ -1397,7 +1397,6 @@
     "2026-08-08": 1,
     "2026-08-07": 12,
     "2026-08-06": 14,
-    "2026-08-05": 3,
     "2026-09-03": 1,
     "2026-08-30": 1,
     "2026-09-04": 3,
@@ -1488,7 +1487,7 @@
     "2026-12-01": 1,
     "2026-12-02": 4,
     "2026-12-03": 8,
-    "2026-12-04": 1
+    "2026-12-04": 4
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1502,7 +1501,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-09-03",
-    "records": 1,
-    "updated_at": "2026-09-03"
+    "records": 2,
+    "updated_at": "2026-09-04"
   }
 }

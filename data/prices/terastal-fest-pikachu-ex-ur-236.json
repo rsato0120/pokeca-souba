@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-pikachu-ex-ur-236",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 6500,
+      "high": 8800,
+      "avg": 7334,
+      "source": "snkrdunk",
+      "sample_count": 19,
+      "on_sale": 163,
+      "ask_low": 7200,
+      "ask_mid": 7600,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 21195,
+      "psa10_as_of": "2026-12-05"
+    },
+    {
       "date": "2026-12-04",
       "low": 6500,
       "high": 8800,
@@ -1321,20 +1336,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 25394
-    },
-    {
-      "date": "2026-09-04",
-      "low": 7999,
-      "high": 11800,
-      "avg": 9957,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "on_sale": 185,
-      "ask_low": 7800,
-      "ask_mid": 9145,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 25210
     }
   ],
   "sales_by_day": {
@@ -1397,7 +1398,7 @@
     "2026-11-29": 1,
     "2026-12-02": 1,
     "2026-12-03": 2,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "psa10_sales_by_day": {
     "2026-08-27": 2,
@@ -1423,7 +1424,6 @@
     "2026-08-08": 6,
     "2026-08-07": 5,
     "2026-08-06": 5,
-    "2026-08-05": 8,
     "2026-09-03": 19,
     "2026-09-02": 6,
     "2026-08-31": 7,
@@ -1515,9 +1515,10 @@
     "2026-12-02": 2,
     "2026-12-01": 1,
     "2026-12-03": 8,
-    "2026-12-04": 1
+    "2026-12-04": 7,
+    "2026-12-05": 2
   },
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "psa10_archived_extremes": {
     "high": {
       "value": 27660,
@@ -1530,7 +1531,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 7,
-    "updated_at": "2026-09-03"
+    "records": 8,
+    "updated_at": "2026-09-04"
   }
 }

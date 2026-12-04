@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-espeon-ex-sar-211",
   "history": [
     {
+      "date": "2026-12-05",
+      "low": 5999,
+      "high": 7500,
+      "avg": 6408,
+      "source": "snkrdunk",
+      "sample_count": 26,
+      "on_sale": 133,
+      "ask_low": 4200,
+      "ask_mid": 5450,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 15175,
+      "psa10_as_of": "2026-12-04"
+    },
+    {
       "date": "2026-12-04",
       "low": 5999,
       "high": 7500,
@@ -1321,20 +1336,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 20163
-    },
-    {
-      "date": "2026-09-04",
-      "low": 7000,
-      "high": 11000,
-      "avg": 8973,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 136,
-      "ask_low": 8999,
-      "ask_mid": 9000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 20378
     }
   ],
   "sales_by_day": {
@@ -1410,7 +1411,7 @@
     "2026-11-26": 2,
     "2026-11-22": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "psa10_sales_by_day": {
     "2026-08-27": 6,
@@ -1435,7 +1436,6 @@
     "2026-08-08": 5,
     "2026-08-07": 4,
     "2026-08-06": 10,
-    "2026-08-05": 4,
     "2026-09-03": 15,
     "2026-09-02": 14,
     "2026-09-01": 4,
@@ -1530,9 +1530,9 @@
     "2026-11-29": 1,
     "2026-12-02": 3,
     "2026-12-03": 35,
-    "2026-12-04": 1
+    "2026-12-04": 37
   },
-  "sales_fetched_at": "2026-12-04",
+  "sales_fetched_at": "2026-12-05",
   "psa10_archived_extremes": {
     "high": {
       "value": 22285,
@@ -1540,12 +1540,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 20453,
-      "date": "2026-09-03",
+      "value": 20378,
+      "date": "2026-09-04",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 7,
-    "updated_at": "2026-09-03"
+    "records": 8,
+    "updated_at": "2026-09-04"
   }
 }
