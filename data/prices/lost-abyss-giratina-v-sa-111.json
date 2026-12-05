@@ -2,6 +2,21 @@
   "card_id": "lost-abyss-giratina-v-sa-111",
   "history": [
     {
+      "date": "2026-12-06",
+      "low": 158000,
+      "high": 195000,
+      "avg": 174875,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 111,
+      "ask_low": 148000,
+      "ask_mid": 155555,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 250345,
+      "psa10_as_of": "2026-12-06"
+    },
+    {
       "date": "2026-12-05",
       "low": 158000,
       "high": 195000,
@@ -1322,25 +1337,10 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 301074
-    },
-    {
-      "date": "2026-09-05",
-      "low": 195000,
-      "high": 238303,
-      "avg": 205472,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "on_sale": 85,
-      "ask_low": 100000,
-      "ask_mid": 162500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 302824
     }
   ],
-  "sales_fetched_at": "2026-12-05",
+  "sales_fetched_at": "2026-12-06",
   "sales_by_day": {
-    "2026-08-06": 1,
     "2026-08-11": 1,
     "2026-08-19": 1,
     "2026-09-03": 1,
@@ -1401,7 +1401,6 @@
     "2026-08-09": 2,
     "2026-08-08": 2,
     "2026-08-07": 5,
-    "2026-08-06": 1,
     "2026-09-01": 2,
     "2026-09-03": 8,
     "2026-09-04": 14,
@@ -1495,7 +1494,8 @@
     "2026-12-02": 4,
     "2026-12-03": 5,
     "2026-12-04": 11,
-    "2026-12-05": 2
+    "2026-12-05": 9,
+    "2026-12-06": 2
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1504,12 +1504,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 328075,
-      "date": "2026-09-04",
+      "value": 302824,
+      "date": "2026-09-05",
       "source": "snkrdunk"
     },
     "since": "2026-09-02",
-    "records": 3,
-    "updated_at": "2026-09-04"
+    "records": 4,
+    "updated_at": "2026-09-05"
   }
 }

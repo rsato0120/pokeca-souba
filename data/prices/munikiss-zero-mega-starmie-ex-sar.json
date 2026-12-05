@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-mega-starmie-ex-sar",
   "history": [
     {
+      "date": "2026-12-06",
+      "low": 1800,
+      "high": 2500,
+      "avg": 2020,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 54,
+      "ask_low": 1800,
+      "ask_mid": 1900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4945,
+      "psa10_as_of": "2026-12-06"
+    },
+    {
       "date": "2026-12-05",
       "low": 1800,
       "high": 2500,
@@ -1274,23 +1289,11 @@
       "ask_low": 2499,
       "ask_mid": 3222,
       "psa10": 11024
-    },
-    {
-      "date": "2026-08-16",
-      "low": 2680,
-      "high": 3276,
-      "avg": 2978,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "ask_low": 2555,
-      "ask_mid": 3261,
-      "psa10": 11028
     }
   ],
   "sales_by_day": {
     "2026-08-12": 3,
     "2026-08-11": 1,
-    "2026-08-06": 1,
     "2026-08-22": 1,
     "2026-09-07": 1,
     "2026-09-08": 1,
@@ -1415,9 +1418,10 @@
     "2026-12-02": 4,
     "2026-12-03": 5,
     "2026-12-04": 7,
-    "2026-12-05": 6
+    "2026-12-05": 14,
+    "2026-12-06": 1
   },
-  "sales_fetched_at": "2026-12-05",
+  "sales_fetched_at": "2026-12-06",
   "psa10_archived_extremes": {
     "high": {
       "value": 15442,
@@ -1430,7 +1434,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 53,
-    "updated_at": "2026-08-15"
+    "records": 54,
+    "updated_at": "2026-08-16"
   }
 }

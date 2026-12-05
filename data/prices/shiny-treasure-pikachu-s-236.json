@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-pikachu-s-236",
   "history": [
     {
+      "date": "2026-12-06",
+      "low": 4000,
+      "high": 8000,
+      "avg": 6585,
+      "source": "snkrdunk",
+      "sample_count": 18,
+      "on_sale": 216,
+      "ask_low": 3000,
+      "ask_mid": 3500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18626,
+      "psa10_as_of": "2026-12-05"
+    },
+    {
       "date": "2026-12-05",
       "low": 4000,
       "high": 8000,
@@ -1322,26 +1337,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 26740
-    },
-    {
-      "date": "2026-09-05",
-      "low": 6300,
-      "high": 10800,
-      "avg": 8050,
-      "source": "snkrdunk",
-      "sample_count": 10,
-      "on_sale": 214,
-      "ask_low": 4800,
-      "ask_mid": 6500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 26740
     }
   ],
   "sales_by_day": {
     "2026-08-24": 1,
     "2026-08-10": 1,
-    "2026-08-06": 1,
     "2026-08-09": 1,
     "2026-08-23": 1,
     "2026-08-26": 1,
@@ -1402,7 +1402,7 @@
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "psa10_sales_by_day": {
     "2026-08-25": 10,
@@ -1426,7 +1426,6 @@
     "2026-08-09": 7,
     "2026-08-08": 3,
     "2026-08-07": 15,
-    "2026-08-06": 4,
     "2026-09-02": 8,
     "2026-09-01": 8,
     "2026-08-31": 3,
@@ -1513,9 +1512,9 @@
     "2026-12-02": 5,
     "2026-12-03": 8,
     "2026-12-04": 4,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
-  "sales_fetched_at": "2026-12-05",
+  "sales_fetched_at": "2026-12-06",
   "psa10_archived_extremes": {
     "high": {
       "value": 37249,
@@ -1523,12 +1522,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 26960,
-      "date": "2026-09-02",
+      "value": 26740,
+      "date": "2026-09-05",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 15,
-    "updated_at": "2026-09-04"
+    "records": 16,
+    "updated_at": "2026-09-05"
   }
 }

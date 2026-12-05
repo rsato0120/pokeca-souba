@@ -2,6 +2,16 @@
   "card_id": "cyber-judge-075",
   "history": [
     {
+      "date": "2026-12-06",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-08-26",
       "low": 1000,
       "high": 1000,
@@ -53,6 +63,16 @@
     }
   ],
   "psa10_history": [
+    {
+      "date": "2026-12-05",
+      "low": 0,
+      "high": 0,
+      "psa10": 4699,
+      "psa10_as_of": "2026-12-05",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
     {
       "date": "2026-12-04",
       "low": 0,
@@ -539,7 +559,8 @@
     "2026-08-22": 1,
     "2026-05-15": 1,
     "2026-05-02": 1,
-    "2025-03-13": 1
+    "2025-03-13": 1,
+    "2026-12-06": 1
   },
   "psa10_sales_by_day": {
     "2026-09-25": 1,
@@ -589,7 +610,8 @@
     "2026-11-16": 3,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-05": 1
   },
-  "sales_fetched_at": "2026-12-05"
+  "sales_fetched_at": "2026-12-06"
 }

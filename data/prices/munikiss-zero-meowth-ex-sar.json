@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-meowth-ex-sar",
   "history": [
     {
+      "date": "2026-12-06",
+      "low": 6500,
+      "high": 7000,
+      "avg": 6792,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 215,
+      "ask_low": 6000,
+      "ask_mid": 6250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10839,
+      "psa10_as_of": "2026-12-05"
+    },
+    {
       "date": "2026-12-05",
       "low": 6800,
       "high": 7000,
@@ -1322,26 +1337,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 14140
-    },
-    {
-      "date": "2026-09-05",
-      "low": 8999,
-      "high": 9800,
-      "avg": 9452,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 203,
-      "ask_low": 8999,
-      "ask_mid": 9049,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 15296
     }
   ],
   "sales_by_day": {
     "2026-08-19": 2,
     "2026-08-10": 2,
-    "2026-08-06": 1,
     "2026-08-16": 1,
     "2026-08-13": 1,
     "2026-08-09": 1,
@@ -1411,7 +1411,8 @@
     "2026-11-27": 1,
     "2026-12-02": 2,
     "2026-12-03": 2,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 14,
@@ -1437,7 +1438,6 @@
     "2026-08-09": 4,
     "2026-08-08": 5,
     "2026-08-07": 19,
-    "2026-08-06": 20,
     "2026-09-02": 20,
     "2026-09-01": 12,
     "2026-08-31": 28,
@@ -1535,9 +1535,9 @@
     "2026-12-02": 20,
     "2026-12-03": 8,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
-  "sales_fetched_at": "2026-12-05",
+  "sales_fetched_at": "2026-12-06",
   "psa10_archived_extremes": {
     "high": {
       "value": 33499,
@@ -1545,12 +1545,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 16116,
-      "date": "2026-08-31",
+      "value": 15296,
+      "date": "2026-09-05",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 71,
-    "updated_at": "2026-09-04"
+    "records": 72,
+    "updated_at": "2026-09-05"
   }
 }
