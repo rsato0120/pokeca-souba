@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-pikachu-s-236",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 4000,
+      "high": 8000,
+      "avg": 6561,
+      "source": "snkrdunk",
+      "sample_count": 17,
+      "on_sale": 212,
+      "ask_low": 3000,
+      "ask_mid": 3500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18659,
+      "psa10_as_of": "2026-12-06"
+    },
+    {
       "date": "2026-12-06",
       "low": 4000,
       "high": 8000,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 26415
-    },
-    {
-      "date": "2026-09-08",
-      "low": 5700,
-      "high": 9999,
-      "avg": 7382,
-      "source": "snkrdunk",
-      "sample_count": 11,
-      "on_sale": 219,
-      "ask_low": 5700,
-      "ask_mid": 6490,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 26740
     }
   ],
   "sales_by_day": {
@@ -1402,7 +1403,8 @@
     "2026-12-02": 2,
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-05": 2
+    "2026-12-05": 2,
+    "2026-12-06": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 10,
@@ -1425,7 +1427,6 @@
     "2026-08-10": 5,
     "2026-08-09": 7,
     "2026-08-08": 3,
-    "2026-08-07": 15,
     "2026-09-02": 8,
     "2026-09-01": 8,
     "2026-08-31": 3,
@@ -1512,9 +1513,10 @@
     "2026-12-02": 5,
     "2026-12-03": 8,
     "2026-12-04": 4,
-    "2026-12-05": 2
+    "2026-12-05": 2,
+    "2026-12-06": 1
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 37249,
@@ -1527,7 +1529,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 16,
-    "updated_at": "2026-09-05"
+    "records": 17,
+    "updated_at": "2026-09-08"
   }
 }

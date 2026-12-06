@@ -2,6 +2,21 @@
   "card_id": "inferno-x-mega-charizard-x-ex-mur",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 78000,
+      "high": 154800,
+      "avg": 119017,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 255,
+      "ask_low": 65000,
+      "ask_mid": 79900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 344011,
+      "psa10_as_of": "2026-12-05"
+    },
+    {
       "date": "2026-12-06",
       "low": 78000,
       "high": 154800,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 420690
-    },
-    {
-      "date": "2026-09-08",
-      "low": 118888,
-      "high": 210000,
-      "avg": 170960,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 283,
-      "ask_low": 99999,
-      "ask_mid": 106500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 426440
     }
   ],
   "sales_by_day": {
@@ -1353,7 +1354,6 @@
     "2026-08-19": 1,
     "2026-08-16": 2,
     "2026-08-11": 1,
-    "2026-08-07": 1,
     "2026-08-25": 3,
     "2026-08-23": 2,
     "2026-08-26": 1,
@@ -1452,7 +1452,7 @@
     "2026-12-03": 5,
     "2026-12-04": 5,
     "2026-12-05": 2,
-    "2026-12-06": 4
+    "2026-12-06": 6
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
@@ -1470,7 +1470,6 @@
     "2026-08-28": 2,
     "2026-08-27": 2,
     "2026-08-11": 2,
-    "2026-08-07": 1,
     "2026-09-02": 3,
     "2026-09-03": 3,
     "2026-09-04": 2,
@@ -1552,7 +1551,7 @@
     "2026-12-05": 2,
     "2026-12-04": 3
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 501375,
@@ -1560,12 +1559,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 432890,
-      "date": "2026-09-05",
+      "value": 426440,
+      "date": "2026-09-08",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 71,
-    "updated_at": "2026-09-05"
+    "records": 72,
+    "updated_at": "2026-09-08"
   }
 }

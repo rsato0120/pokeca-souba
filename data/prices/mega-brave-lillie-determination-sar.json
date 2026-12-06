@@ -2,6 +2,21 @@
   "card_id": "mega-brave-lillie-determination-sar",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 10000,
+      "high": 15000,
+      "avg": 12765,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 486,
+      "ask_low": 9699,
+      "ask_mid": 12149,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 42363,
+      "psa10_as_of": "2026-12-07"
+    },
+    {
       "date": "2026-12-06",
       "low": 10000,
       "high": 14980,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 55475
-    },
-    {
-      "date": "2026-09-08",
-      "low": 17500,
-      "high": 26999,
-      "avg": 22047,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 395,
-      "ask_low": 15000,
-      "ask_mid": 17000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 58109
     }
   ],
   "sales_by_day": {
@@ -1361,7 +1362,6 @@
     "2026-08-10": 2,
     "2026-08-09": 1,
     "2026-08-08": 1,
-    "2026-08-07": 1,
     "2026-09-03": 13,
     "2026-09-02": 15,
     "2026-09-01": 6,
@@ -1460,7 +1460,8 @@
     "2026-12-03": 6,
     "2026-12-04": 3,
     "2026-12-05": 2,
-    "2026-12-06": 1
+    "2026-12-06": 2,
+    "2026-12-07": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 13,
@@ -1581,9 +1582,10 @@
     "2026-12-03": 7,
     "2026-12-04": 7,
     "2026-12-06": 3,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-07": 2
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 91184,
@@ -1591,12 +1593,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 60549,
-      "date": "2026-09-05",
+      "value": 58109,
+      "date": "2026-09-08",
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 72,
-    "updated_at": "2026-09-05"
+    "records": 73,
+    "updated_at": "2026-09-08"
   }
 }

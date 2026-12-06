@@ -2,6 +2,21 @@
   "card_id": "black-bolt-gamageroge-ar-109",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 8000,
+      "high": 9000,
+      "avg": 8460,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 62,
+      "ask_low": 7500,
+      "ask_mid": 7750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 16172,
+      "psa10_as_of": "2026-12-06"
+    },
+    {
       "date": "2026-12-06",
       "low": 7900,
       "high": 8800,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 19784
-    },
-    {
-      "date": "2026-09-08",
-      "low": 8000,
-      "high": 8599,
-      "avg": 8237,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 74,
-      "ask_low": 7800,
-      "ask_mid": 7900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 21234
     }
   ],
   "sales_by_day": {
@@ -1381,7 +1382,8 @@
     "2026-11-18": 1,
     "2026-12-02": 2,
     "2026-12-03": 2,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 2,
@@ -1474,10 +1476,10 @@
     "2026-12-02": 1,
     "2026-12-03": 3,
     "2026-12-04": 2,
-    "2026-12-06": 1,
+    "2026-12-06": 3,
     "2026-12-05": 2
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 49737,
@@ -1485,12 +1487,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 21970,
-      "date": "2026-09-05",
+      "value": 21234,
+      "date": "2026-09-08",
       "source": "snkrdunk"
     },
     "since": "2026-07-21",
-    "records": 45,
-    "updated_at": "2026-09-05"
+    "records": 46,
+    "updated_at": "2026-09-08"
   }
 }

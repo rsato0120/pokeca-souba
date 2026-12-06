@@ -2,6 +2,16 @@
   "card_id": "raging-surf-085",
   "history": [
     {
+      "date": "2026-12-06",
+      "low": 4500,
+      "high": 4500,
+      "avg": 4500,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-05",
       "low": 4500,
       "high": 4500,
@@ -900,7 +910,7 @@
       "psa10": 9300,
       "psa10_as_of": "2026-12-03",
       "source": "snkrdunk",
-      "sample_count": 2,
+      "sample_count": 1,
       "price_basis": "transaction_day"
     },
     {
@@ -1861,7 +1871,8 @@
     "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 1,
@@ -2060,5 +2071,5 @@
     "2026-12-05": 1,
     "2026-12-04": 1
   },
-  "sales_fetched_at": "2026-12-06"
+  "sales_fetched_at": "2026-12-07"
 }

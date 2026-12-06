@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-umbreon-ex-sar-217",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 38000,
+      "high": 45000,
+      "avg": 41339,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 377,
+      "ask_low": 33000,
+      "ask_mid": 35500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 61220,
+      "psa10_as_of": "2026-12-06"
+    },
+    {
       "date": "2026-12-06",
       "low": 38000,
       "high": 45000,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 83335
-    },
-    {
-      "date": "2026-09-08",
-      "low": 48000,
-      "high": 60000,
-      "avg": 55069,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 387,
-      "ask_low": 46000,
-      "ask_mid": 52000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 97134
     }
   ],
   "sales_by_day": {
@@ -1451,7 +1452,9 @@
     "2026-12-02": 1,
     "2026-12-03": 2,
     "2026-12-05": 5,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-07": 1,
+    "2026-12-06": 3
   },
   "psa10_sales_by_day": {
     "2026-08-27": 5,
@@ -1476,7 +1479,6 @@
     "2026-08-10": 18,
     "2026-08-09": 10,
     "2026-08-08": 17,
-    "2026-08-07": 15,
     "2026-09-02": 42,
     "2026-09-01": 26,
     "2026-08-31": 15,
@@ -1575,9 +1577,9 @@
     "2026-12-03": 23,
     "2026-12-04": 18,
     "2026-12-05": 15,
-    "2026-12-06": 15
+    "2026-12-06": 22
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 105182,
@@ -1590,7 +1592,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 9,
-    "updated_at": "2026-09-05"
+    "records": 10,
+    "updated_at": "2026-09-08"
   }
 }

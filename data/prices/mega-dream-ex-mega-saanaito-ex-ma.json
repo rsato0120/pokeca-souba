@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-saanaito-ex-ma",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 1000,
+      "high": 1014,
+      "avg": 1014,
+      "source": "snkrdunk",
+      "sample_count": 7,
+      "on_sale": 132,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4406,
+      "psa10_as_of": "2026-12-07"
+    },
+    {
       "date": "2026-12-06",
       "low": 1000,
       "high": 1014,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 4935
-    },
-    {
-      "date": "2026-09-08",
-      "low": 1000,
-      "high": 1780,
-      "avg": 1254,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "on_sale": 154,
-      "ask_low": 1000,
-      "ask_mid": 1000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 4917
     }
   ],
   "sales_by_day": {
@@ -1344,7 +1345,6 @@
     "2026-08-11": 1,
     "2026-08-09": 1,
     "2026-08-08": 1,
-    "2026-08-07": 2,
     "2026-08-28": 1,
     "2026-08-29": 1,
     "2026-09-03": 1,
@@ -1391,7 +1391,6 @@
     "2026-08-10": 1,
     "2026-08-09": 11,
     "2026-08-08": 4,
-    "2026-08-07": 1,
     "2026-09-02": 9,
     "2026-09-01": 12,
     "2026-08-31": 13,
@@ -1490,9 +1489,10 @@
     "2026-12-03": 21,
     "2026-12-04": 15,
     "2026-12-05": 3,
-    "2026-12-06": 2
+    "2026-12-06": 3,
+    "2026-12-07": 2
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 13344,
@@ -1505,7 +1505,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 42,
-    "updated_at": "2026-09-05"
+    "records": 43,
+    "updated_at": "2026-09-08"
   }
 }

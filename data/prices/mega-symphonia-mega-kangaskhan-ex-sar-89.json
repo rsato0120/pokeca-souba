@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-mega-kangaskhan-ex-sar-89",
   "history": [
     {
+      "date": "2026-12-07",
+      "low": 1555,
+      "high": 2600,
+      "avg": 2198,
+      "source": "snkrdunk",
+      "sample_count": 20,
+      "on_sale": 70,
+      "ask_low": 2280,
+      "ask_mid": 2740,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 7098,
+      "psa10_as_of": "2026-12-06"
+    },
+    {
       "date": "2026-12-06",
       "low": 1555,
       "high": 2600,
@@ -1323,20 +1338,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 9285
-    },
-    {
-      "date": "2026-09-08",
-      "low": 2950,
-      "high": 3500,
-      "avg": 3108,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 82,
-      "ask_low": 3200,
-      "ask_mid": 3200,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 9285
     }
   ],
   "sales_by_day": {
@@ -1422,7 +1423,7 @@
     "2026-12-01": 2,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-06": 1,
+    "2026-12-06": 2,
     "2026-12-05": 1
   },
   "psa10_sales_by_day": {
@@ -1431,7 +1432,6 @@
     "2026-08-22": 2,
     "2026-08-18": 2,
     "2026-08-13": 1,
-    "2026-08-07": 2,
     "2026-08-25": 3,
     "2026-08-21": 2,
     "2026-08-26": 2,
@@ -1506,9 +1506,10 @@
     "2026-11-28": 1,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-05": 2
+    "2026-12-05": 2,
+    "2026-12-06": 2
   },
-  "sales_fetched_at": "2026-12-06",
+  "sales_fetched_at": "2026-12-07",
   "psa10_archived_extremes": {
     "high": {
       "value": 11363,
@@ -1516,12 +1517,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 9287,
-      "date": "2026-09-05",
+      "value": 9285,
+      "date": "2026-09-08",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 21,
-    "updated_at": "2026-09-05"
+    "records": 22,
+    "updated_at": "2026-09-08"
   }
 }
