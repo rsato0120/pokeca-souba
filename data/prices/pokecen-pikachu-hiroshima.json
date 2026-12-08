@@ -2,6 +2,21 @@
   "card_id": "pokecen-pikachu-hiroshima",
   "history": [
     {
+      "date": "2026-12-08",
+      "low": 8900,
+      "high": 11500,
+      "avg": 9932,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 376,
+      "ask_low": 7500,
+      "ask_mid": 8510,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 24108,
+      "psa10_as_of": "2026-12-07"
+    },
+    {
       "date": "2026-12-07",
       "low": 8900,
       "high": 11500,
@@ -1324,20 +1339,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 31653
-    },
-    {
-      "date": "2026-09-09",
-      "low": 10000,
-      "high": 12500,
-      "avg": 11293,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 455,
-      "ask_low": 9900,
-      "ask_mid": 11940,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 32476
     }
   ],
   "sales_by_day": {
@@ -1360,7 +1361,6 @@
     "2026-08-18": 3,
     "2026-08-11": 1,
     "2026-08-09": 1,
-    "2026-08-08": 1,
     "2026-09-02": 9,
     "2026-09-01": 4,
     "2026-08-31": 3,
@@ -1474,7 +1474,6 @@
     "2026-08-11": 15,
     "2026-08-10": 8,
     "2026-08-09": 5,
-    "2026-08-08": 6,
     "2026-08-28": 78,
     "2026-09-03": 114,
     "2026-09-02": 106,
@@ -1575,9 +1574,9 @@
     "2026-12-04": 12,
     "2026-12-05": 10,
     "2026-12-06": 3,
-    "2026-12-07": 30
+    "2026-12-07": 34
   },
-  "sales_fetched_at": "2026-12-07",
+  "sales_fetched_at": "2026-12-08",
   "psa10_archived_extremes": {
     "high": {
       "value": 97981,
@@ -1585,12 +1584,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 35520,
-      "date": "2026-09-05",
+      "value": 32476,
+      "date": "2026-09-09",
       "source": "snkrdunk"
     },
     "since": "2026-06-26",
-    "records": 70,
-    "updated_at": "2026-09-08"
+    "records": 71,
+    "updated_at": "2026-09-09"
   }
 }

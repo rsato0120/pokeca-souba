@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-pikachu-ex-sar-764",
   "history": [
     {
+      "date": "2026-12-08",
+      "low": 71999,
+      "high": 83300,
+      "avg": 76535,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "on_sale": 328,
+      "ask_low": 59999,
+      "ask_mid": 72000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 148916,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-07",
       "low": 66666,
       "high": 83300,
@@ -1324,20 +1339,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 257101
-    },
-    {
-      "date": "2026-09-09",
-      "low": 86000,
-      "high": 155000,
-      "avg": 120959,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 400,
-      "ask_low": 70000,
-      "ask_mid": 82000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 261362
     }
   ],
   "sales_by_day": {
@@ -1361,7 +1362,6 @@
     "2026-08-14": 4,
     "2026-08-12": 17,
     "2026-08-09": 6,
-    "2026-08-08": 4,
     "2026-09-03": 26,
     "2026-09-02": 20,
     "2026-09-01": 10,
@@ -1460,7 +1460,8 @@
     "2026-12-04": 4,
     "2026-12-05": 8,
     "2026-12-06": 12,
-    "2026-12-07": 7
+    "2026-12-07": 13,
+    "2026-12-08": 2
   },
   "psa10_sales_by_day": {
     "2026-08-25": 12,
@@ -1582,9 +1583,10 @@
     "2026-12-04": 17,
     "2026-12-05": 12,
     "2026-12-06": 9,
-    "2026-12-07": 2
+    "2026-12-07": 4,
+    "2026-12-08": 3
   },
-  "sales_fetched_at": "2026-12-07",
+  "sales_fetched_at": "2026-12-08",
   "psa10_archived_extremes": {
     "high": {
       "value": 432174,
@@ -1592,12 +1594,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 267655,
-      "date": "2026-09-08",
+      "value": 261362,
+      "date": "2026-09-09",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 21,
-    "updated_at": "2026-09-08"
+    "records": 22,
+    "updated_at": "2026-09-09"
   }
 }
