@@ -1,22 +1,30 @@
 {
   "product_id": "op18-938672",
-  "fetched_at": "2026-12-07T10:33:13.410Z",
+  "fetched_at": "2026-12-08T03:49:51.369Z",
   "history": [
     {
-      "date": "2026-12-07",
-      "avg": 8540,
-      "low": 6850,
+      "date": "2026-12-08",
+      "avg": 8357,
+      "low": 6800,
       "high": 9500,
       "source": "snkrdunk",
-      "sample_count": 31
+      "sample_count": 32
+    },
+    {
+      "date": "2026-12-07",
+      "avg": 8381,
+      "low": 6666,
+      "high": 9500,
+      "source": "snkrdunk",
+      "sample_count": 30
     },
     {
       "date": "2026-12-06",
-      "avg": 8853,
-      "low": 8333,
-      "high": 9799,
+      "avg": 8866,
+      "low": 7000,
+      "high": 9800,
       "source": "snkrdunk",
-      "sample_count": 37
+      "sample_count": 35
     },
     {
       "date": "2026-12-05",
@@ -36,35 +44,35 @@
     },
     {
       "date": "2026-12-03",
-      "avg": 8882,
-      "low": 7000,
-      "high": 9800,
-      "source": "snkrdunk",
-      "sample_count": 35
-    },
-    {
-      "date": "2026-12-02",
-      "avg": 8869,
+      "avg": 8881,
       "low": 7000,
       "high": 9800,
       "source": "snkrdunk",
       "sample_count": 34
+    },
+    {
+      "date": "2026-12-02",
+      "avg": 8868,
+      "low": 7000,
+      "high": 9800,
+      "source": "snkrdunk",
+      "sample_count": 33
     },
     {
       "date": "2026-12-01",
       "avg": 8921,
-      "low": 8780,
+      "low": 6850,
       "high": 9800,
       "source": "snkrdunk",
-      "sample_count": 31
+      "sample_count": 30
     },
     {
       "date": "2026-11-30",
-      "avg": 9102,
+      "avg": 9108,
       "low": 8888,
       "high": 9990,
       "source": "snkrdunk",
-      "sample_count": 34
+      "sample_count": 33
     },
     {
       "date": "2026-11-29",
@@ -141,11 +149,13 @@
   ],
   "raw_archived_extremes": null,
   "sales_by_day": {
-    "2026-12-06": 2,
+    "2026-12-08": 2,
+    "2026-12-07": 5,
+    "2026-12-06": 1,
     "2026-12-03": 1,
     "2026-12-02": 3,
     "2026-12-01": 3,
-    "2026-11-30": 6,
+    "2026-11-30": 5,
     "2026-11-29": 6,
     "2026-11-28": 6,
     "2026-11-27": 2,
@@ -155,13 +165,12 @@
     "2026-11-23": 17,
     "2026-11-22": 15,
     "2026-11-21": 15,
-    "2026-11-20": 1,
-    "2026-12-07": 2
+    "2026-11-20": 1
   },
   "coverage_start": "2026-11-20",
   "complete": true,
   "psa10_history": [],
   "psa10_sales_by_day": {},
   "psa10_archived_extremes": null,
-  "psa10_fetched_at": "2026-12-07T10:50:10.826Z"
+  "psa10_fetched_at": "2026-12-08T04:03:28.350Z"
 }
