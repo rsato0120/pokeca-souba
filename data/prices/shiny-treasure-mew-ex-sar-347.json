@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-mew-ex-sar-347",
   "history": [
     {
+      "date": "2026-12-09",
+      "low": 52000,
+      "high": 76574,
+      "avg": 62239,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 95,
+      "ask_low": 47500,
+      "ask_mid": 59999,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 108307,
+      "psa10_as_of": "2026-12-09"
+    },
+    {
       "date": "2026-12-08",
       "low": 52000,
       "high": 76574,
@@ -1325,20 +1340,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 128164
-    },
-    {
-      "date": "2026-09-10",
-      "low": 58900,
-      "high": 77777,
-      "avg": 66889,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 95,
-      "ask_low": 43000,
-      "ask_mid": 59900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 130890
     }
   ],
   "sales_by_day": {
@@ -1349,7 +1350,6 @@
     "2026-08-23": 1,
     "2026-08-22": 2,
     "2026-08-13": 2,
-    "2026-08-09": 1,
     "2026-08-26": 1,
     "2026-08-27": 2,
     "2026-08-29": 2,
@@ -1460,7 +1460,6 @@
     "2026-08-12": 5,
     "2026-08-11": 3,
     "2026-08-10": 1,
-    "2026-08-09": 4,
     "2026-09-03": 4,
     "2026-09-02": 6,
     "2026-09-01": 3,
@@ -1560,9 +1559,10 @@
     "2026-12-04": 1,
     "2026-12-06": 2,
     "2026-12-07": 4,
-    "2026-12-08": 1
+    "2026-12-08": 3,
+    "2026-12-09": 1
   },
-  "sales_fetched_at": "2026-12-08",
+  "sales_fetched_at": "2026-12-09",
   "psa10_archived_extremes": {
     "high": {
       "value": 150240,
@@ -1570,12 +1570,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 131940,
-      "date": "2026-09-09",
+      "value": 130890,
+      "date": "2026-09-10",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 18,
-    "updated_at": "2026-09-09"
+    "records": 19,
+    "updated_at": "2026-09-10"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-mewtwo-ex-22",
   "history": [
     {
+      "date": "2026-12-09",
+      "low": 1600,
+      "high": 4800,
+      "avg": 3925,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 187,
+      "ask_low": 4800,
+      "ask_mid": 5650,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10114,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-08",
       "low": 1600,
       "high": 4800,
@@ -1305,17 +1320,6 @@
       "ask_low": 5600,
       "ask_mid": 9500,
       "psa10": 24894
-    },
-    {
-      "date": "2026-08-22",
-      "low": 9833,
-      "high": 12019,
-      "avg": 10926,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "ask_low": 5600,
-      "ask_mid": 9500,
-      "psa10": 23477
     }
   ],
   "sales_by_day": {
@@ -1454,7 +1458,22 @@
     "2026-12-04": 8,
     "2026-12-06": 10,
     "2026-12-07": 8,
-    "2026-12-08": 2
+    "2026-12-08": 4
   },
-  "sales_fetched_at": "2026-12-08"
+  "sales_fetched_at": "2026-12-09",
+  "psa10_archived_extremes": {
+    "high": {
+      "value": 23477,
+      "date": "2026-08-22",
+      "source": "snkrdunk"
+    },
+    "low": {
+      "value": 23477,
+      "date": "2026-08-22",
+      "source": "snkrdunk"
+    },
+    "since": "2026-08-22",
+    "records": 1,
+    "updated_at": "2026-08-22"
+  }
 }

@@ -2,6 +2,16 @@
   "card_id": "triplet-beat-080",
   "history": [
     {
+      "date": "2026-12-08",
+      "low": 16000,
+      "high": 16000,
+      "avg": 16000,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-07",
       "low": 16000,
       "high": 16000,
@@ -14,10 +24,10 @@
     {
       "date": "2026-12-06",
       "low": 11000,
-      "high": 11000,
-      "avg": 11000,
+      "high": 17000,
+      "avg": 14000,
       "source": "snkrdunk",
-      "sample_count": 1,
+      "sample_count": 3,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
     },
@@ -890,47 +900,47 @@
       "sample_count": 3,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-06-18",
-      "low": 20500,
-      "high": 20500,
-      "avg": 20500,
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
     }
   ],
   "psa10_history": [
     {
+      "date": "2026-12-09",
+      "low": 0,
+      "high": 0,
+      "psa10": 25599,
+      "psa10_as_of": "2026-12-09",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-08",
       "low": 0,
       "high": 0,
-      "psa10": 25450,
+      "psa10": 24960,
       "psa10_as_of": "2026-12-08",
       "source": "snkrdunk",
-      "sample_count": 4,
+      "sample_count": 5,
       "price_basis": "transaction_day"
     },
     {
       "date": "2026-12-07",
       "low": 0,
       "high": 0,
-      "psa10": 23000,
+      "psa10": 24760,
       "psa10_as_of": "2026-12-07",
       "source": "snkrdunk",
-      "sample_count": 1,
+      "sample_count": 5,
       "price_basis": "transaction_day"
     },
     {
       "date": "2026-12-06",
       "low": 0,
       "high": 0,
-      "psa10": 24767,
+      "psa10": 24867,
       "psa10_as_of": "2026-12-06",
       "source": "snkrdunk",
-      "sample_count": 6,
+      "sample_count": 3,
       "price_basis": "transaction_day"
     },
     {
@@ -1792,16 +1802,6 @@
       "source": "snkrdunk",
       "sample_count": 12,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-09-07",
-      "low": 0,
-      "high": 0,
-      "psa10": 42064,
-      "psa10_as_of": "2026-09-07",
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -2504,7 +2504,8 @@
     "2026-12-04": 3,
     "2026-12-05": 2,
     "2026-12-06": 3,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
   "psa10_sales_by_day": {
     "2026-10-25": 2,
@@ -3355,7 +3356,8 @@
     "2026-12-05": 5,
     "2026-12-06": 8,
     "2026-12-07": 5,
-    "2026-12-08": 4
+    "2026-12-08": 5,
+    "2026-12-09": 1
   },
-  "sales_fetched_at": "2026-12-08"
+  "sales_fetched_at": "2026-12-09"
 }

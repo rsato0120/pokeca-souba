@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-mega-meganium-ex-sar-761",
   "history": [
     {
+      "date": "2026-12-09",
+      "low": 7400,
+      "high": 9000,
+      "avg": 8400,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 50,
+      "ask_low": 6500,
+      "ask_mid": 6950,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17530,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-08",
       "low": 7400,
       "high": 9000,
@@ -1325,20 +1340,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 17467
-    },
-    {
-      "date": "2026-09-10",
-      "low": 11500,
-      "high": 17000,
-      "avg": 14108,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 66,
-      "ask_low": 8899,
-      "ask_mid": 9449,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 17467
     }
   ],
   "sales_by_day": {
@@ -1402,7 +1403,8 @@
     "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-02": 1,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 1,
@@ -1474,7 +1476,7 @@
     "2026-12-05": 1,
     "2026-12-08": 1
   },
-  "sales_fetched_at": "2026-12-08",
+  "sales_fetched_at": "2026-12-09",
   "psa10_archived_extremes": {
     "high": {
       "value": 50292,
@@ -1482,12 +1484,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 17742,
-      "date": "2026-09-09",
+      "value": 17467,
+      "date": "2026-09-10",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 22,
-    "updated_at": "2026-09-09"
+    "records": 23,
+    "updated_at": "2026-09-10"
   }
 }

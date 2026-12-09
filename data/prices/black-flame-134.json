@@ -2,6 +2,21 @@
   "card_id": "black-flame-134",
   "history": [
     {
+      "date": "2026-12-09",
+      "low": 29500,
+      "high": 45000,
+      "avg": 38631,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "on_sale": 173,
+      "ask_low": 26200,
+      "ask_mid": 31950,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 54609,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-08",
       "low": 29500,
       "high": 45000,
@@ -1325,23 +1340,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 81197
-    },
-    {
-      "date": "2026-09-10",
-      "low": 30000,
-      "high": 49800,
-      "avg": 40206,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 155,
-      "ask_low": 27000,
-      "ask_mid": 34000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 86296
     }
   ],
-  "sales_fetched_at": "2026-12-08",
+  "sales_fetched_at": "2026-12-09",
   "sales_by_day": {
     "2026-09-09": 1,
     "2026-09-08": 2,
@@ -1436,7 +1437,6 @@
     "2026-08-12": 3,
     "2026-08-11": 3,
     "2026-08-10": 6,
-    "2026-08-09": 5,
     "2026-09-10": 5,
     "2026-09-07": 1,
     "2026-09-11": 9,
@@ -1525,6 +1525,21 @@
     "2026-12-05": 3,
     "2026-12-06": 4,
     "2026-12-07": 8,
-    "2026-12-08": 9
+    "2026-12-08": 15
+  },
+  "psa10_archived_extremes": {
+    "high": {
+      "value": 86296,
+      "date": "2026-09-10",
+      "source": "snkrdunk"
+    },
+    "low": {
+      "value": 86296,
+      "date": "2026-09-10",
+      "source": "snkrdunk"
+    },
+    "since": "2026-09-10",
+    "records": 1,
+    "updated_at": "2026-09-10"
   }
 }

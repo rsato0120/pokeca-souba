@@ -2,6 +2,21 @@
   "card_id": "electric-breaker-122",
   "history": [
     {
+      "date": "2026-12-09",
+      "low": 5980,
+      "high": 7500,
+      "avg": 6490,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 136,
+      "ask_low": 4500,
+      "ask_mid": 5500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17694,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-08",
       "low": 5980,
       "high": 7500,
@@ -1325,23 +1340,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 16211
-    },
-    {
-      "date": "2026-09-10",
-      "low": 5500,
-      "high": 8500,
-      "avg": 7322,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 161,
-      "ask_low": 5500,
-      "ask_mid": 6222,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16211
     }
   ],
-  "sales_fetched_at": "2026-12-08",
+  "sales_fetched_at": "2026-12-09",
   "sales_by_day": {
     "2026-09-09": 1,
     "2026-08-26": 1,
@@ -1404,7 +1405,6 @@
     "2026-08-12": 3,
     "2026-08-11": 3,
     "2026-08-10": 5,
-    "2026-08-09": 1,
     "2026-09-10": 4,
     "2026-09-08": 4,
     "2026-09-06": 2,
@@ -1492,6 +1492,21 @@
     "2026-12-06": 1,
     "2026-12-05": 2,
     "2026-12-07": 6,
-    "2026-12-08": 1
+    "2026-12-08": 7
+  },
+  "psa10_archived_extremes": {
+    "high": {
+      "value": 16211,
+      "date": "2026-09-10",
+      "source": "snkrdunk"
+    },
+    "low": {
+      "value": 16211,
+      "date": "2026-09-10",
+      "source": "snkrdunk"
+    },
+    "since": "2026-09-10",
+    "records": 1,
+    "updated_at": "2026-09-10"
   }
 }
