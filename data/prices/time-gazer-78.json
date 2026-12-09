@@ -2,6 +2,16 @@
   "card_id": "time-gazer-78",
   "history": [
     {
+      "date": "2026-12-09",
+      "low": 1800,
+      "high": 1800,
+      "avg": 1800,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-09-25",
       "low": 3000,
       "high": 3000,
@@ -890,16 +900,6 @@
       "sample_count": 1,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2023-04-19",
-      "low": 21500,
-      "high": 21500,
-      "avg": 21500,
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
     }
   ],
   "psa10_history": [
@@ -907,20 +907,20 @@
       "date": "2026-12-08",
       "low": 0,
       "high": 0,
-      "psa10": 8316,
+      "psa10": 7500,
       "psa10_as_of": "2026-12-08",
       "source": "snkrdunk",
-      "sample_count": 5,
+      "sample_count": 1,
       "price_basis": "transaction_day"
     },
     {
       "date": "2026-12-07",
       "low": 0,
       "high": 0,
-      "psa10": 7000,
+      "psa10": 8520,
       "psa10_as_of": "2026-12-07",
       "source": "snkrdunk",
-      "sample_count": 1,
+      "sample_count": 4,
       "price_basis": "transaction_day"
     },
     {
@@ -1940,7 +1940,8 @@
     "2022-10-05": 1,
     "2022-10-02": 1,
     "2022-10-01": 1,
-    "2022-09-29": 2
+    "2022-09-29": 2,
+    "2026-12-09": 1
   },
   "psa10_sales_by_day": {
     "2026-11-01": 2,
