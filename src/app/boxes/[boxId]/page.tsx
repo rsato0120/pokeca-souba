@@ -61,7 +61,10 @@ export default async function BoxPage(props: PageProps<'/boxes/[boxId]'>) {
   if (!box) notFound()
 
   const cards = getAllCards().filter((c) => c.box_id === boxId)
-  const cardsWithForecast = cards.map((card) => ({
+  const listedCards = boxId === 'hadou_seeker'
+    ? cards.filter((card) => card.rarity !== 'C' && card.rarity !== 'U')
+    : cards
+  const cardsWithForecast = listedCards.map((card) => ({
     card,
     forecast: getForecast(getCardSlug(card)),
     currentPrice: (() => {
@@ -72,7 +75,7 @@ export default async function BoxPage(props: PageProps<'/boxes/[boxId]'>) {
 
   // 一覧の各行に添える直近の値動き（極小の折れ線）
   const sparks: Record<string, number[]> = {}
-  for (const card of cards) {
+  for (const card of listedCards) {
     const s = sparkSeries(getPriceHistory(getCardSlug(card))?.history ?? [])
     if (s.length >= 2) sparks[card.id] = s
   }
@@ -299,7 +302,7 @@ export default async function BoxPage(props: PageProps<'/boxes/[boxId]'>) {
                 ? `定価 ¥${(box.msrp_yen ?? box.pack_price_yen).toLocaleString()}`
                 : box.price_unknown ? '定価未確認' : '定価なし（キャンペーン配布）'}
             </span>
-            <span>{cards.length}枚収録（掲載中）</span>
+            <span>{listedCards.length}枚収録（掲載中）</span>
           </div>
         </div>
       </div>
