@@ -1,14 +1,22 @@
 {
   "product_id": "op18-937302",
-  "fetched_at": "2026-12-09T13:40:25.403Z",
+  "fetched_at": "2026-12-10T05:17:53.036Z",
   "history": [
     {
-      "date": "2026-12-09",
-      "avg": 71124,
-      "low": 54800,
+      "date": "2026-12-10",
+      "avg": 71237,
+      "low": 57000,
       "high": 85000,
       "source": "snkrdunk",
-      "sample_count": 30
+      "sample_count": 31
+    },
+    {
+      "date": "2026-12-09",
+      "avg": 70717,
+      "low": 55555,
+      "high": 85000,
+      "source": "snkrdunk",
+      "sample_count": 31
     },
     {
       "date": "2026-12-08",
@@ -28,11 +36,11 @@
     },
     {
       "date": "2026-12-06",
-      "avg": 70911,
-      "low": 55000,
-      "high": 85000,
+      "avg": 74715,
+      "low": 58000,
+      "high": 87000,
       "source": "snkrdunk",
-      "sample_count": 32
+      "sample_count": 38
     },
     {
       "date": "2026-12-05",
@@ -157,10 +165,11 @@
   ],
   "raw_archived_extremes": null,
   "sales_by_day": {
-    "2026-12-09": 5,
+    "2026-12-10": 3,
+    "2026-12-09": 6,
     "2026-12-08": 2,
-    "2026-12-07": 5,
-    "2026-12-06": 5,
+    "2026-12-07": 8,
+    "2026-12-06": 2,
     "2026-12-05": 2,
     "2026-12-04": 8,
     "2026-12-03": 3,
@@ -181,7 +190,9 @@
   "coverage_start": "2026-11-20",
   "complete": true,
   "psa10_history": [],
-  "psa10_sales_by_day": {},
+  "psa10_sales_by_day": {
+    "2026-12-10": 1
+  },
   "psa10_archived_extremes": null,
-  "psa10_fetched_at": "2026-12-09T13:57:00.603Z"
+  "psa10_fetched_at": "2026-12-10T05:30:00.663Z"
 }
