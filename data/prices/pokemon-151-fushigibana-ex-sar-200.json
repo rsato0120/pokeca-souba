@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-fushigibana-ex-sar-200",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 13500,
+      "high": 15000,
+      "avg": 14021,
+      "source": "snkrdunk",
+      "sample_count": 12,
+      "on_sale": 71,
+      "ask_low": 10000,
+      "ask_mid": 12500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 27683,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-09",
       "low": 13500,
       "high": 15500,
@@ -1326,20 +1341,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 29867
-    },
-    {
-      "date": "2026-09-11",
-      "low": 13800,
-      "high": 19000,
-      "avg": 16900,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 79,
-      "ask_low": 9999,
-      "ask_mid": 15000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 29867
     }
   ],
   "sales_by_day": {
@@ -1400,7 +1401,6 @@
     "2026-08-16": 1,
     "2026-08-12": 3,
     "2026-08-11": 1,
-    "2026-08-10": 2,
     "2026-08-23": 4,
     "2026-08-22": 3,
     "2026-08-21": 3,
@@ -1499,7 +1499,7 @@
     "2026-12-05": 2,
     "2026-12-08": 1
   },
-  "sales_fetched_at": "2026-12-09",
+  "sales_fetched_at": "2026-12-10",
   "psa10_archived_extremes": {
     "high": {
       "value": 49061,
@@ -1512,7 +1512,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 70,
-    "updated_at": "2026-09-10"
+    "records": 71,
+    "updated_at": "2026-09-11"
   }
 }

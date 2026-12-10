@@ -2,6 +2,21 @@
   "card_id": "inferno-x-hikari-sar",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 2600,
+      "high": 3188,
+      "avg": 2841,
+      "source": "snkrdunk",
+      "sample_count": 7,
+      "on_sale": 111,
+      "ask_low": 2200,
+      "ask_mid": 2490,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 7569,
+      "psa10_as_of": "2026-12-09"
+    },
+    {
       "date": "2026-12-09",
       "low": 2600,
       "high": 3188,
@@ -1326,20 +1341,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 8838
-    },
-    {
-      "date": "2026-09-11",
-      "low": 2670,
-      "high": 3500,
-      "avg": 3006,
-      "source": "snkrdunk",
-      "sample_count": 24,
-      "on_sale": 108,
-      "ask_low": 3000,
-      "ask_mid": 3300,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 8932
     }
   ],
   "sales_by_day": {
@@ -1413,7 +1414,6 @@
     "2026-08-13": 1,
     "2026-08-12": 2,
     "2026-08-11": 2,
-    "2026-08-10": 5,
     "2026-09-02": 3,
     "2026-09-01": 3,
     "2026-08-31": 3,
@@ -1500,9 +1500,10 @@
     "2026-12-05": 4,
     "2026-12-06": 2,
     "2026-12-08": 4,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-09": 1
   },
-  "sales_fetched_at": "2026-12-09",
+  "sales_fetched_at": "2026-12-10",
   "psa10_archived_extremes": {
     "high": {
       "value": 17309,
@@ -1510,12 +1511,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 9143,
-      "date": "2026-09-09",
+      "value": 8932,
+      "date": "2026-09-11",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 72,
-    "updated_at": "2026-09-10"
+    "records": 73,
+    "updated_at": "2026-09-11"
   }
 }

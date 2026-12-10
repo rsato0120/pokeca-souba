@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-mistys-determination-sr",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 1500,
+      "high": 1999,
+      "avg": 1771,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 66,
+      "ask_low": 1000,
+      "ask_mid": 1200,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 12331,
+      "psa10_as_of": "2026-12-08"
+    },
+    {
       "date": "2026-12-09",
       "low": 1500,
       "high": 1999,
@@ -1322,20 +1337,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 22077
-    },
-    {
-      "date": "2026-09-05",
-      "low": 1600,
-      "high": 2000,
-      "avg": 1925,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 78,
-      "ask_low": 1000,
-      "ask_mid": 1350,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 23530
     }
   ],
   "sales_by_day": {
@@ -1346,7 +1347,6 @@
     "2026-08-16": 3,
     "2026-08-14": 3,
     "2026-08-11": 1,
-    "2026-08-10": 1,
     "2026-08-12": 1,
     "2026-08-25": 2,
     "2026-08-26": 3,
@@ -1401,7 +1401,8 @@
     "2026-12-02": 1,
     "2026-12-06": 1,
     "2026-12-07": 2,
-    "2026-12-08": 3
+    "2026-12-08": 3,
+    "2026-12-09": 2
   },
   "psa10_sales_by_day": {
     "2026-08-24": 1,
@@ -1468,7 +1469,7 @@
     "2026-12-07": 1,
     "2026-12-08": 3
   },
-  "sales_fetched_at": "2026-12-09",
+  "sales_fetched_at": "2026-12-10",
   "psa10_archived_extremes": {
     "high": {
       "value": 37222,
@@ -1476,12 +1477,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 24171,
-      "date": "2026-09-04",
+      "value": 23530,
+      "date": "2026-09-05",
       "source": "snkrdunk"
     },
     "since": "2026-07-20",
-    "records": 46,
-    "updated_at": "2026-09-04"
+    "records": 47,
+    "updated_at": "2026-09-05"
   }
 }

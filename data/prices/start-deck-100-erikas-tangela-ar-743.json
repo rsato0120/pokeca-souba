@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-erikas-tangela-ar-743",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 2480,
+      "high": 3200,
+      "avg": 2827,
+      "source": "snkrdunk",
+      "sample_count": 14,
+      "on_sale": 88,
+      "ask_low": 2500,
+      "ask_mid": 2740,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 11408,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-09",
       "low": 2480,
       "high": 3200,
@@ -1326,20 +1341,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 18240
-    },
-    {
-      "date": "2026-09-11",
-      "low": 3500,
-      "high": 5500,
-      "avg": 4613,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 103,
-      "ask_low": 3999,
-      "ask_mid": 6000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 18450
     }
   ],
   "sales_by_day": {
@@ -1423,7 +1424,6 @@
     "2026-08-16": 6,
     "2026-08-14": 1,
     "2026-08-13": 2,
-    "2026-08-10": 1,
     "2026-08-25": 4,
     "2026-08-29": 1,
     "2026-08-28": 8,
@@ -1496,9 +1496,10 @@
     "2026-12-02": 1,
     "2026-12-03": 1,
     "2026-12-07": 4,
-    "2026-12-08": 4
+    "2026-12-08": 4,
+    "2026-12-10": 1
   },
-  "sales_fetched_at": "2026-12-09",
+  "sales_fetched_at": "2026-12-10",
   "psa10_archived_extremes": {
     "high": {
       "value": 32125,
@@ -1506,12 +1507,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 18690,
-      "date": "2026-09-05",
+      "value": 18450,
+      "date": "2026-09-11",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 23,
-    "updated_at": "2026-09-10"
+    "records": 24,
+    "updated_at": "2026-09-11"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "inferno-x-mega-charizard-x-ex-mur",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 78000,
+      "high": 149999,
+      "avg": 116804,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 244,
+      "ask_low": 66999,
+      "ask_mid": 78889,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 323093,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-09",
       "low": 78000,
       "high": 150000,
@@ -1326,20 +1341,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 389417
-    },
-    {
-      "date": "2026-09-11",
-      "low": 130000,
-      "high": 217000,
-      "avg": 178259,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 299,
-      "ask_low": 95000,
-      "ask_mid": 99999,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 401644
     }
   ],
   "sales_by_day": {
@@ -1351,7 +1352,6 @@
     "2026-08-15": 2,
     "2026-08-14": 2,
     "2026-08-12": 1,
-    "2026-08-10": 1,
     "2026-08-19": 1,
     "2026-08-16": 2,
     "2026-08-11": 1,
@@ -1456,7 +1456,8 @@
     "2026-12-06": 6,
     "2026-12-08": 4,
     "2026-12-07": 3,
-    "2026-12-09": 2
+    "2026-12-09": 2,
+    "2026-12-10": 5
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
@@ -1556,9 +1557,10 @@
     "2026-12-04": 3,
     "2026-12-07": 2,
     "2026-12-08": 6,
-    "2026-12-09": 2
+    "2026-12-09": 5,
+    "2026-12-10": 4
   },
-  "sales_fetched_at": "2026-12-09",
+  "sales_fetched_at": "2026-12-10",
   "psa10_archived_extremes": {
     "high": {
       "value": 501375,
@@ -1566,12 +1568,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 420690,
-      "date": "2026-09-09",
+      "value": 401644,
+      "date": "2026-09-11",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 74,
-    "updated_at": "2026-09-10"
+    "records": 75,
+    "updated_at": "2026-09-11"
   }
 }

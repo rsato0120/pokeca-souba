@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-ruchaburu-ex-sar",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 31,
+      "ask_low": 1500,
+      "ask_mid": 1500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5152,
+      "psa10_as_of": "2026-12-09"
+    },
+    {
       "date": "2026-12-09",
       "low": 1000,
       "high": 1000,
@@ -1254,17 +1269,6 @@
       "ask_low": 1700,
       "ask_mid": 2400,
       "psa10": 9845
-    },
-    {
-      "date": "2026-07-26",
-      "low": 1150,
-      "high": 1560,
-      "avg": 1365,
-      "source": "mercari",
-      "sold_total": 1087,
-      "ask_low": 1700,
-      "ask_mid": 2400,
-      "psa10": 9897
     }
   ],
   "sales_by_day": {
@@ -1272,7 +1276,6 @@
     "2026-08-13": 2,
     "2026-08-12": 1,
     "2026-08-11": 1,
-    "2026-08-10": 2,
     "2026-09-11": 1,
     "2026-09-12": 2,
     "2026-09-13": 1,
@@ -1360,7 +1363,7 @@
     "2026-12-09": 1,
     "2026-12-08": 1
   },
-  "sales_fetched_at": "2026-12-09",
+  "sales_fetched_at": "2026-12-10",
   "psa10_archived_extremes": {
     "high": {
       "value": 11197,
@@ -1368,12 +1371,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 9933,
-      "date": "2026-07-24",
+      "value": 9897,
+      "date": "2026-07-26",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 32,
-    "updated_at": "2026-07-25"
+    "records": 33,
+    "updated_at": "2026-07-26"
   }
 }
