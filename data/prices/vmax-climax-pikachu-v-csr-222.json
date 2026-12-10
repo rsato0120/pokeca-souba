@@ -2,6 +2,21 @@
   "card_id": "vmax-climax-pikachu-v-csr-222",
   "history": [
     {
+      "date": "2026-12-11",
+      "low": 13000,
+      "high": 18000,
+      "avg": 15661,
+      "source": "snkrdunk",
+      "sample_count": 18,
+      "on_sale": 97,
+      "ask_low": 8500,
+      "ask_mid": 13000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 48652,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-10",
       "low": 14500,
       "high": 18000,
@@ -1317,20 +1332,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 38953
-    },
-    {
-      "date": "2026-08-31",
-      "low": 15800,
-      "high": 19999,
-      "avg": 18711,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 127,
-      "ask_low": 11999,
-      "ask_mid": 14000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 38953
     }
   ],
   "sales_by_day": {
@@ -1378,7 +1379,8 @@
     "2026-12-08": 2,
     "2026-12-07": 1,
     "2026-12-10": 1,
-    "2026-12-09": 1
+    "2026-12-09": 2,
+    "2026-12-11": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 11,
@@ -1397,7 +1399,6 @@
     "2026-08-14": 7,
     "2026-08-13": 5,
     "2026-08-12": 7,
-    "2026-08-11": 2,
     "2026-09-02": 1,
     "2026-08-31": 1,
     "2026-09-03": 3,
@@ -1489,9 +1490,9 @@
     "2026-12-07": 1,
     "2026-12-08": 3,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 4
   },
-  "sales_fetched_at": "2026-12-10",
+  "sales_fetched_at": "2026-12-11",
   "psa10_archived_extremes": {
     "high": {
       "value": 53740,
@@ -1499,12 +1500,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 39078,
-      "date": "2026-08-29",
+      "value": 38953,
+      "date": "2026-08-31",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 10,
-    "updated_at": "2026-08-30"
+    "records": 11,
+    "updated_at": "2026-08-31"
   }
 }

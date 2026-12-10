@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-mega-greninja-ex-mur",
   "history": [
     {
+      "date": "2026-12-11",
+      "low": 34000,
+      "high": 45000,
+      "avg": 38966,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 180,
+      "ask_low": 25500,
+      "ask_mid": 35167,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 100015,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-10",
       "low": 34444,
       "high": 45000,
@@ -1327,20 +1342,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 120085
-    },
-    {
-      "date": "2026-09-12",
-      "low": 45000,
-      "high": 65000,
-      "avg": 56559,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 208,
-      "ask_low": 37500,
-      "ask_mid": 48250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 122355
     }
   ],
   "sales_by_day": {
@@ -1350,7 +1351,6 @@
     "2026-08-20": 4,
     "2026-08-13": 1,
     "2026-08-12": 1,
-    "2026-08-11": 2,
     "2026-08-24": 1,
     "2026-08-14": 1,
     "2026-08-16": 2,
@@ -1434,7 +1434,9 @@
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 4,
+    "2026-12-08": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 2,
@@ -1542,9 +1544,9 @@
     "2026-12-06": 2,
     "2026-12-08": 1,
     "2026-12-09": 2,
-    "2026-12-10": 1
+    "2026-12-10": 2
   },
-  "sales_fetched_at": "2026-12-10",
+  "sales_fetched_at": "2026-12-11",
   "psa10_archived_extremes": {
     "high": {
       "value": 222600,
@@ -1552,12 +1554,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 124315,
-      "date": "2026-09-11",
+      "value": 122355,
+      "date": "2026-09-12",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 76,
-    "updated_at": "2026-09-11"
+    "records": 77,
+    "updated_at": "2026-09-12"
   }
 }

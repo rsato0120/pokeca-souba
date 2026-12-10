@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-darkrai-ex-mur",
   "history": [
     {
+      "date": "2026-12-11",
+      "low": 23000,
+      "high": 32200,
+      "avg": 27449,
+      "source": "snkrdunk",
+      "sample_count": 24,
+      "on_sale": 145,
+      "ask_low": 20500,
+      "ask_mid": 23778,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 57058,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-10",
       "low": 23000,
       "high": 32200,
@@ -1327,20 +1342,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 83679
-    },
-    {
-      "date": "2026-09-12",
-      "low": 35000,
-      "high": 53000,
-      "avg": 41598,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 165,
-      "ask_low": 24000,
-      "ask_mid": 33000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 85479
     }
   ],
   "sales_by_day": {
@@ -1353,7 +1354,6 @@
     "2026-08-16": 1,
     "2026-08-15": 1,
     "2026-08-14": 2,
-    "2026-08-11": 2,
     "2026-08-19": 2,
     "2026-08-18": 1,
     "2026-08-26": 2,
@@ -1440,7 +1440,8 @@
     "2026-12-02": 2,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-10": 2
   },
   "psa10_sales_by_day": {
     "2026-08-24": 4,
@@ -1556,9 +1557,11 @@
     "2026-12-04": 6,
     "2026-12-06": 2,
     "2026-12-07": 3,
-    "2026-12-08": 2
+    "2026-12-08": 2,
+    "2026-12-10": 4,
+    "2026-12-09": 1
   },
-  "sales_fetched_at": "2026-12-10",
+  "sales_fetched_at": "2026-12-11",
   "psa10_archived_extremes": {
     "high": {
       "value": 356347,
@@ -1566,12 +1569,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 88980,
-      "date": "2026-09-11",
+      "value": 85479,
+      "date": "2026-09-12",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 76,
-    "updated_at": "2026-09-11"
+    "records": 77,
+    "updated_at": "2026-09-12"
   }
 }

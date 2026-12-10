@@ -2,6 +2,16 @@
   "card_id": "time-gazer-78",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 1800,
+      "high": 1800,
+      "avg": 1800,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-09",
       "low": 1800,
       "high": 1800,
@@ -888,16 +898,6 @@
       "avg": 22100,
       "source": "snkrdunk",
       "sample_count": 2,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2023-04-21",
-      "low": 20800,
-      "high": 20800,
-      "avg": 20800,
-      "source": "snkrdunk",
-      "sample_count": 1,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
     }
@@ -1941,7 +1941,8 @@
     "2022-10-02": 1,
     "2022-10-01": 1,
     "2022-09-29": 2,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 1
   },
   "psa10_sales_by_day": {
     "2026-11-01": 2,
@@ -2353,5 +2354,5 @@
     "2026-12-10": 3,
     "2026-12-09": 1
   },
-  "sales_fetched_at": "2026-12-10"
+  "sales_fetched_at": "2026-12-11"
 }

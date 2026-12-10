@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-mew-ur-30",
   "history": [
     {
+      "date": "2026-12-11",
+      "low": 15000,
+      "high": 33000,
+      "avg": 24250,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 209,
+      "ask_low": 10000,
+      "ask_mid": 13100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 49580,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-10",
       "low": 15000,
       "high": 33000,
@@ -1327,20 +1342,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 56339
-    },
-    {
-      "date": "2026-09-12",
-      "low": 22000,
-      "high": 40000,
-      "avg": 30129,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 224,
-      "ask_low": 17000,
-      "ask_mid": 19000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 58715
     }
   ],
   "sales_by_day": {
@@ -1500,7 +1501,7 @@
     "2026-12-10": 8,
     "2026-12-09": 1
   },
-  "sales_fetched_at": "2026-12-10",
+  "sales_fetched_at": "2026-12-11",
   "psa10_archived_extremes": {
     "high": {
       "value": 83708,
@@ -1508,12 +1509,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 61135,
-      "date": "2026-09-11",
+      "value": 58715,
+      "date": "2026-09-12",
       "source": "snkrdunk"
     },
     "since": "2026-08-21",
-    "records": 18,
-    "updated_at": "2026-09-11"
+    "records": 19,
+    "updated_at": "2026-09-12"
   }
 }

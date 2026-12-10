@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-glaceon-ex-sar-206",
   "history": [
     {
+      "date": "2026-12-11",
+      "low": 6500,
+      "high": 7600,
+      "avg": 6987,
+      "source": "snkrdunk",
+      "sample_count": 24,
+      "on_sale": 81,
+      "ask_low": 6100,
+      "ask_mid": 6650,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17468,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-10",
       "low": 6500,
       "high": 7600,
@@ -1327,20 +1342,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 14380
-    },
-    {
-      "date": "2026-09-12",
-      "low": 7400,
-      "high": 9000,
-      "avg": 7970,
-      "source": "snkrdunk",
-      "sample_count": 17,
-      "on_sale": 105,
-      "ask_low": 6500,
-      "ask_mid": 7075,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 14385
     }
   ],
   "sales_by_day": {
@@ -1414,7 +1415,9 @@
     "2026-12-04": 2,
     "2026-12-07": 1,
     "2026-12-08": 2,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 1,
+    "2026-12-10": 1
   },
   "psa10_sales_by_day": {
     "2026-08-27": 2,
@@ -1435,7 +1438,6 @@
     "2026-08-14": 6,
     "2026-08-13": 3,
     "2026-08-12": 1,
-    "2026-08-11": 9,
     "2026-09-03": 5,
     "2026-09-02": 2,
     "2026-09-01": 9,
@@ -1535,10 +1537,10 @@
     "2026-12-06": 8,
     "2026-12-07": 9,
     "2026-12-08": 17,
-    "2026-12-09": 7,
-    "2026-12-10": 2
+    "2026-12-09": 8,
+    "2026-12-10": 13
   },
-  "sales_fetched_at": "2026-12-10",
+  "sales_fetched_at": "2026-12-11",
   "psa10_archived_extremes": {
     "high": {
       "value": 20401,
@@ -1546,12 +1548,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 14629,
-      "date": "2026-09-11",
+      "value": 14385,
+      "date": "2026-09-12",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 13,
-    "updated_at": "2026-09-11"
+    "records": 14,
+    "updated_at": "2026-09-12"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "dream-league-lillies-full-force-sr-68",
   "history": [
     {
+      "date": "2026-12-11",
+      "low": 21000,
+      "high": 34000,
+      "avg": 27300,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 233,
+      "ask_low": 28000,
+      "ask_mid": 30000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 74939,
+      "psa10_as_of": "2026-12-10"
+    },
+    {
       "date": "2026-12-10",
       "low": 21000,
       "high": 34000,
@@ -1327,23 +1342,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 79040
-    },
-    {
-      "date": "2026-09-12",
-      "low": 23000,
-      "high": 35000,
-      "avg": 31714,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "on_sale": 230,
-      "ask_low": 28000,
-      "ask_mid": 33500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 79040
     }
   ],
-  "sales_fetched_at": "2026-12-10",
+  "sales_fetched_at": "2026-12-11",
   "sales_by_day": {
     "2026-08-18": 2,
     "2026-09-02": 1,
@@ -1383,7 +1384,6 @@
     "2026-08-15": 3,
     "2026-08-13": 3,
     "2026-08-12": 5,
-    "2026-08-11": 3,
     "2026-08-28": 3,
     "2026-08-27": 2,
     "2026-08-29": 2,
@@ -1478,7 +1478,8 @@
     "2026-12-05": 3,
     "2026-12-06": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-10": 2
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1487,12 +1488,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 79515,
-      "date": "2026-09-11",
+      "value": 79040,
+      "date": "2026-09-12",
       "source": "snkrdunk"
     },
     "since": "2026-08-30",
-    "records": 11,
-    "updated_at": "2026-09-11"
+    "records": 12,
+    "updated_at": "2026-09-12"
   }
 }

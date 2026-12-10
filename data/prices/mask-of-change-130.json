@@ -2,6 +2,16 @@
   "card_id": "mask-of-change-130",
   "history": [
     {
+      "date": "2026-12-10",
+      "low": 18800,
+      "high": 24000,
+      "avg": 21400,
+      "source": "snkrdunk",
+      "sample_count": 2,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-09",
       "low": 18800,
       "high": 24000,
@@ -886,16 +896,6 @@
       "low": 22000,
       "high": 22000,
       "avg": 22000,
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-05-22",
-      "low": 20000,
-      "high": 20000,
-      "avg": 20000,
       "source": "snkrdunk",
       "sample_count": 1,
       "oldest_sale_days": 0,
@@ -2293,7 +2293,8 @@
     "2026-12-04": 2,
     "2026-12-05": 2,
     "2026-12-06": 1,
-    "2026-12-09": 2
+    "2026-12-09": 2,
+    "2026-12-10": 2
   },
   "psa10_sales_by_day": {
     "2026-10-24": 1,
@@ -2837,5 +2838,5 @@
     "2026-12-06": 1,
     "2026-12-10": 2
   },
-  "sales_fetched_at": "2026-12-10"
+  "sales_fetched_at": "2026-12-11"
 }
