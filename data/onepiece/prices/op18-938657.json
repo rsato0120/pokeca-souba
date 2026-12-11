@@ -1,7 +1,15 @@
 {
   "product_id": "op18-938657",
-  "fetched_at": "2026-12-10T05:17:57.433Z",
+  "fetched_at": "2026-12-11T07:20:11.243Z",
   "history": [
+    {
+      "date": "2026-12-11",
+      "avg": 52872,
+      "low": 46500,
+      "high": 58500,
+      "source": "snkrdunk",
+      "sample_count": 33
+    },
     {
       "date": "2026-12-08",
       "avg": 53301,
@@ -174,12 +182,15 @@
     "2026-11-22": 14,
     "2026-11-21": 22,
     "2026-11-20": 2,
+    "2026-12-11": 2,
     "2026-11-28": 1
   },
   "coverage_start": "2026-11-20",
   "complete": true,
   "psa10_history": [],
-  "psa10_sales_by_day": {},
+  "psa10_sales_by_day": {
+    "2026-12-11": 1
+  },
   "psa10_archived_extremes": null,
-  "psa10_fetched_at": "2026-12-10T05:30:02.397Z"
+  "psa10_fetched_at": "2026-12-11T07:32:32.047Z"
 }
