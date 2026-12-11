@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-charizard-1",
   "history": [
     {
+      "date": "2026-12-12",
+      "low": 48000,
+      "high": 55500,
+      "avg": 51177,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 281,
+      "ask_low": 40000,
+      "ask_mid": 70306,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 79777,
+      "psa10_as_of": "2026-12-11"
+    },
+    {
       "date": "2026-12-11",
       "low": 48000,
       "high": 55500,
@@ -1328,20 +1343,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 90117
-    },
-    {
-      "date": "2026-09-13",
-      "low": 54800,
-      "high": 88000,
-      "avg": 72233,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 363,
-      "ask_low": 45000,
-      "ask_mid": 52500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 93177
     }
   ],
   "sales_by_day": {
@@ -1414,7 +1415,6 @@
     "2026-08-16": 2,
     "2026-08-15": 5,
     "2026-08-13": 3,
-    "2026-08-12": 1,
     "2026-09-02": 19,
     "2026-09-01": 9,
     "2026-08-31": 6,
@@ -1515,10 +1515,10 @@
     "2026-12-07": 3,
     "2026-12-08": 4,
     "2026-12-10": 2,
-    "2026-12-11": 28,
+    "2026-12-11": 31,
     "2026-12-09": 2
   },
-  "sales_fetched_at": "2026-12-11",
+  "sales_fetched_at": "2026-12-12",
   "psa10_archived_extremes": {
     "high": {
       "value": 120727,
@@ -1526,12 +1526,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 99042,
-      "date": "2026-09-03",
+      "value": 93177,
+      "date": "2026-09-13",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 18,
-    "updated_at": "2026-09-12"
+    "records": 19,
+    "updated_at": "2026-09-13"
   }
 }

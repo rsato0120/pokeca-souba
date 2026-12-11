@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-umbreon-star-12",
   "history": [
     {
+      "date": "2026-12-12",
+      "low": 15000,
+      "high": 24900,
+      "avg": 20200,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 258,
+      "ask_low": 18000,
+      "ask_mid": 20750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 42612,
+      "psa10_as_of": "2026-12-11"
+    },
+    {
       "date": "2026-12-11",
       "low": 15000,
       "high": 24900,
@@ -1328,20 +1343,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 44105
-    },
-    {
-      "date": "2026-09-13",
-      "low": 22800,
-      "high": 35000,
-      "avg": 29085,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 325,
-      "ask_low": 22000,
-      "ask_mid": 26999,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 47985
     }
   ],
   "sales_by_day": {
@@ -1349,7 +1350,6 @@
     "2026-08-23": 1,
     "2026-08-22": 1,
     "2026-08-20": 2,
-    "2026-08-12": 1,
     "2026-08-21": 2,
     "2026-08-15": 1,
     "2026-08-25": 1,
@@ -1410,7 +1410,6 @@
     "2026-08-15": 1,
     "2026-08-14": 3,
     "2026-08-13": 4,
-    "2026-08-12": 2,
     "2026-09-03": 14,
     "2026-09-02": 15,
     "2026-09-01": 15,
@@ -1514,9 +1513,9 @@
     "2026-12-07": 10,
     "2026-12-09": 9,
     "2026-12-10": 16,
-    "2026-12-11": 4
+    "2026-12-11": 8
   },
-  "sales_fetched_at": "2026-12-11",
+  "sales_fetched_at": "2026-12-12",
   "psa10_archived_extremes": {
     "high": {
       "value": 62908,
@@ -1524,12 +1523,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 48895,
-      "date": "2026-09-12",
+      "value": 47985,
+      "date": "2026-09-13",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 18,
-    "updated_at": "2026-09-12"
+    "records": 19,
+    "updated_at": "2026-09-13"
   }
 }

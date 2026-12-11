@@ -2,6 +2,21 @@
   "card_id": "dream-league-pikachu-chr-54",
   "history": [
     {
+      "date": "2026-12-12",
+      "low": 22000,
+      "high": 35000,
+      "avg": 30130,
+      "source": "snkrdunk",
+      "sample_count": 20,
+      "on_sale": 76,
+      "ask_low": 16500,
+      "ask_mid": 23000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 52604,
+      "psa10_as_of": "2026-12-11"
+    },
+    {
       "date": "2026-12-11",
       "low": 22000,
       "high": 35000,
@@ -1316,23 +1331,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 68795
-    },
-    {
-      "date": "2026-08-30",
-      "low": 21900,
-      "high": 35900,
-      "avg": 28200,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 93,
-      "ask_low": 26500,
-      "ask_mid": 33250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 68795
     }
   ],
-  "sales_fetched_at": "2026-12-11",
+  "sales_fetched_at": "2026-12-12",
   "sales_by_day": {
     "2026-08-14": 1,
     "2026-08-25": 1,
@@ -1391,7 +1392,6 @@
     "2026-08-16": 2,
     "2026-08-14": 1,
     "2026-08-13": 4,
-    "2026-08-12": 6,
     "2026-09-02": 1,
     "2026-09-03": 2,
     "2026-09-04": 13,
@@ -1488,6 +1488,22 @@
     "2026-12-07": 16,
     "2026-12-08": 11,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-11": 6
+  },
+  "psa10_archived_extremes": {
+    "high": {
+      "value": 68795,
+      "date": "2026-08-30",
+      "source": "snkrdunk"
+    },
+    "low": {
+      "value": 68795,
+      "date": "2026-08-30",
+      "source": "snkrdunk"
+    },
+    "since": "2026-08-30",
+    "records": 1,
+    "updated_at": "2026-08-30"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "paradigm-trigger-lugia-v-sa-110",
   "history": [
     {
+      "date": "2026-12-12",
+      "low": 55000,
+      "high": 104800,
+      "avg": 80668,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 121,
+      "ask_low": 84000,
+      "ask_mid": 94500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 156919,
+      "psa10_as_of": "2026-12-12"
+    },
+    {
       "date": "2026-12-11",
       "low": 55000,
       "high": 104800,
@@ -1328,23 +1343,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 171898
-    },
-    {
-      "date": "2026-09-13",
-      "low": 90000,
-      "high": 145000,
-      "avg": 120831,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 106,
-      "ask_low": 90000,
-      "ask_mid": 110000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 171898
     }
   ],
-  "sales_fetched_at": "2026-12-11",
+  "sales_fetched_at": "2026-12-12",
   "sales_by_day": {
     "2026-08-29": 1,
     "2026-08-27": 1,
@@ -1428,7 +1429,6 @@
     "2026-08-17": 2,
     "2026-08-14": 1,
     "2026-08-13": 4,
-    "2026-08-12": 11,
     "2026-09-03": 6,
     "2026-09-04": 4,
     "2026-09-05": 8,
@@ -1524,7 +1524,8 @@
     "2026-12-08": 3,
     "2026-12-09": 10,
     "2026-12-10": 13,
-    "2026-12-11": 1
+    "2026-12-11": 4,
+    "2026-12-12": 1
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1533,12 +1534,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 172148,
-      "date": "2026-09-12",
+      "value": 171898,
+      "date": "2026-09-13",
       "source": "snkrdunk"
     },
     "since": "2026-09-02",
-    "records": 9,
-    "updated_at": "2026-09-12"
+    "records": 10,
+    "updated_at": "2026-09-13"
   }
 }

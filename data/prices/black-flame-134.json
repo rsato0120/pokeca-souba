@@ -2,6 +2,21 @@
   "card_id": "black-flame-134",
   "history": [
     {
+      "date": "2026-12-12",
+      "low": 29500,
+      "high": 45000,
+      "avg": 38533,
+      "source": "snkrdunk",
+      "sample_count": 23,
+      "on_sale": 162,
+      "ask_low": 26200,
+      "ask_mid": 31950,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 55536,
+      "psa10_as_of": "2026-12-11"
+    },
+    {
       "date": "2026-12-11",
       "low": 29500,
       "high": 45000,
@@ -1328,23 +1343,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 78302
-    },
-    {
-      "date": "2026-09-13",
-      "low": 30000,
-      "high": 49800,
-      "avg": 40710,
-      "source": "snkrdunk",
-      "sample_count": 20,
-      "on_sale": 141,
-      "ask_low": 25500,
-      "ask_mid": 29800,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 78565
     }
   ],
-  "sales_fetched_at": "2026-12-11",
+  "sales_fetched_at": "2026-12-12",
   "sales_by_day": {
     "2026-09-09": 1,
     "2026-09-08": 2,
@@ -1410,7 +1411,8 @@
     "2026-12-05": 2,
     "2026-12-06": 1,
     "2026-12-10": 1,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-12": 1
   },
   "psa10_sales_by_day": {
     "2026-09-09": 5,
@@ -1438,7 +1440,6 @@
     "2026-08-15": 6,
     "2026-08-14": 5,
     "2026-08-13": 1,
-    "2026-08-12": 3,
     "2026-09-10": 5,
     "2026-09-07": 1,
     "2026-09-11": 9,
@@ -1529,7 +1530,8 @@
     "2026-12-07": 8,
     "2026-12-08": 15,
     "2026-12-09": 20,
-    "2026-12-10": 16
+    "2026-12-10": 16,
+    "2026-12-11": 6
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1538,12 +1540,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 78792,
-      "date": "2026-09-12",
+      "value": 78565,
+      "date": "2026-09-13",
       "source": "snkrdunk"
     },
     "since": "2026-09-10",
-    "records": 3,
-    "updated_at": "2026-09-12"
+    "records": 4,
+    "updated_at": "2026-09-13"
   }
 }

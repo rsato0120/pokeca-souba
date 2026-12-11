@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-mewtwo-ex-22",
   "history": [
     {
+      "date": "2026-12-12",
+      "low": 1600,
+      "high": 4800,
+      "avg": 3925,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 183,
+      "ask_low": 4800,
+      "ask_mid": 5650,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10390,
+      "psa10_as_of": "2026-12-11"
+    },
+    {
       "date": "2026-12-11",
       "low": 1600,
       "high": 4800,
@@ -1317,17 +1332,6 @@
       "ask_low": 5600,
       "ask_mid": 9490,
       "psa10": 20793
-    },
-    {
-      "date": "2026-08-26",
-      "low": 9193,
-      "high": 11235,
-      "avg": 10214,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "ask_low": 5600,
-      "ask_mid": 9490,
-      "psa10": 20903
     }
   ],
   "sales_by_day": {
@@ -1365,7 +1369,6 @@
     "2026-08-15": 8,
     "2026-08-14": 21,
     "2026-08-13": 1,
-    "2026-08-12": 7,
     "2026-09-03": 3,
     "2026-09-02": 11,
     "2026-09-01": 18,
@@ -1466,9 +1469,10 @@
     "2026-12-07": 8,
     "2026-12-08": 4,
     "2026-12-10": 6,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 11
   },
-  "sales_fetched_at": "2026-12-11",
+  "sales_fetched_at": "2026-12-12",
   "psa10_archived_extremes": {
     "high": {
       "value": 24894,
@@ -1481,7 +1485,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 3,
-    "updated_at": "2026-08-25"
+    "records": 4,
+    "updated_at": "2026-08-26"
   }
 }
