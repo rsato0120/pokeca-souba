@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-glaceon-ex-sar-206",
   "history": [
     {
+      "date": "2026-12-13",
+      "low": 6500,
+      "high": 7500,
+      "avg": 6975,
+      "source": "snkrdunk",
+      "sample_count": 24,
+      "on_sale": 79,
+      "ask_low": 6000,
+      "ask_mid": 6600,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17669,
+      "psa10_as_of": "2026-12-12"
+    },
+    {
       "date": "2026-12-12",
       "low": 6500,
       "high": 7500,
@@ -1329,20 +1344,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 13920
-    },
-    {
-      "date": "2026-09-14",
-      "low": 7400,
-      "high": 9000,
-      "avg": 7960,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 108,
-      "ask_low": 7500,
-      "ask_mid": 7500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 14380
     }
   ],
   "sales_by_day": {
@@ -1418,7 +1419,7 @@
     "2026-12-09": 1,
     "2026-12-11": 3,
     "2026-12-10": 1,
-    "2026-12-12": 1
+    "2026-12-12": 3
   },
   "psa10_sales_by_day": {
     "2026-08-27": 2,
@@ -1437,7 +1438,6 @@
     "2026-08-16": 2,
     "2026-08-15": 5,
     "2026-08-14": 6,
-    "2026-08-13": 3,
     "2026-09-03": 5,
     "2026-09-02": 2,
     "2026-09-01": 9,
@@ -1540,9 +1540,9 @@
     "2026-12-09": 8,
     "2026-12-10": 13,
     "2026-12-11": 11,
-    "2026-12-12": 4
+    "2026-12-12": 9
   },
-  "sales_fetched_at": "2026-12-12",
+  "sales_fetched_at": "2026-12-13",
   "psa10_archived_extremes": {
     "high": {
       "value": 20401,
@@ -1555,7 +1555,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 15,
-    "updated_at": "2026-09-13"
+    "records": 16,
+    "updated_at": "2026-09-14"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-darkrai-ex-mur",
   "history": [
     {
+      "date": "2026-12-13",
+      "low": 23000,
+      "high": 30000,
+      "avg": 26703,
+      "source": "snkrdunk",
+      "sample_count": 26,
+      "on_sale": 135,
+      "ask_low": 22000,
+      "ask_mid": 23500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 57163,
+      "psa10_as_of": "2026-12-12"
+    },
+    {
       "date": "2026-12-12",
       "low": 23000,
       "high": 30000,
@@ -1329,20 +1344,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 70834
-    },
-    {
-      "date": "2026-09-14",
-      "low": 34000,
-      "high": 53000,
-      "avg": 41131,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 158,
-      "ask_low": 25000,
-      "ask_mid": 26400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 78429
     }
   ],
   "sales_by_day": {
@@ -1443,7 +1444,8 @@
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-10": 2,
-    "2026-12-11": 3
+    "2026-12-11": 3,
+    "2026-12-12": 3
   },
   "psa10_sales_by_day": {
     "2026-08-24": 4,
@@ -1454,7 +1456,6 @@
     "2026-08-16": 2,
     "2026-08-15": 1,
     "2026-08-14": 4,
-    "2026-08-13": 1,
     "2026-08-25": 4,
     "2026-08-21": 2,
     "2026-08-26": 3,
@@ -1562,9 +1563,9 @@
     "2026-12-10": 4,
     "2026-12-09": 1,
     "2026-12-11": 9,
-    "2026-12-12": 2
+    "2026-12-12": 7
   },
-  "sales_fetched_at": "2026-12-12",
+  "sales_fetched_at": "2026-12-13",
   "psa10_archived_extremes": {
     "high": {
       "value": 356347,
@@ -1572,12 +1573,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 83679,
-      "date": "2026-09-13",
+      "value": 78429,
+      "date": "2026-09-14",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 78,
-    "updated_at": "2026-09-13"
+    "records": 79,
+    "updated_at": "2026-09-14"
   }
 }

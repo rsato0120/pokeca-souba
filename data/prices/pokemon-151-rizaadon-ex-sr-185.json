@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-rizaadon-ex-sr-185",
   "history": [
     {
+      "date": "2026-12-13",
+      "low": 4000,
+      "high": 5200,
+      "avg": 4681,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 113,
+      "ask_low": 3000,
+      "ask_mid": 4100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 12175,
+      "psa10_as_of": "2026-12-12"
+    },
+    {
       "date": "2026-12-12",
       "low": 4000,
       "high": 5200,
@@ -1329,20 +1344,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 13367
-    },
-    {
-      "date": "2026-09-14",
-      "low": 3999,
-      "high": 6400,
-      "avg": 5211,
-      "source": "snkrdunk",
-      "sample_count": 4,
-      "on_sale": 122,
-      "ask_low": 4444,
-      "ask_mid": 4722,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13438
     }
   ],
   "sales_by_day": {
@@ -1397,7 +1398,6 @@
     "2026-08-17": 2,
     "2026-08-16": 1,
     "2026-08-14": 3,
-    "2026-08-13": 4,
     "2026-08-26": 2,
     "2026-08-27": 4,
     "2026-08-29": 3,
@@ -1500,9 +1500,9 @@
     "2026-12-08": 8,
     "2026-12-10": 5,
     "2026-12-11": 11,
-    "2026-12-12": 1
+    "2026-12-12": 11
   },
-  "sales_fetched_at": "2026-12-12",
+  "sales_fetched_at": "2026-12-13",
   "psa10_archived_extremes": {
     "high": {
       "value": 24116,
@@ -1515,7 +1515,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 74,
-    "updated_at": "2026-09-13"
+    "records": 75,
+    "updated_at": "2026-09-14"
   }
 }

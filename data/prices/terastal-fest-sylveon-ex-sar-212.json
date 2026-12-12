@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-sylveon-ex-sar-212",
   "history": [
     {
+      "date": "2026-12-13",
+      "low": 10999,
+      "high": 12900,
+      "avg": 11856,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 187,
+      "ask_low": 10000,
+      "ask_mid": 11500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 22559,
+      "psa10_as_of": "2026-12-13"
+    },
+    {
       "date": "2026-12-12",
       "low": 10999,
       "high": 12900,
@@ -1329,20 +1344,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 23149
-    },
-    {
-      "date": "2026-09-14",
-      "low": 13800,
-      "high": 16500,
-      "avg": 15072,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 229,
-      "ask_low": 10000,
-      "ask_mid": 13000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 24704
     }
   ],
   "sales_by_day": {
@@ -1440,7 +1441,8 @@
     "2026-12-07": 3,
     "2026-12-08": 5,
     "2026-12-09": 2,
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-12": 2
   },
   "psa10_sales_by_day": {
     "2026-08-27": 3,
@@ -1458,7 +1460,6 @@
     "2026-08-16": 1,
     "2026-08-15": 3,
     "2026-08-14": 3,
-    "2026-08-13": 3,
     "2026-09-03": 14,
     "2026-09-02": 8,
     "2026-09-01": 8,
@@ -1563,9 +1564,10 @@
     "2026-12-09": 10,
     "2026-12-10": 26,
     "2026-12-11": 25,
-    "2026-12-12": 3
+    "2026-12-12": 13,
+    "2026-12-13": 2
   },
-  "sales_fetched_at": "2026-12-12",
+  "sales_fetched_at": "2026-12-13",
   "psa10_archived_extremes": {
     "high": {
       "value": 28942,
@@ -1573,12 +1575,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 24901,
-      "date": "2026-09-08",
+      "value": 24704,
+      "date": "2026-09-14",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 15,
-    "updated_at": "2026-09-13"
+    "records": 16,
+    "updated_at": "2026-09-14"
   }
 }

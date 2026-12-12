@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-mega-gardevoir-ex-sar-87",
   "history": [
     {
+      "date": "2026-12-13",
+      "low": 6199,
+      "high": 8100,
+      "avg": 7225,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 214,
+      "ask_low": 7999,
+      "ask_mid": 8000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17779,
+      "psa10_as_of": "2026-12-12"
+    },
+    {
       "date": "2026-12-12",
       "low": 6199,
       "high": 8100,
@@ -1329,20 +1344,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 19567
-    },
-    {
-      "date": "2026-09-14",
-      "low": 8480,
-      "high": 10000,
-      "avg": 9050,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 213,
-      "ask_low": 9500,
-      "ask_mid": 9525,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 19539
     }
   ],
   "sales_by_day": {
@@ -1361,7 +1362,6 @@
     "2026-08-27": 2,
     "2026-08-29": 2,
     "2026-08-28": 4,
-    "2026-08-13": 1,
     "2026-09-02": 11,
     "2026-09-01": 7,
     "2026-08-31": 6,
@@ -1480,7 +1480,6 @@
     "2026-08-16": 5,
     "2026-08-15": 2,
     "2026-08-14": 2,
-    "2026-08-13": 5,
     "2026-09-02": 9,
     "2026-09-01": 12,
     "2026-08-31": 11,
@@ -1585,9 +1584,9 @@
     "2026-12-09": 11,
     "2026-12-10": 19,
     "2026-12-11": 19,
-    "2026-12-12": 1
+    "2026-12-12": 11
   },
-  "sales_fetched_at": "2026-12-12",
+  "sales_fetched_at": "2026-12-13",
   "psa10_archived_extremes": {
     "high": {
       "value": 28751,
@@ -1595,12 +1594,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 19653,
-      "date": "2026-09-13",
+      "value": 19539,
+      "date": "2026-09-14",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 27,
-    "updated_at": "2026-09-13"
+    "records": 28,
+    "updated_at": "2026-09-14"
   }
 }
