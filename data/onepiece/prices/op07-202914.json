@@ -1,6 +1,6 @@
 {
   "product_id": "op07-202914",
-  "fetched_at": "2026-12-12T07:19:30.873Z",
+  "fetched_at": "2026-12-13T05:48:49.227Z",
   "history": [
     {
       "date": "2026-11-15",
@@ -217,33 +217,43 @@
     "2026-07-12": 1,
     "2026-08-08": 1,
     "2026-08-10": 1,
+    "2026-08-15": 1,
+    "2026-12-13": 1,
     "2026-11-14": 1,
     "2026-11-08": 1,
     "2026-10-09": 1,
     "2026-08-30": 1,
-    "2026-10-12": 1,
-    "2026-08-15": 1
+    "2026-10-12": 1
   },
-  "coverage_start": "2026-08-15",
+  "coverage_start": "2026-08-30",
   "complete": true,
   "psa10_history": [
     {
-      "date": "2026-12-12",
-      "avg": 15006,
-      "low": 13800,
-      "high": 16500,
+      "date": "2026-12-13",
+      "avg": 14483,
+      "low": 13000,
+      "high": 15500,
       "source": "snkrdunk",
-      "sample_count": 32,
-      "psa10": 15006
+      "sample_count": 30,
+      "psa10": 14483
+    },
+    {
+      "date": "2026-12-12",
+      "avg": 14743,
+      "low": 13500,
+      "high": 15500,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": 14743
     },
     {
       "date": "2026-12-11",
-      "avg": 15044,
+      "avg": 15086,
       "low": 13800,
-      "high": 16500,
+      "high": 16800,
       "source": "snkrdunk",
-      "sample_count": 31,
-      "psa10": 15044
+      "sample_count": 30,
+      "psa10": 15086
     },
     {
       "date": "2026-12-10",
@@ -895,93 +905,93 @@
     },
     {
       "date": "2026-09-06",
-      "avg": 21395,
+      "avg": 21230,
       "low": 19499,
-      "high": 23500,
+      "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 30,
-      "psa10": 21395
+      "sample_count": 28,
+      "psa10": 21230
     },
     {
       "date": "2026-09-05",
-      "avg": 21469,
+      "avg": 21304,
       "low": 19500,
-      "high": 23500,
+      "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 29,
-      "psa10": 21469
+      "sample_count": 27,
+      "psa10": 21304
     },
     {
       "date": "2026-09-03",
-      "avg": 21824,
+      "avg": 21661,
       "low": 19990,
-      "high": 23800,
+      "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 25,
-      "psa10": 21824
+      "sample_count": 23,
+      "psa10": 21661
     },
     {
       "date": "2026-09-02",
-      "avg": 21922,
+      "avg": 21760,
       "low": 19990,
-      "high": 23800,
+      "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 24,
-      "psa10": 21922
+      "sample_count": 22,
+      "psa10": 21760
     },
     {
       "date": "2026-09-01",
-      "avg": 22016,
+      "avg": 21856,
       "low": 19999,
-      "high": 23800,
+      "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 23,
-      "psa10": 22016
+      "sample_count": 21,
+      "psa10": 21856
     },
     {
       "date": "2026-08-30",
-      "avg": 22169,
+      "avg": 21998,
       "low": 19990,
-      "high": 23900,
+      "high": 23800,
       "source": "snkrdunk",
-      "sample_count": 20,
-      "psa10": 22169
+      "sample_count": 18,
+      "psa10": 21998
     },
     {
       "date": "2026-08-28",
-      "avg": 22775,
-      "low": 22000,
+      "avg": 22643,
+      "low": 21000,
       "high": 23900,
       "source": "snkrdunk",
-      "sample_count": 16,
-      "psa10": 22775
+      "sample_count": 14,
+      "psa10": 22643
     },
     {
       "date": "2026-08-21",
-      "avg": 22927,
+      "avg": 22808,
       "low": 22000,
       "high": 23900,
       "source": "snkrdunk",
-      "sample_count": 15,
-      "psa10": 22927
+      "sample_count": 13,
+      "psa10": 22808
     },
     {
       "date": "2026-08-19",
-      "avg": 23360,
+      "avg": 23275,
       "low": 22800,
       "high": 24000,
       "source": "snkrdunk",
-      "sample_count": 10,
-      "psa10": 23360
+      "sample_count": 8,
+      "psa10": 23275
     },
     {
       "date": "2026-08-17",
-      "avg": 23100,
-      "low": 22800,
-      "high": 23500,
+      "avg": 22860,
+      "low": 22700,
+      "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 7,
-      "psa10": 23100
+      "sample_count": 5,
+      "psa10": 22860
     },
     {
       "date": "2026-08-15",
@@ -1297,15 +1307,6 @@
       "source": "snkrdunk",
       "sample_count": 8,
       "psa10": 44013
-    },
-    {
-      "date": "2026-06-17",
-      "avg": 43457,
-      "low": 42000,
-      "high": 44700,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "psa10": 43457
     }
   ],
   "psa10_sales_by_day": {
@@ -1354,8 +1355,10 @@
     "2026-08-12": 1,
     "2026-08-13": 5,
     "2026-08-14": 4,
-    "2026-12-12": 1,
-    "2026-12-11": 2,
+    "2026-08-15": 2,
+    "2026-12-13": 2,
+    "2026-12-12": 3,
+    "2026-12-11": 1,
     "2026-12-10": 1,
     "2026-12-08": 2,
     "2026-12-07": 2,
@@ -1423,8 +1426,7 @@
     "2026-08-28": 1,
     "2026-08-21": 5,
     "2026-08-19": 3,
-    "2026-08-17": 5,
-    "2026-08-15": 2
+    "2026-08-17": 5
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1438,8 +1440,8 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-06",
-    "records": 10,
-    "updated_at": "2026-06-16"
+    "records": 11,
+    "updated_at": "2026-06-17"
   },
-  "psa10_fetched_at": "2026-12-12T07:36:10.863Z"
+  "psa10_fetched_at": "2026-12-13T05:59:30.009Z"
 }
