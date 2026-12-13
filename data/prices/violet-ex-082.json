@@ -2,6 +2,16 @@
   "card_id": "violet-ex-082",
   "history": [
     {
+      "date": "2026-12-13",
+      "low": 1200,
+      "high": 1200,
+      "avg": 1200,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-12",
       "low": 1200,
       "high": 1200,
@@ -886,16 +896,6 @@
       "low": 1100,
       "high": 1400,
       "avg": 1250,
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2025-04-12",
-      "low": 1400,
-      "high": 2250,
-      "avg": 1825,
       "source": "snkrdunk",
       "sample_count": 2,
       "oldest_sale_days": 0,
@@ -1906,7 +1906,8 @@
     "2026-12-07": 1,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-13": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 2,
