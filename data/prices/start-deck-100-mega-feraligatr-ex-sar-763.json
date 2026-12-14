@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-mega-feraligatr-ex-sar-763",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 7500,
+      "high": 8999,
+      "avg": 8226,
+      "source": "snkrdunk",
+      "sample_count": 12,
+      "on_sale": 59,
+      "ask_low": 6800,
+      "ask_mid": 7500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 21362,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-14",
       "low": 7500,
       "high": 8999,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 29700
-    },
-    {
-      "date": "2026-09-16",
-      "low": 9900,
-      "high": 15999,
-      "avg": 13505,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 57,
-      "ask_low": 9500,
-      "ask_mid": 10140,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 29700
     }
   ],
   "sales_by_day": {
@@ -1352,7 +1353,6 @@
     "2026-08-21": 2,
     "2026-08-19": 1,
     "2026-08-17": 1,
-    "2026-08-15": 3,
     "2026-09-01": 1,
     "2026-09-04": 3,
     "2026-09-05": 2,
@@ -1480,9 +1480,10 @@
     "2026-12-07": 1,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 53300,
@@ -1490,12 +1491,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 31993,
-      "date": "2026-09-13",
+      "value": 29700,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 28,
-    "updated_at": "2026-09-15"
+    "records": 29,
+    "updated_at": "2026-09-16"
   }
 }

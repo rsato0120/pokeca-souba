@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-jolteon-ex-sar-209",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 4000,
+      "high": 5200,
+      "avg": 4656,
+      "source": "snkrdunk",
+      "sample_count": 28,
+      "on_sale": 117,
+      "ask_low": 4000,
+      "ask_mid": 5000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 13725,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-14",
       "low": 4000,
       "high": 5200,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 10990
-    },
-    {
-      "date": "2026-09-16",
-      "low": 5500,
-      "high": 7000,
-      "avg": 6362,
-      "source": "snkrdunk",
-      "sample_count": 21,
-      "on_sale": 150,
-      "ask_low": 5000,
-      "ask_mid": 6000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 10778
     }
   ],
   "sales_by_day": {
@@ -1447,7 +1448,6 @@
     "2026-08-18": 3,
     "2026-08-17": 7,
     "2026-08-16": 6,
-    "2026-08-15": 3,
     "2026-09-03": 25,
     "2026-09-02": 10,
     "2026-09-01": 6,
@@ -1552,9 +1552,9 @@
     "2026-12-11": 11,
     "2026-12-12": 14,
     "2026-12-13": 7,
-    "2026-12-14": 2
+    "2026-12-14": 6
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 13358,
@@ -1562,12 +1562,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 10938,
-      "date": "2026-09-15",
+      "value": 10778,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 17,
-    "updated_at": "2026-09-15"
+    "records": 18,
+    "updated_at": "2026-09-16"
   }
 }

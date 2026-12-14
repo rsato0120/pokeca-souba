@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-meowth-ex-sar",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 6500,
+      "high": 7000,
+      "avg": 6645,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 214,
+      "ask_low": 6400,
+      "ask_mid": 6850,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10548,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-14",
       "low": 6500,
       "high": 7000,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 12383
-    },
-    {
-      "date": "2026-09-16",
-      "low": 8000,
-      "high": 9800,
-      "avg": 8906,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 190,
-      "ask_low": 7999,
-      "ask_mid": 8549,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12898
     }
   ],
   "sales_by_day": {
@@ -1422,7 +1423,8 @@
     "2026-12-08": 2,
     "2026-12-09": 1,
     "2026-12-10": 2,
-    "2026-12-11": 1
+    "2026-12-11": 1,
+    "2026-12-14": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 14,
@@ -1439,7 +1441,6 @@
     "2026-08-18": 5,
     "2026-08-17": 27,
     "2026-08-16": 27,
-    "2026-08-15": 12,
     "2026-09-02": 20,
     "2026-09-01": 12,
     "2026-08-31": 28,
@@ -1545,9 +1546,11 @@
     "2026-12-10": 14,
     "2026-12-11": 23,
     "2026-12-12": 18,
-    "2026-12-13": 11
+    "2026-12-13": 11,
+    "2026-12-15": 1,
+    "2026-12-14": 4
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 33499,
@@ -1555,12 +1558,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 13328,
-      "date": "2026-09-15",
+      "value": 12898,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 80,
-    "updated_at": "2026-09-15"
+    "records": 81,
+    "updated_at": "2026-09-16"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-rosas-encouragement-sar",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 6999,
+      "high": 10000,
+      "avg": 8445,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "on_sale": 208,
+      "ask_low": 6200,
+      "ask_mid": 8100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 21744,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-14",
       "low": 6999,
       "high": 10000,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 26630
-    },
-    {
-      "date": "2026-09-16",
-      "low": 9000,
-      "high": 13000,
-      "avg": 11206,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 212,
-      "ask_low": 8100,
-      "ask_mid": 9800,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 26565
     }
   ],
   "sales_by_day": {
@@ -1352,7 +1353,6 @@
     "2026-08-23": 2,
     "2026-08-17": 4,
     "2026-08-16": 3,
-    "2026-08-15": 1,
     "2026-08-25": 3,
     "2026-08-26": 3,
     "2026-09-02": 1,
@@ -1437,7 +1437,7 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 2,
-    "2026-12-14": 1
+    "2026-12-14": 4
   },
   "psa10_sales_by_day": {
     "2026-08-25": 3,
@@ -1454,7 +1454,6 @@
     "2026-08-18": 1,
     "2026-08-17": 6,
     "2026-08-16": 1,
-    "2026-08-15": 4,
     "2026-09-02": 6,
     "2026-09-01": 3,
     "2026-08-31": 2,
@@ -1558,9 +1557,9 @@
     "2026-12-11": 2,
     "2026-12-12": 2,
     "2026-12-13": 2,
-    "2026-12-14": 3
+    "2026-12-14": 5
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 67567,
@@ -1568,12 +1567,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 27770,
-      "date": "2026-09-15",
+      "value": 26565,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 79,
-    "updated_at": "2026-09-15"
+    "records": 80,
+    "updated_at": "2026-09-16"
   }
 }

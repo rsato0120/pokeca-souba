@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-gardevoir-ex-sar-348",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 12000,
+      "high": 17000,
+      "avg": 14590,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 30,
+      "ask_low": 11500,
+      "ask_mid": 13500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 31427,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-14",
       "low": 10500,
       "high": 16000,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 29372
-    },
-    {
-      "date": "2026-09-16",
-      "low": 12000,
-      "high": 14500,
-      "avg": 13108,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 37,
-      "ask_low": 15000,
-      "ask_mid": 15500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 29398
     }
   ],
   "sales_by_day": {
@@ -1395,13 +1396,13 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-11": 1,
-    "2026-12-12": 3
+    "2026-12-12": 3,
+    "2026-12-13": 2
   },
   "psa10_sales_by_day": {
     "2026-08-24": 2,
     "2026-08-23": 2,
     "2026-08-18": 1,
-    "2026-08-15": 1,
     "2026-08-25": 2,
     "2026-08-22": 1,
     "2026-08-27": 2,
@@ -1495,9 +1496,10 @@
     "2026-12-10": 5,
     "2026-12-11": 17,
     "2026-12-12": 13,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 2
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 40453,
@@ -1510,7 +1512,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 24,
-    "updated_at": "2026-09-15"
+    "records": 25,
+    "updated_at": "2026-09-16"
   }
 }

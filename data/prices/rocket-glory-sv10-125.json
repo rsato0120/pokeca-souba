@@ -2,6 +2,21 @@
   "card_id": "rocket-glory-sv10-125",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 65000,
+      "high": 67000,
+      "avg": 65204,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 84,
+      "ask_low": 44444,
+      "ask_mid": 49222,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 83698,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-14",
       "low": 65000,
       "high": 67000,
@@ -1331,23 +1346,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 83708
-    },
-    {
-      "date": "2026-09-16",
-      "low": 36000,
-      "high": 60000,
-      "avg": 48933,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 105,
-      "ask_low": 44500,
-      "ask_mid": 46250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 89698
     }
   ],
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "sales_by_day": {
     "2026-09-03": 2,
     "2026-09-02": 1,
@@ -1355,7 +1356,6 @@
     "2026-08-19": 1,
     "2026-08-18": 1,
     "2026-08-20": 1,
-    "2026-08-15": 2,
     "2026-08-17": 1,
     "2026-08-26": 1,
     "2026-08-23": 1,
@@ -1411,7 +1411,6 @@
     "2026-08-19": 3,
     "2026-08-18": 1,
     "2026-08-16": 3,
-    "2026-08-15": 1,
     "2026-09-08": 1,
     "2026-09-07": 1,
     "2026-09-01": 3,
@@ -1509,7 +1508,7 @@
     "2026-12-11": 1,
     "2026-12-12": 2,
     "2026-12-13": 4,
-    "2026-12-14": 2
+    "2026-12-14": 5
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1518,12 +1517,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 92737,
-      "date": "2026-09-15",
+      "value": 89698,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-09-05",
-    "records": 9,
-    "updated_at": "2026-09-15"
+    "records": 10,
+    "updated_at": "2026-09-16"
   }
 }

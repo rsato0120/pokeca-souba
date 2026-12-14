@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-cinccino-ex-sar",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 2400,
+      "high": 2900,
+      "avg": 2772,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 116,
+      "ask_low": 2400,
+      "ask_mid": 2600,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6558,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-14",
       "low": 2400,
       "high": 2900,
@@ -1331,27 +1346,12 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 8490
-    },
-    {
-      "date": "2026-09-16",
-      "low": 2600,
-      "high": 3636,
-      "avg": 3227,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 81,
-      "ask_low": 3000,
-      "ask_mid": 3200,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 8545
     }
   ],
   "sales_by_day": {
     "2026-08-25": 1,
     "2026-08-24": 4,
     "2026-08-16": 1,
-    "2026-08-15": 2,
     "2026-08-22": 1,
     "2026-08-26": 1,
     "2026-08-23": 4,
@@ -1527,9 +1527,10 @@
     "2026-12-10": 9,
     "2026-12-11": 5,
     "2026-12-12": 3,
-    "2026-12-13": 5
+    "2026-12-13": 5,
+    "2026-12-14": 7
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 39391,
@@ -1542,7 +1543,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 81,
-    "updated_at": "2026-09-15"
+    "records": 82,
+    "updated_at": "2026-09-16"
   }
 }

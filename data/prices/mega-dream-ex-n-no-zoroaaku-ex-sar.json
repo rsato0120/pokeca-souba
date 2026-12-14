@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-n-no-zoroaaku-ex-sar",
   "history": [
     {
+      "date": "2026-12-15",
+      "low": 4500,
+      "high": 5700,
+      "avg": 5168,
+      "source": "snkrdunk",
+      "sample_count": 19,
+      "on_sale": 126,
+      "ask_low": 5700,
+      "ask_mid": 5750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10432,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-14",
       "low": 4600,
       "high": 5700,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 11659
-    },
-    {
-      "date": "2026-09-16",
-      "low": 5000,
-      "high": 6499,
-      "avg": 5672,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 121,
-      "ask_low": 5620,
-      "ask_mid": 5810,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11449
     }
   ],
   "sales_by_day": {
@@ -1430,7 +1431,8 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 17,
@@ -1447,7 +1449,6 @@
     "2026-08-18": 1,
     "2026-08-17": 4,
     "2026-08-16": 1,
-    "2026-08-15": 1,
     "2026-09-02": 18,
     "2026-09-01": 10,
     "2026-08-31": 12,
@@ -1553,9 +1554,11 @@
     "2026-12-10": 23,
     "2026-12-11": 30,
     "2026-12-12": 17,
-    "2026-12-13": 6
+    "2026-12-13": 6,
+    "2026-12-15": 1,
+    "2026-12-14": 13
   },
-  "sales_fetched_at": "2026-12-14",
+  "sales_fetched_at": "2026-12-15",
   "psa10_archived_extremes": {
     "high": {
       "value": 21487,
@@ -1563,12 +1566,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 11607,
-      "date": "2026-09-15",
+      "value": 11449,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 80,
-    "updated_at": "2026-09-15"
+    "records": 81,
+    "updated_at": "2026-09-16"
   }
 }
