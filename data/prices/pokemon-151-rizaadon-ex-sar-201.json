@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-rizaadon-ex-sar-201",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 42000,
+      "high": 59800,
+      "avg": 50485,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 158,
+      "ask_low": 33000,
+      "ask_mid": 41025,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 88847,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-13",
       "low": 42000,
       "high": 60000,
@@ -1330,20 +1345,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 85239
-    },
-    {
-      "date": "2026-09-15",
-      "low": 58000,
-      "high": 77999,
-      "avg": 67841,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 172,
-      "ask_low": 49800,
-      "ask_mid": 56900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 91025
     }
   ],
   "sales_by_day": {
@@ -1433,7 +1434,8 @@
     "2026-12-08": 2,
     "2026-12-10": 1,
     "2026-12-11": 2,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-14": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 11,
@@ -1451,7 +1453,6 @@
     "2026-08-17": 1,
     "2026-08-16": 2,
     "2026-08-15": 5,
-    "2026-08-14": 4,
     "2026-09-02": 13,
     "2026-09-01": 10,
     "2026-08-31": 6,
@@ -1557,9 +1558,10 @@
     "2026-12-10": 14,
     "2026-12-11": 5,
     "2026-12-12": 17,
-    "2026-12-13": 1
+    "2026-12-13": 12,
+    "2026-12-14": 1
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 121349,
@@ -1567,12 +1569,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 96731,
-      "date": "2026-09-14",
+      "value": 91025,
+      "date": "2026-09-15",
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 73,
-    "updated_at": "2026-09-14"
+    "records": 74,
+    "updated_at": "2026-09-15"
   }
 }

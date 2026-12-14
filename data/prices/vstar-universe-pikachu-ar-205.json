@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-pikachu-ar-205",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 23000,
+      "high": 36000,
+      "avg": 32450,
+      "source": "snkrdunk",
+      "sample_count": 14,
+      "on_sale": 211,
+      "ask_low": 23000,
+      "ask_mid": 30000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 54718,
+      "psa10_as_of": "2026-12-13"
+    },
+    {
       "date": "2026-12-13",
       "low": 23000,
       "high": 36000,
@@ -1330,20 +1345,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 71950
-    },
-    {
-      "date": "2026-09-15",
-      "low": 30000,
-      "high": 55000,
-      "avg": 44278,
-      "source": "snkrdunk",
-      "sample_count": 23,
-      "on_sale": 234,
-      "ask_low": 27000,
-      "ask_mid": 30000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 72650
     }
   ],
   "sales_by_day": {
@@ -1423,7 +1424,6 @@
     "2026-08-18": 3,
     "2026-08-17": 5,
     "2026-08-16": 4,
-    "2026-08-14": 2,
     "2026-09-02": 2,
     "2026-09-01": 1,
     "2026-08-31": 3,
@@ -1526,9 +1526,9 @@
     "2026-12-11": 7,
     "2026-12-10": 1,
     "2026-12-12": 6,
-    "2026-12-13": 2
+    "2026-12-13": 3
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 93454,
@@ -1541,7 +1541,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 23,
-    "updated_at": "2026-09-14"
+    "records": 24,
+    "updated_at": "2026-09-15"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-myuu-ex-sar-205",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 25000,
+      "high": 34500,
+      "avg": 30338,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "on_sale": 184,
+      "ask_low": 23999,
+      "ask_mid": 24650,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 55143,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-13",
       "low": 25000,
       "high": 34500,
@@ -1330,20 +1345,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 61010
-    },
-    {
-      "date": "2026-09-15",
-      "low": 43000,
-      "high": 55000,
-      "avg": 47016,
-      "source": "snkrdunk",
-      "sample_count": 24,
-      "on_sale": 176,
-      "ask_low": 24999,
-      "ask_mid": 30500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 64395
     }
   ],
   "sales_by_day": {
@@ -1351,7 +1352,6 @@
     "2026-08-24": 4,
     "2026-08-22": 3,
     "2026-08-23": 2,
-    "2026-08-14": 1,
     "2026-08-21": 1,
     "2026-08-27": 3,
     "2026-08-26": 1,
@@ -1443,7 +1443,6 @@
     "2026-08-17": 5,
     "2026-08-16": 5,
     "2026-08-15": 12,
-    "2026-08-14": 2,
     "2026-09-03": 7,
     "2026-09-02": 14,
     "2026-09-01": 8,
@@ -1544,9 +1543,10 @@
     "2026-12-10": 17,
     "2026-12-11": 10,
     "2026-12-12": 11,
-    "2026-12-13": 2
+    "2026-12-13": 13,
+    "2026-12-14": 1
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 100445,
@@ -1554,12 +1554,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 65225,
-      "date": "2026-09-14",
+      "value": 64395,
+      "date": "2026-09-15",
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 75,
-    "updated_at": "2026-09-14"
+    "records": 76,
+    "updated_at": "2026-09-15"
   }
 }

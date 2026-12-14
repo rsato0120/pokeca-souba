@@ -2,6 +2,16 @@
   "card_id": "wild-force-088",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 5000,
+      "high": 5000,
+      "avg": 5000,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-13",
       "low": 7000,
       "high": 7000,
@@ -890,16 +900,6 @@
       "sample_count": 1,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-01-23",
-      "low": 4000,
-      "high": 4000,
-      "avg": 4000,
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
     }
   ],
   "psa10_history": [
@@ -907,10 +907,10 @@
       "date": "2026-12-13",
       "low": 0,
       "high": 0,
-      "psa10": 19000,
+      "psa10": 18999,
       "psa10_as_of": "2026-12-13",
       "source": "snkrdunk",
-      "sample_count": 2,
+      "sample_count": 1,
       "price_basis": "transaction_day"
     },
     {
@@ -927,10 +927,10 @@
       "date": "2026-12-11",
       "low": 0,
       "high": 0,
-      "psa10": 18400,
+      "psa10": 18800,
       "psa10_as_of": "2026-12-11",
       "source": "snkrdunk",
-      "sample_count": 6,
+      "sample_count": 3,
       "price_basis": "transaction_day"
     },
     {
@@ -1986,7 +1986,8 @@
     "2026-12-05": 1,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 6,
@@ -2512,5 +2513,5 @@
     "2026-12-12": 1,
     "2026-12-13": 2
   },
-  "sales_fetched_at": "2026-12-13"
+  "sales_fetched_at": "2026-12-14"
 }

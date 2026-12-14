@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-mega-greninja-ex-sr",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 56,
+      "ask_low": 1000,
+      "ask_mid": 1250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4259,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-13",
       "low": 1000,
       "high": 1000,
@@ -1323,26 +1338,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 5384
-    },
-    {
-      "date": "2026-09-08",
-      "low": 1180,
-      "high": 1500,
-      "avg": 1295,
-      "source": "snkrdunk",
-      "sample_count": 10,
-      "on_sale": 85,
-      "ask_low": 1100,
-      "ask_mid": 1300,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 5352
     }
   ],
   "sales_by_day": {
     "2026-08-24": 1,
     "2026-08-20": 1,
-    "2026-08-14": 1,
     "2026-08-25": 1,
     "2026-08-27": 1,
     "2026-09-02": 1,
@@ -1365,13 +1365,13 @@
     "2026-11-06": 2,
     "2026-11-13": 2,
     "2026-11-14": 2,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-14": 1
   },
   "psa10_sales_by_day": {
     "2026-08-23": 1,
     "2026-08-19": 1,
     "2026-08-15": 10,
-    "2026-08-14": 1,
     "2026-08-25": 1,
     "2026-08-22": 1,
     "2026-09-02": 7,
@@ -1463,9 +1463,10 @@
     "2026-12-10": 5,
     "2026-12-11": 4,
     "2026-12-12": 5,
-    "2026-12-13": 3
+    "2026-12-13": 3,
+    "2026-12-14": 4
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 23662,
@@ -1473,12 +1474,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 5418,
-      "date": "2026-09-05",
+      "value": 5352,
+      "date": "2026-09-08",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 72,
-    "updated_at": "2026-09-05"
+    "records": 73,
+    "updated_at": "2026-09-08"
   }
 }

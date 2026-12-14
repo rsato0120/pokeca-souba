@@ -2,6 +2,21 @@
   "card_id": "shiny-star-v-charizard-vmax-ssr-308",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 16000,
+      "high": 23000,
+      "avg": 19469,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 235,
+      "ask_low": 14800,
+      "ask_mid": 18880,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 36387,
+      "psa10_as_of": "2026-12-13"
+    },
+    {
       "date": "2026-12-13",
       "low": 16000,
       "high": 23000,
@@ -1330,24 +1345,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 36375
-    },
-    {
-      "date": "2026-09-15",
-      "low": 14000,
-      "high": 15999,
-      "avg": 15466,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 239,
-      "ask_low": 19500,
-      "ask_mid": 19750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 36500
     }
   ],
   "sales_by_day": {
-    "2026-08-14": 1,
     "2026-09-03": 1,
     "2026-09-04": 1,
     "2026-09-07": 1,
@@ -1411,7 +1411,6 @@
     "2026-08-17": 1,
     "2026-08-16": 4,
     "2026-08-15": 3,
-    "2026-08-14": 4,
     "2026-09-03": 43,
     "2026-09-02": 35,
     "2026-09-01": 2,
@@ -1513,7 +1512,7 @@
     "2026-12-12": 5,
     "2026-12-13": 3
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 48016,
@@ -1521,12 +1520,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 36550,
-      "date": "2026-09-14",
+      "value": 36500,
+      "date": "2026-09-15",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 23,
-    "updated_at": "2026-09-14"
+    "records": 24,
+    "updated_at": "2026-09-15"
   }
 }

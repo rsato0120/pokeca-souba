@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-charizard-ex-sar-349",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 23000,
+      "high": 32999,
+      "avg": 28914,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 127,
+      "ask_low": 19999,
+      "ask_mid": 27000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 57681,
+      "psa10_as_of": "2026-12-13"
+    },
+    {
       "date": "2026-12-13",
       "low": 23000,
       "high": 32999,
@@ -1330,20 +1345,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 65405
-    },
-    {
-      "date": "2026-09-15",
-      "low": 30000,
-      "high": 43000,
-      "avg": 37057,
-      "source": "snkrdunk",
-      "sample_count": 27,
-      "on_sale": 143,
-      "ask_low": 28000,
-      "ask_mid": 30000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 65529
     }
   ],
   "sales_by_day": {
@@ -1431,7 +1432,8 @@
     "2026-12-10": 2,
     "2026-12-11": 1,
     "2026-12-12": 3,
-    "2026-12-13": 1
+    "2026-12-13": 4,
+    "2026-12-14": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 9,
@@ -1446,7 +1448,6 @@
     "2026-08-18": 1,
     "2026-08-16": 1,
     "2026-08-15": 1,
-    "2026-08-14": 10,
     "2026-09-03": 18,
     "2026-09-02": 15,
     "2026-09-01": 7,
@@ -1551,9 +1552,9 @@
     "2026-12-10": 5,
     "2026-12-11": 6,
     "2026-12-12": 23,
-    "2026-12-13": 2
+    "2026-12-13": 16
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 99525,
@@ -1561,12 +1562,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 66515,
-      "date": "2026-09-14",
+      "value": 65529,
+      "date": "2026-09-15",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 23,
-    "updated_at": "2026-09-14"
+    "records": 24,
+    "updated_at": "2026-09-15"
   }
 }

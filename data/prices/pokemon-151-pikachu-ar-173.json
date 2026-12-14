@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-pikachu-ar-173",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 1510,
+      "high": 3500,
+      "avg": 2869,
+      "source": "snkrdunk",
+      "sample_count": 23,
+      "on_sale": 383,
+      "ask_low": 2980,
+      "ask_mid": 2999,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 11617,
+      "psa10_as_of": "2026-12-13"
+    },
+    {
       "date": "2026-12-13",
       "low": 1510,
       "high": 3500,
@@ -1330,20 +1345,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 13308
-    },
-    {
-      "date": "2026-09-15",
-      "low": 3500,
-      "high": 5400,
-      "avg": 4436,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 368,
-      "ask_low": 3600,
-      "ask_mid": 4250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13248
     }
   ],
   "sales_by_day": {
@@ -1434,7 +1435,8 @@
     "2026-12-08": 2,
     "2026-12-09": 2,
     "2026-12-10": 1,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-13": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 10,
@@ -1452,7 +1454,6 @@
     "2026-08-17": 6,
     "2026-08-16": 9,
     "2026-08-15": 6,
-    "2026-08-14": 14,
     "2026-09-03": 34,
     "2026-09-02": 19,
     "2026-09-01": 14,
@@ -1560,7 +1561,7 @@
     "2026-12-12": 4,
     "2026-12-13": 8
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
       "value": 27825,
@@ -1568,12 +1569,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 14484,
-      "date": "2026-09-01",
+      "value": 13248,
+      "date": "2026-09-15",
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 75,
-    "updated_at": "2026-09-14"
+    "records": 76,
+    "updated_at": "2026-09-15"
   }
 }

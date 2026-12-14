@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-mewtwo-vstar-sar-221",
   "history": [
     {
+      "date": "2026-12-14",
+      "low": 9500,
+      "high": 11800,
+      "avg": 10651,
+      "source": "snkrdunk",
+      "sample_count": 29,
+      "on_sale": 178,
+      "ask_low": 7999,
+      "ask_mid": 8850,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 23439,
+      "psa10_as_of": "2026-12-14"
+    },
+    {
       "date": "2026-12-13",
       "low": 9500,
       "high": 11800,
@@ -1330,20 +1345,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 120850
-    },
-    {
-      "date": "2026-09-15",
-      "low": 12800,
-      "high": 15000,
-      "avg": 13380,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 177,
-      "ask_low": 13000,
-      "ask_mid": 13000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 120951
     }
   ],
   "sales_by_day": {
@@ -1431,7 +1432,8 @@
     "2026-12-10": 1,
     "2026-12-09": 1,
     "2026-12-11": 1,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-13": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 6,
@@ -1449,7 +1451,6 @@
     "2026-08-17": 1,
     "2026-08-16": 2,
     "2026-08-15": 1,
-    "2026-08-14": 4,
     "2026-09-03": 10,
     "2026-09-02": 9,
     "2026-09-01": 5,
@@ -1552,13 +1553,14 @@
     "2026-12-10": 11,
     "2026-12-11": 8,
     "2026-12-12": 2,
-    "2026-12-13": 4
+    "2026-12-13": 4,
+    "2026-12-14": 2
   },
-  "sales_fetched_at": "2026-12-13",
+  "sales_fetched_at": "2026-12-14",
   "psa10_archived_extremes": {
     "high": {
-      "value": 35406,
-      "date": "2026-08-19",
+      "value": 120951,
+      "date": "2026-09-15",
       "source": "snkrdunk"
     },
     "low": {
@@ -1567,7 +1569,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 23,
-    "updated_at": "2026-09-14"
+    "records": 24,
+    "updated_at": "2026-09-15"
   }
 }
