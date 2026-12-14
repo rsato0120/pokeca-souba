@@ -1,6 +1,6 @@
 {
   "product_id": "op14-728156",
-  "fetched_at": "2026-12-13T05:47:10.386Z",
+  "fetched_at": "2026-12-14T05:22:21.788Z",
   "history": [
     {
       "date": "2026-12-07",
@@ -521,6 +521,24 @@
   "coverage_start": "2026-08-17",
   "complete": true,
   "psa10_history": [
+    {
+      "date": "2026-12-14",
+      "avg": 58946,
+      "low": 52000,
+      "high": 68900,
+      "source": "snkrdunk",
+      "sample_count": 33,
+      "psa10": 58946
+    },
+    {
+      "date": "2026-12-13",
+      "avg": 59397,
+      "low": 52000,
+      "high": 68900,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "psa10": 59397
+    },
     {
       "date": "2026-12-12",
       "avg": 59901,
@@ -1582,24 +1600,6 @@
       "source": "snkrdunk",
       "sample_count": 3,
       "psa10": 102667
-    },
-    {
-      "date": "2026-05-31",
-      "avg": 188250,
-      "low": 103999,
-      "high": 440000,
-      "source": "snkrdunk",
-      "sample_count": 4,
-      "psa10": 188250
-    },
-    {
-      "date": "2026-05-30",
-      "avg": 100933,
-      "low": 98800,
-      "high": 104000,
-      "source": "snkrdunk",
-      "sample_count": 3,
-      "psa10": 100933
     }
   ],
   "psa10_sales_by_day": {
@@ -1660,7 +1660,8 @@
     "2026-08-13": 4,
     "2026-08-14": 4,
     "2026-08-15": 4,
-    "2026-12-12": 1,
+    "2026-12-14": 2,
+    "2026-12-13": 3,
     "2026-12-10": 1,
     "2026-12-06": 2,
     "2026-12-05": 1,
@@ -1719,19 +1720,19 @@
   },
   "psa10_archived_extremes": {
     "high": {
-      "value": 107620,
-      "date": "2026-05-26",
+      "value": 188250,
+      "date": "2026-05-31",
       "source": "snkrdunk"
     },
     "low": {
-      "value": 102500,
-      "date": "2026-05-25",
+      "value": 100933,
+      "date": "2026-05-30",
       "source": "snkrdunk"
     },
     "since": "2026-05-21",
-    "records": 5,
-    "updated_at": "2026-05-28"
+    "records": 7,
+    "updated_at": "2026-05-31"
   },
-  "psa10_fetched_at": "2026-12-13T05:58:55.017Z",
+  "psa10_fetched_at": "2026-12-14T05:33:31.566Z",
   "raw_archived_extremes": null
 }
