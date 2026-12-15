@@ -1,6 +1,6 @@
 {
   "product_id": "op09-349478",
-  "fetched_at": "2026-12-14T05:23:29.202Z",
+  "fetched_at": "2026-12-15T11:46:43.042Z",
   "history": [
     {
       "date": "2026-10-25",
@@ -226,6 +226,24 @@
   "coverage_start": "2026-09-13",
   "complete": true,
   "psa10_history": [
+    {
+      "date": "2026-12-15",
+      "avg": 51731,
+      "low": 49000,
+      "high": 54000,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": 51731
+    },
+    {
+      "date": "2026-12-14",
+      "avg": 51828,
+      "low": 49000,
+      "high": 54000,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": 51828
+    },
     {
       "date": "2026-12-13",
       "avg": 51961,
@@ -1287,24 +1305,6 @@
       "source": "snkrdunk",
       "sample_count": 5,
       "psa10": 130000
-    },
-    {
-      "date": "2026-06-06",
-      "avg": 110152,
-      "low": 109800,
-      "high": 111111,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "psa10": 110152
-    },
-    {
-      "date": "2026-06-05",
-      "avg": 105500,
-      "low": 105000,
-      "high": 106000,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "psa10": 105500
     }
   ],
   "psa10_sales_by_day": {
@@ -1356,7 +1356,10 @@
     "2026-08-13": 3,
     "2026-08-14": 1,
     "2026-08-15": 3,
-    "2026-12-13": 3,
+    "2026-12-15": 1,
+    "2026-12-14": 1,
+    "2026-12-13": 2,
+    "2026-12-12": 1,
     "2026-12-09": 1,
     "2026-12-08": 3,
     "2026-12-04": 1,
@@ -1419,8 +1422,8 @@
   },
   "psa10_archived_extremes": {
     "high": {
-      "value": 105750,
-      "date": "2026-06-04",
+      "value": 110152,
+      "date": "2026-06-06",
       "source": "snkrdunk"
     },
     "low": {
@@ -1429,9 +1432,9 @@
       "source": "snkrdunk"
     },
     "since": "2026-05-30",
-    "records": 5,
-    "updated_at": "2026-06-04"
+    "records": 7,
+    "updated_at": "2026-06-06"
   },
-  "psa10_fetched_at": "2026-12-14T05:33:54.734Z",
+  "psa10_fetched_at": "2026-12-15T12:04:36.435Z",
   "raw_archived_extremes": null
 }
