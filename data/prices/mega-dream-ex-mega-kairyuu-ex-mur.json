@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-kairyuu-ex-mur",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 14999,
+      "high": 26999,
+      "avg": 21336,
+      "source": "snkrdunk",
+      "sample_count": 34,
+      "on_sale": 299,
+      "ask_low": 11500,
+      "ask_mid": 15250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 50429,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-15",
       "low": 14999,
       "high": 26999,
@@ -1332,20 +1347,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 61322
-    },
-    {
-      "date": "2026-09-17",
-      "low": 19800,
-      "high": 33333,
-      "avg": 27964,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 338,
-      "ask_low": 18000,
-      "ask_mid": 21400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 61667
     }
   ],
   "sales_by_day": {
@@ -1461,7 +1462,7 @@
     "2026-12-12": 2,
     "2026-12-13": 2,
     "2026-12-14": 3,
-    "2026-12-15": 2
+    "2026-12-15": 3
   },
   "psa10_sales_by_day": {
     "2026-08-25": 11,
@@ -1476,7 +1477,6 @@
     "2026-08-20": 2,
     "2026-08-19": 1,
     "2026-08-17": 2,
-    "2026-08-16": 2,
     "2026-09-03": 20,
     "2026-09-02": 14,
     "2026-09-01": 16,
@@ -1583,9 +1583,9 @@
     "2026-12-12": 11,
     "2026-12-13": 13,
     "2026-12-14": 9,
-    "2026-12-15": 8
+    "2026-12-15": 11
   },
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "psa10_archived_extremes": {
     "high": {
       "value": 107643,
@@ -1593,12 +1593,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 63342,
-      "date": "2026-09-16",
+      "value": 61667,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 79,
-    "updated_at": "2026-09-16"
+    "records": 80,
+    "updated_at": "2026-09-17"
   }
 }

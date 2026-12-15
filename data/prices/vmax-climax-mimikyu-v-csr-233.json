@@ -2,6 +2,21 @@
   "card_id": "vmax-climax-mimikyu-v-csr-233",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 5000,
+      "high": 9500,
+      "avg": 7050,
+      "source": "snkrdunk",
+      "sample_count": 17,
+      "on_sale": 36,
+      "ask_low": 5555,
+      "ask_mid": 5980,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 24176,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-15",
       "low": 5000,
       "high": 9500,
@@ -1332,20 +1347,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 22765
-    },
-    {
-      "date": "2026-09-17",
-      "low": 5600,
-      "high": 8000,
-      "avg": 7000,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 56,
-      "ask_low": 4900,
-      "ask_mid": 5555,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 23559
     }
   ],
   "sales_by_day": {
@@ -1403,7 +1404,8 @@
     "2026-12-12": 1,
     "2026-12-11": 1,
     "2026-12-13": 1,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-15": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 1,
@@ -1413,7 +1415,6 @@
     "2026-08-20": 1,
     "2026-08-19": 1,
     "2026-08-18": 4,
-    "2026-08-16": 1,
     "2026-08-26": 3,
     "2026-08-27": 1,
     "2026-08-29": 1,
@@ -1522,9 +1523,9 @@
     "2026-12-12": 10,
     "2026-12-13": 3,
     "2026-12-14": 4,
-    "2026-12-15": 4
+    "2026-12-15": 7
   },
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "psa10_archived_extremes": {
     "high": {
       "value": 42065,
@@ -1532,12 +1533,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 24584,
-      "date": "2026-09-16",
+      "value": 23559,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 25,
-    "updated_at": "2026-09-16"
+    "records": 26,
+    "updated_at": "2026-09-17"
   }
 }

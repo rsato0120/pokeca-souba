@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-rizaadon-x-ex-ma",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 2200,
+      "high": 3000,
+      "avg": 2656,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 797,
+      "ask_low": 2300,
+      "ask_mid": 3145,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10493,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-15",
       "low": 2200,
       "high": 3000,
@@ -1332,20 +1347,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 12888
-    },
-    {
-      "date": "2026-09-17",
-      "low": 3999,
-      "high": 5200,
-      "avg": 5028,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 714,
-      "ask_low": 2900,
-      "ask_mid": 3700,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12455
     }
   ],
   "sales_by_day": {
@@ -1357,7 +1358,6 @@
     "2026-08-20": 2,
     "2026-08-19": 5,
     "2026-08-18": 6,
-    "2026-08-16": 2,
     "2026-08-26": 4,
     "2026-08-27": 6,
     "2026-08-28": 7,
@@ -1478,7 +1478,6 @@
     "2026-08-19": 56,
     "2026-08-18": 55,
     "2026-08-17": 101,
-    "2026-08-16": 20,
     "2026-09-03": 175,
     "2026-09-02": 142,
     "2026-09-01": 111,
@@ -1586,9 +1585,10 @@
     "2026-12-12": 83,
     "2026-12-13": 55,
     "2026-12-14": 52,
-    "2026-12-15": 15
+    "2026-12-15": 51,
+    "2026-12-16": 2
   },
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "psa10_archived_extremes": {
     "high": {
       "value": 139860,
@@ -1596,12 +1596,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 12763,
-      "date": "2026-09-16",
+      "value": 12455,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 79,
-    "updated_at": "2026-09-16"
+    "records": 80,
+    "updated_at": "2026-09-17"
   }
 }

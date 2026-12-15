@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-acerola-mischief-sar-90",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 2000,
+      "high": 3500,
+      "avg": 3289,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 153,
+      "ask_low": 2500,
+      "ask_mid": 3350,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17656,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-15",
       "low": 2000,
       "high": 3500,
@@ -1332,27 +1347,12 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 18379
-    },
-    {
-      "date": "2026-09-17",
-      "low": 3200,
-      "high": 4500,
-      "avg": 3990,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 163,
-      "ask_low": 3000,
-      "ask_mid": 3000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 18589
     }
   ],
   "sales_by_day": {
     "2026-08-23": 1,
     "2026-08-22": 3,
     "2026-08-20": 2,
-    "2026-08-16": 1,
     "2026-08-21": 2,
     "2026-08-27": 4,
     "2026-08-29": 2,
@@ -1457,7 +1457,7 @@
     "2026-12-12": 1,
     "2026-12-14": 2,
     "2026-12-13": 1,
-    "2026-12-15": 1
+    "2026-12-15": 3
   },
   "psa10_sales_by_day": {
     "2026-08-24": 6,
@@ -1472,7 +1472,6 @@
     "2026-08-27": 8,
     "2026-08-29": 1,
     "2026-08-28": 2,
-    "2026-08-16": 3,
     "2026-09-03": 4,
     "2026-09-02": 6,
     "2026-09-01": 6,
@@ -1565,10 +1564,10 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-15": 2,
+    "2026-12-15": 8,
     "2026-12-14": 7
   },
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "psa10_archived_extremes": {
     "high": {
       "value": 24153,
@@ -1576,12 +1575,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 19139,
-      "date": "2026-09-15",
+      "value": 18589,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 30,
-    "updated_at": "2026-09-16"
+    "records": 31,
+    "updated_at": "2026-09-17"
   }
 }

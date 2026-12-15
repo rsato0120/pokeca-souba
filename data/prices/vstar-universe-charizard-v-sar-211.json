@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-charizard-v-sar-211",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 4000,
+      "high": 5800,
+      "avg": 4750,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 134,
+      "ask_low": 5500,
+      "ask_mid": 6250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17333,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-15",
       "low": 4000,
       "high": 5800,
@@ -1332,25 +1347,10 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 16036
-    },
-    {
-      "date": "2026-09-17",
-      "low": 5000,
-      "high": 7000,
-      "avg": 5885,
-      "source": "snkrdunk",
-      "sample_count": 20,
-      "on_sale": 168,
-      "ask_low": 5499,
-      "ask_mid": 5500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16087
     }
   ],
   "sales_by_day": {
     "2026-08-24": 2,
-    "2026-08-16": 1,
     "2026-08-22": 1,
     "2026-08-25": 1,
     "2026-08-21": 1,
@@ -1408,7 +1408,7 @@
     "2026-12-07": 1,
     "2026-12-08": 1,
     "2026-12-12": 1,
-    "2026-12-13": 2,
+    "2026-12-13": 3,
     "2026-12-14": 2,
     "2026-12-15": 2
   },
@@ -1425,7 +1425,6 @@
     "2026-08-19": 1,
     "2026-08-18": 1,
     "2026-08-17": 1,
-    "2026-08-16": 5,
     "2026-09-03": 7,
     "2026-09-02": 2,
     "2026-09-01": 7,
@@ -1527,9 +1526,9 @@
     "2026-12-12": 9,
     "2026-12-14": 9,
     "2026-12-13": 2,
-    "2026-12-15": 4
+    "2026-12-15": 13
   },
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "psa10_archived_extremes": {
     "high": {
       "value": 23212,
@@ -1537,12 +1536,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 16417,
-      "date": "2026-09-16",
+      "value": 16087,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 25,
-    "updated_at": "2026-09-16"
+    "records": 26,
+    "updated_at": "2026-09-17"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "tag-all-stars-mewtwo-mew-gx-rr-52",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 2000,
+      "high": 4000,
+      "avg": 3125,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 109,
+      "ask_low": 3000,
+      "ask_mid": 3780,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18054,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-15",
       "low": 2000,
       "high": 4000,
@@ -1329,26 +1344,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 17911
-    },
-    {
-      "date": "2026-09-14",
-      "low": 4000,
-      "high": 9000,
-      "avg": 6371,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "on_sale": 119,
-      "ask_low": 3000,
-      "ask_mid": 3900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 18125
     }
   ],
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "sales_by_day": {
     "2026-08-26": 1,
-    "2026-08-16": 1,
     "2026-09-01": 1,
     "2026-08-31": 1,
     "2026-09-05": 1,
@@ -1381,7 +1381,8 @@
     "2026-12-06": 2,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   },
   "psa10_sales_by_day": {
     "2026-08-27": 7,
@@ -1394,7 +1395,6 @@
     "2026-08-19": 4,
     "2026-08-18": 4,
     "2026-08-17": 10,
-    "2026-08-16": 2,
     "2026-08-28": 2,
     "2026-08-29": 9,
     "2026-09-03": 13,
@@ -1497,7 +1497,7 @@
     "2026-12-12": 1,
     "2026-12-13": 3,
     "2026-12-14": 5,
-    "2026-12-15": 1
+    "2026-12-15": 3
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1506,12 +1506,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 18268,
-      "date": "2026-09-13",
+      "value": 18125,
+      "date": "2026-09-14",
       "source": "snkrdunk"
     },
     "since": "2026-08-31",
-    "records": 12,
-    "updated_at": "2026-09-13"
+    "records": 13,
+    "updated_at": "2026-09-14"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "inferno-x-mega-charizard-x-ex-mur",
   "history": [
     {
+      "date": "2026-12-16",
+      "low": 80000,
+      "high": 149999,
+      "avg": 119778,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 237,
+      "ask_low": 70000,
+      "ask_mid": 83500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 327060,
+      "psa10_as_of": "2026-12-15"
+    },
+    {
       "date": "2026-12-15",
       "low": 80000,
       "high": 149999,
@@ -1332,20 +1347,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 295714
-    },
-    {
-      "date": "2026-09-17",
-      "low": 130000,
-      "high": 210000,
-      "avg": 168209,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 293,
-      "ask_low": 75000,
-      "ask_mid": 89000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 301437
     }
   ],
   "sales_by_day": {
@@ -1355,7 +1356,6 @@
     "2026-08-20": 3,
     "2026-08-18": 2,
     "2026-08-19": 1,
-    "2026-08-16": 2,
     "2026-08-25": 3,
     "2026-08-23": 2,
     "2026-08-26": 1,
@@ -1463,7 +1463,8 @@
     "2026-12-12": 8,
     "2026-12-13": 6,
     "2026-12-14": 5,
-    "2026-12-15": 1
+    "2026-12-15": 2,
+    "2026-12-16": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
@@ -1471,7 +1472,6 @@
     "2026-08-19": 4,
     "2026-08-18": 2,
     "2026-08-17": 1,
-    "2026-08-16": 1,
     "2026-08-21": 1,
     "2026-08-23": 2,
     "2026-08-29": 1,
@@ -1567,7 +1567,7 @@
     "2026-12-14": 4,
     "2026-12-15": 1
   },
-  "sales_fetched_at": "2026-12-15",
+  "sales_fetched_at": "2026-12-16",
   "psa10_archived_extremes": {
     "high": {
       "value": 501375,
@@ -1575,12 +1575,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 309286,
-      "date": "2026-09-16",
+      "value": 301437,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 80,
-    "updated_at": "2026-09-16"
+    "records": 81,
+    "updated_at": "2026-09-17"
   }
 }
