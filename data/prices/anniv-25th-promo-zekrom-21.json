@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-zekrom-21",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 5800,
+      "high": 8900,
+      "avg": 6617,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 126,
+      "ask_low": 5850,
+      "ask_mid": 6200,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 19275,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-16",
       "low": 5800,
       "high": 8900,
@@ -1332,20 +1347,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 14554
-    },
-    {
-      "date": "2026-09-17",
-      "low": 8000,
-      "high": 10800,
-      "avg": 8836,
-      "source": "snkrdunk",
-      "sample_count": 5,
-      "on_sale": 160,
-      "ask_low": 6500,
-      "ask_mid": 6500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 14803
     }
   ],
   "sales_by_day": {
@@ -1382,7 +1383,8 @@
     "2026-11-18": 1,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-12": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 4,
@@ -1497,9 +1499,9 @@
     "2026-12-13": 20,
     "2026-12-14": 24,
     "2026-12-15": 20,
-    "2026-12-16": 8
+    "2026-12-16": 12
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 24152,
@@ -1507,12 +1509,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 14998,
-      "date": "2026-09-16",
+      "value": 14803,
+      "date": "2026-09-17",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 22,
-    "updated_at": "2026-09-16"
+    "records": 23,
+    "updated_at": "2026-09-17"
   }
 }

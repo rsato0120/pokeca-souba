@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-eevee-ar-755",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 6500,
+      "high": 12000,
+      "avg": 9257,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 190,
+      "ask_low": 5900,
+      "ask_mid": 7250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 29738,
+      "psa10_as_of": "2026-12-17"
+    },
+    {
       "date": "2026-12-16",
       "low": 6500,
       "high": 12000,
@@ -1333,27 +1348,12 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 44303
-    },
-    {
-      "date": "2026-09-18",
-      "low": 10999,
-      "high": 18000,
-      "avg": 14688,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 206,
-      "ask_low": 10000,
-      "ask_mid": 12000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 44878
     }
   ],
   "sales_by_day": {
     "2026-08-25": 6,
     "2026-08-24": 5,
     "2026-08-20": 3,
-    "2026-08-17": 3,
     "2026-08-22": 1,
     "2026-08-19": 1,
     "2026-08-26": 4,
@@ -1465,7 +1465,6 @@
     "2026-08-22": 4,
     "2026-08-20": 1,
     "2026-08-19": 1,
-    "2026-08-17": 4,
     "2026-08-25": 2,
     "2026-08-21": 4,
     "2026-08-29": 3,
@@ -1568,9 +1567,11 @@
     "2026-12-12": 6,
     "2026-12-13": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-17": 1,
+    "2026-12-16": 1
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 116444,
@@ -1578,12 +1579,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 45603,
-      "date": "2026-09-17",
+      "value": 44878,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 31,
-    "updated_at": "2026-09-17"
+    "records": 32,
+    "updated_at": "2026-09-18"
   }
 }

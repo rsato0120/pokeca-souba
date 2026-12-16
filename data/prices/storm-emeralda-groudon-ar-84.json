@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-groudon-ar-84",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 1000,
+      "high": 1313,
+      "avg": 1313,
+      "source": "snkrdunk",
+      "sample_count": 29,
+      "on_sale": 95,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 22610,
+      "psa10_as_of": "2026-12-07"
+    },
+    {
       "date": "2026-12-16",
       "low": 1000,
       "high": 1303,
@@ -1333,20 +1348,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 1400
-    },
-    {
-      "date": "2026-09-18",
-      "low": 1000,
-      "high": 1141,
-      "avg": 1141,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 57,
-      "ask_low": 1000,
-      "ask_mid": 1000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 1400
     }
   ],
   "sales_by_day": {
@@ -1356,7 +1357,6 @@
     "2026-08-21": 7,
     "2026-08-20": 5,
     "2026-08-19": 4,
-    "2026-08-17": 13,
     "2026-08-22": 4,
     "2026-08-26": 8,
     "2026-08-27": 6,
@@ -1471,7 +1471,7 @@
     "2026-12-07": 1,
     "2026-12-08": 1
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 3000,
@@ -1484,7 +1484,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-31",
-    "records": 46,
-    "updated_at": "2026-09-17"
+    "records": 47,
+    "updated_at": "2026-09-18"
   }
 }

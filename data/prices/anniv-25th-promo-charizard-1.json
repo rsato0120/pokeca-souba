@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-charizard-1",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 42000,
+      "high": 55500,
+      "avg": 50192,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 262,
+      "ask_low": 40000,
+      "ask_mid": 49500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 87422,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-16",
       "low": 48000,
       "high": 55500,
@@ -1333,24 +1348,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 85817
-    },
-    {
-      "date": "2026-09-18",
-      "low": 54800,
-      "high": 88000,
-      "avg": 70815,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 349,
-      "ask_low": 35000,
-      "ask_mid": 49500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 86062
     }
   ],
   "sales_by_day": {
-    "2026-08-17": 1,
     "2026-08-26": 2,
     "2026-09-03": 1,
     "2026-09-04": 1,
@@ -1401,7 +1401,8 @@
     "2026-12-04": 2,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-17": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 8,
@@ -1415,7 +1416,6 @@
     "2026-08-27": 4,
     "2026-08-29": 5,
     "2026-08-28": 6,
-    "2026-08-17": 2,
     "2026-09-02": 19,
     "2026-09-01": 9,
     "2026-08-31": 6,
@@ -1522,9 +1522,9 @@
     "2026-12-13": 10,
     "2026-12-14": 12,
     "2026-12-15": 23,
-    "2026-12-16": 11
+    "2026-12-16": 21
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 120727,
@@ -1532,12 +1532,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 87359,
-      "date": "2026-09-17",
+      "value": 86062,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 23,
-    "updated_at": "2026-09-17"
+    "records": 24,
+    "updated_at": "2026-09-18"
   }
 }

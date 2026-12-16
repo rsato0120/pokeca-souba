@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-myuu-ex-ur-208",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 7000,
+      "high": 8500,
+      "avg": 7681,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 154,
+      "ask_low": 5800,
+      "ask_mid": 6000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 22002,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-16",
       "low": 7000,
       "high": 8500,
@@ -1333,26 +1348,11 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 15242
-    },
-    {
-      "date": "2026-09-18",
-      "low": 7500,
-      "high": 12000,
-      "avg": 9443,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "on_sale": 171,
-      "ask_low": 5000,
-      "ask_mid": 8750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 15240
     }
   ],
   "sales_by_day": {
     "2026-08-25": 2,
     "2026-08-23": 2,
-    "2026-08-17": 1,
     "2026-08-26": 1,
     "2026-08-29": 1,
     "2026-09-02": 1,
@@ -1403,12 +1403,12 @@
     "2026-12-10": 1,
     "2026-12-13": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 1,
     "2026-08-19": 1,
-    "2026-08-17": 1,
     "2026-08-26": 1,
     "2026-08-27": 3,
     "2026-08-29": 4,
@@ -1512,9 +1512,9 @@
     "2026-12-13": 6,
     "2026-12-14": 7,
     "2026-12-15": 5,
-    "2026-12-16": 6
+    "2026-12-16": 10
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 36530,
@@ -1522,12 +1522,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 15709,
-      "date": "2026-09-16",
+      "value": 15240,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-07-29",
-    "records": 47,
-    "updated_at": "2026-09-17"
+    "records": 48,
+    "updated_at": "2026-09-18"
   }
 }

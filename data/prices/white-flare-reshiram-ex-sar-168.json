@@ -2,6 +2,21 @@
   "card_id": "white-flare-reshiram-ex-sar-168",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 21000,
+      "high": 25000,
+      "avg": 22469,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 60,
+      "ask_low": 17900,
+      "ask_mid": 20061,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 34774,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-16",
       "low": 21000,
       "high": 25000,
@@ -1333,20 +1348,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 30460
-    },
-    {
-      "date": "2026-09-18",
-      "low": 19000,
-      "high": 25000,
-      "avg": 20863,
-      "source": "snkrdunk",
-      "sample_count": 11,
-      "on_sale": 80,
-      "ask_low": 19900,
-      "ask_mid": 20950,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 31359
     }
   ],
   "sales_by_day": {
@@ -1513,9 +1514,9 @@
     "2026-12-13": 1,
     "2026-12-14": 3,
     "2026-12-15": 4,
-    "2026-12-16": 4
+    "2026-12-16": 6
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 43192,
@@ -1523,12 +1524,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 32286,
-      "date": "2026-09-17",
+      "value": 31359,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-07-22",
-    "records": 54,
-    "updated_at": "2026-09-17"
+    "records": 55,
+    "updated_at": "2026-09-18"
   }
 }

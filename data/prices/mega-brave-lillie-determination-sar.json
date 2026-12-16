@@ -2,6 +2,21 @@
   "card_id": "mega-brave-lillie-determination-sar",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 10000,
+      "high": 14800,
+      "avg": 12870,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 422,
+      "ask_low": 11000,
+      "ask_mid": 12149,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 41367,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-16",
       "low": 10000,
       "high": 14800,
@@ -1333,20 +1348,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 46840
-    },
-    {
-      "date": "2026-09-18",
-      "low": 15500,
-      "high": 21000,
-      "avg": 18400,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 406,
-      "ask_low": 13000,
-      "ask_mid": 15750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 47371
     }
   ],
   "sales_by_day": {
@@ -1361,7 +1362,6 @@
     "2026-08-28": 5,
     "2026-08-29": 6,
     "2026-08-18": 1,
-    "2026-08-17": 1,
     "2026-09-03": 13,
     "2026-09-02": 15,
     "2026-09-01": 6,
@@ -1484,7 +1484,6 @@
     "2026-08-28": 5,
     "2026-08-19": 2,
     "2026-08-18": 8,
-    "2026-08-17": 13,
     "2026-09-02": 9,
     "2026-09-01": 6,
     "2026-08-29": 3,
@@ -1592,9 +1591,9 @@
     "2026-12-13": 7,
     "2026-12-14": 9,
     "2026-12-15": 14,
-    "2026-12-16": 5
+    "2026-12-16": 17
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 91184,
@@ -1602,12 +1601,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 48559,
-      "date": "2026-09-17",
+      "value": 47371,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 82,
-    "updated_at": "2026-09-17"
+    "records": 83,
+    "updated_at": "2026-09-18"
   }
 }

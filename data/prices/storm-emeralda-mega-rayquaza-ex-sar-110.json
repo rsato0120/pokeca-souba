@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-mega-rayquaza-ex-sar-110",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 19500,
+      "high": 22000,
+      "avg": 20959,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "on_sale": 287,
+      "ask_low": 17980,
+      "ask_mid": 19999,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 49139,
+      "psa10_as_of": "2026-12-17"
+    },
+    {
       "date": "2026-12-16",
       "low": 19500,
       "high": 22000,
@@ -1333,20 +1348,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 102183
-    },
-    {
-      "date": "2026-09-18",
-      "low": 29500,
-      "high": 33800,
-      "avg": 31605,
-      "source": "snkrdunk",
-      "sample_count": 38,
-      "on_sale": 256,
-      "ask_low": 29000,
-      "ask_mid": 32000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 95170
     }
   ],
   "sales_by_day": {
@@ -1362,7 +1363,6 @@
     "2026-08-27": 16,
     "2026-08-29": 10,
     "2026-08-28": 21,
-    "2026-08-17": 12,
     "2026-09-03": 39,
     "2026-09-02": 32,
     "2026-09-01": 19,
@@ -1471,7 +1471,7 @@
     "2026-12-13": 13,
     "2026-12-14": 14,
     "2026-12-15": 8,
-    "2026-12-16": 14
+    "2026-12-16": 18
   },
   "psa10_sales_by_day": {
     "2026-08-25": 13,
@@ -1591,9 +1591,10 @@
     "2026-12-13": 12,
     "2026-12-14": 15,
     "2026-12-15": 12,
-    "2026-12-16": 5
+    "2026-12-16": 10,
+    "2026-12-17": 8
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 265000,
@@ -1601,12 +1602,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 117728,
-      "date": "2026-09-04",
+      "value": 95170,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 23,
-    "updated_at": "2026-09-17"
+    "records": 24,
+    "updated_at": "2026-09-18"
   }
 }

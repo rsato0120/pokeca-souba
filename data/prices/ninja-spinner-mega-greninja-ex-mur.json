@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-mega-greninja-ex-mur",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 30000,
+      "high": 44800,
+      "avg": 37396,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 155,
+      "ask_low": 25500,
+      "ask_mid": 32750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 89533,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-16",
       "low": 30000,
       "high": 44800,
@@ -1333,20 +1348,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 117349
-    },
-    {
-      "date": "2026-09-18",
-      "low": 42000,
-      "high": 63200,
-      "avg": 52012,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 191,
-      "ask_low": 32000,
-      "ask_mid": 50000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 118264
     }
   ],
   "sales_by_day": {
@@ -1442,14 +1443,13 @@
     "2026-12-12": 1,
     "2026-12-14": 1,
     "2026-12-15": 4,
-    "2026-12-16": 2
+    "2026-12-16": 5
   },
   "psa10_sales_by_day": {
     "2026-08-25": 2,
     "2026-08-22": 6,
     "2026-08-19": 5,
     "2026-08-18": 2,
-    "2026-08-17": 2,
     "2026-08-21": 4,
     "2026-08-27": 1,
     "2026-08-29": 4,
@@ -1552,9 +1552,9 @@
     "2026-12-13": 7,
     "2026-12-14": 6,
     "2026-12-15": 3,
-    "2026-12-16": 1
+    "2026-12-16": 5
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 222600,
@@ -1562,12 +1562,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 118364,
-      "date": "2026-09-17",
+      "value": 118264,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 82,
-    "updated_at": "2026-09-17"
+    "records": 83,
+    "updated_at": "2026-09-18"
   }
 }

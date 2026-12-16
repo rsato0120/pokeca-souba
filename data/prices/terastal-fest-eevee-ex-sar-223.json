@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-eevee-ex-sar-223",
   "history": [
     {
+      "date": "2026-12-17",
+      "low": 3000,
+      "high": 5400,
+      "avg": 3943,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 94,
+      "ask_low": 2999,
+      "ask_mid": 3300,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 13893,
+      "psa10_as_of": "2026-12-17"
+    },
+    {
       "date": "2026-12-16",
       "low": 2650,
       "high": 4200,
@@ -1331,20 +1346,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 11557
-    },
-    {
-      "date": "2026-09-16",
-      "low": 4450,
-      "high": 6500,
-      "avg": 5615,
-      "source": "snkrdunk",
-      "sample_count": 17,
-      "on_sale": 121,
-      "ask_low": 3800,
-      "ask_mid": 4500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11557
     }
   ],
   "sales_by_day": {
@@ -1399,7 +1400,9 @@
     "2026-12-11": 3,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-17": 1,
+    "2026-12-16": 2
   },
   "psa10_sales_by_day": {
     "2026-08-27": 1,
@@ -1520,9 +1523,10 @@
     "2026-12-13": 4,
     "2026-12-14": 15,
     "2026-12-15": 16,
-    "2026-12-16": 6
+    "2026-12-16": 8,
+    "2026-12-17": 7
   },
-  "sales_fetched_at": "2026-12-16",
+  "sales_fetched_at": "2026-12-17",
   "psa10_archived_extremes": {
     "high": {
       "value": 16708,
@@ -1530,12 +1534,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 12708,
-      "date": "2026-09-14",
+      "value": 11557,
+      "date": "2026-09-16",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 17,
-    "updated_at": "2026-09-15"
+    "records": 18,
+    "updated_at": "2026-09-16"
   }
 }
