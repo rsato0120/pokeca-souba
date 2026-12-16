@@ -1,6 +1,6 @@
 {
   "product_id": "promo-94909",
-  "fetched_at": "2026-12-16T07:15:30.921Z",
+  "fetched_at": "2026-12-16T22:26:24.670Z",
   "history": [
     {
       "date": "2026-11-08",
@@ -582,6 +582,15 @@
   "complete": true,
   "psa10_history": [
     {
+      "date": "2026-12-16",
+      "avg": 8872,
+      "low": 8790,
+      "high": 9000,
+      "source": "snkrdunk",
+      "sample_count": 34,
+      "psa10": 8872
+    },
+    {
       "date": "2026-12-14",
       "avg": 8889,
       "low": 8800,
@@ -601,12 +610,12 @@
     },
     {
       "date": "2026-12-12",
-      "avg": 8808,
-      "low": 8500,
+      "avg": 8891,
+      "low": 8799,
       "high": 9000,
       "source": "snkrdunk",
-      "sample_count": 37,
-      "psa10": 8808
+      "sample_count": 30,
+      "psa10": 8891
     },
     {
       "date": "2026-12-11",
@@ -1537,66 +1546,66 @@
     },
     {
       "date": "2026-08-29",
-      "avg": 17460,
-      "low": 15500,
+      "avg": 17158,
+      "low": 15400,
       "high": 19000,
       "source": "snkrdunk",
-      "sample_count": 38,
-      "psa10": 17460
+      "sample_count": 29,
+      "psa10": 17158
     },
     {
       "date": "2026-08-28",
-      "avg": 17830,
+      "avg": 17604,
       "low": 15500,
-      "high": 19000,
+      "high": 19500,
       "source": "snkrdunk",
-      "sample_count": 33,
-      "psa10": 17830
+      "sample_count": 24,
+      "psa10": 17604
     },
     {
       "date": "2026-08-27",
-      "avg": 18050,
+      "avg": 17885,
       "low": 15500,
-      "high": 19000,
+      "high": 19500,
       "source": "snkrdunk",
-      "sample_count": 30,
-      "psa10": 18050
+      "sample_count": 21,
+      "psa10": 17885
     },
     {
       "date": "2026-08-26",
-      "avg": 19219,
-      "low": 18000,
-      "high": 19500,
+      "avg": 19863,
+      "low": 18500,
+      "high": 21799,
       "source": "snkrdunk",
-      "sample_count": 20,
-      "psa10": 19219
+      "sample_count": 11,
+      "psa10": 19863
     },
     {
       "date": "2026-08-24",
-      "avg": 19310,
-      "low": 18000,
-      "high": 19500,
+      "avg": 20099,
+      "low": 18500,
+      "high": 21890,
       "source": "snkrdunk",
-      "sample_count": 19,
-      "psa10": 19310
+      "sample_count": 10,
+      "psa10": 20099
     },
     {
       "date": "2026-08-23",
-      "avg": 19288,
-      "low": 18000,
-      "high": 19288,
+      "avg": 20249,
+      "low": 18500,
+      "high": 21890,
       "source": "snkrdunk",
-      "sample_count": 17,
-      "psa10": 19288
+      "sample_count": 8,
+      "psa10": 20249
     },
     {
       "date": "2026-08-21",
-      "avg": 18733,
-      "low": 18000,
-      "high": 19000,
+      "avg": 19183,
+      "low": 18500,
+      "high": 19183,
       "source": "snkrdunk",
-      "sample_count": 15,
-      "psa10": 18733
+      "sample_count": 6,
+      "psa10": 19183
     },
     {
       "date": "2026-08-20",
@@ -1651,15 +1660,6 @@
       "source": "snkrdunk",
       "sample_count": 5,
       "psa10": 21400
-    },
-    {
-      "date": "2026-08-14",
-      "avg": 23470,
-      "low": 21000,
-      "high": 28000,
-      "source": "snkrdunk",
-      "sample_count": 10,
-      "psa10": 23470
     }
   ],
   "psa10_sales_by_day": {
@@ -1743,9 +1743,10 @@
     "2026-08-16": 3,
     "2026-08-17": 3,
     "2026-08-18": 2,
-    "2026-12-14": 1,
-    "2026-12-13": 3,
-    "2026-12-12": 2,
+    "2026-08-19": 9,
+    "2026-12-16": 2,
+    "2026-12-14": 2,
+    "2026-12-12": 4,
     "2026-12-11": 2,
     "2026-12-10": 5,
     "2026-12-09": 2,
@@ -1851,8 +1852,7 @@
     "2026-08-24": 2,
     "2026-08-23": 2,
     "2026-08-21": 3,
-    "2026-08-20": 3,
-    "2026-08-19": 9
+    "2026-08-20": 3
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1866,9 +1866,9 @@
       "source": "snkrdunk"
     },
     "since": "2026-05-18",
-    "records": 75,
-    "updated_at": "2026-08-13"
+    "records": 76,
+    "updated_at": "2026-08-14"
   },
-  "psa10_fetched_at": "2026-12-16T07:28:27.402Z",
+  "psa10_fetched_at": "2026-12-16T22:39:20.462Z",
   "raw_archived_extremes": null
 }
