@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-nanjamo-no-harabarii-ex-sar",
   "history": [
     {
+      "date": "2026-12-18",
+      "low": 2350,
+      "high": 2800,
+      "avg": 2508,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 149,
+      "ask_low": 2300,
+      "ask_mid": 2536,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6063,
+      "psa10_as_of": "2026-12-17"
+    },
+    {
       "date": "2026-12-17",
       "low": 2350,
       "high": 2700,
@@ -1334,24 +1349,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 7370
-    },
-    {
-      "date": "2026-09-19",
-      "low": 3300,
-      "high": 4000,
-      "avg": 3702,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 149,
-      "ask_low": 3300,
-      "ask_mid": 3400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 7460
     }
   ],
   "sales_by_day": {
-    "2026-08-18": 1,
     "2026-08-26": 1,
     "2026-08-29": 2,
     "2026-08-28": 1,
@@ -1413,7 +1413,7 @@
     "2026-12-08": 1,
     "2026-12-09": 2,
     "2026-12-10": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "psa10_sales_by_day": {
     "2026-08-25": 11,
@@ -1427,7 +1427,6 @@
     "2026-08-21": 4,
     "2026-08-20": 6,
     "2026-08-19": 2,
-    "2026-08-18": 4,
     "2026-09-02": 7,
     "2026-09-01": 27,
     "2026-08-31": 28,
@@ -1534,9 +1533,9 @@
     "2026-12-13": 5,
     "2026-12-14": 3,
     "2026-12-16": 6,
-    "2026-12-17": 2
+    "2026-12-17": 9
   },
-  "sales_fetched_at": "2026-12-17",
+  "sales_fetched_at": "2026-12-18",
   "psa10_archived_extremes": {
     "high": {
       "value": 23149,
@@ -1544,12 +1543,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 7483,
-      "date": "2026-09-18",
+      "value": 7460,
+      "date": "2026-09-19",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 83,
-    "updated_at": "2026-09-18"
+    "records": 84,
+    "updated_at": "2026-09-19"
   }
 }

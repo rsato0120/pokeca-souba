@@ -2,6 +2,16 @@
   "card_id": "alter-genesis-112",
   "history": [
     {
+      "date": "2026-12-18",
+      "low": 10000,
+      "high": 10000,
+      "avg": 10000,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-11-03",
       "low": 7000,
       "high": 7000,
@@ -113,6 +123,16 @@
     }
   ],
   "psa10_history": [
+    {
+      "date": "2026-12-17",
+      "low": 0,
+      "high": 0,
+      "psa10": 28000,
+      "psa10_as_of": "2026-12-17",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
     {
       "date": "2026-12-15",
       "low": 0,
@@ -805,7 +825,8 @@
     "2026-04-10": 1,
     "2026-02-26": 1,
     "2026-02-06": 1,
-    "2023-07-17": 1
+    "2023-07-17": 1,
+    "2026-12-18": 1
   },
   "psa10_sales_by_day": {
     "2026-10-25": 1,
@@ -875,7 +896,8 @@
     "2026-11-17": 3,
     "2026-11-18": 3,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-17": 1
   },
-  "sales_fetched_at": "2026-12-17"
+  "sales_fetched_at": "2026-12-18"
 }

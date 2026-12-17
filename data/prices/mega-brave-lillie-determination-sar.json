@@ -2,6 +2,21 @@
   "card_id": "mega-brave-lillie-determination-sar",
   "history": [
     {
+      "date": "2026-12-18",
+      "low": 9999,
+      "high": 14800,
+      "avg": 12809,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "on_sale": 417,
+      "ask_low": 11000,
+      "ask_mid": 11850,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 42073,
+      "psa10_as_of": "2026-12-17"
+    },
+    {
       "date": "2026-12-17",
       "low": 9999,
       "high": 14500,
@@ -1334,20 +1349,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 47049
-    },
-    {
-      "date": "2026-09-19",
-      "low": 15000,
-      "high": 19000,
-      "avg": 16873,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 399,
-      "ask_low": 15000,
-      "ask_mid": 15500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 46840
     }
   ],
   "sales_by_day": {
@@ -1361,7 +1362,6 @@
     "2026-08-27": 9,
     "2026-08-28": 5,
     "2026-08-29": 6,
-    "2026-08-18": 1,
     "2026-09-03": 13,
     "2026-09-02": 15,
     "2026-09-01": 6,
@@ -1471,7 +1471,7 @@
     "2026-12-14": 6,
     "2026-12-15": 1,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 4
   },
   "psa10_sales_by_day": {
     "2026-08-25": 13,
@@ -1484,7 +1484,6 @@
     "2026-08-27": 3,
     "2026-08-28": 5,
     "2026-08-19": 2,
-    "2026-08-18": 8,
     "2026-09-02": 9,
     "2026-09-01": 6,
     "2026-08-29": 3,
@@ -1593,9 +1592,9 @@
     "2026-12-14": 9,
     "2026-12-15": 14,
     "2026-12-16": 17,
-    "2026-12-17": 5
+    "2026-12-17": 11
   },
-  "sales_fetched_at": "2026-12-17",
+  "sales_fetched_at": "2026-12-18",
   "psa10_archived_extremes": {
     "high": {
       "value": 91184,
@@ -1603,12 +1602,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 47371,
-      "date": "2026-09-18",
+      "value": 46840,
+      "date": "2026-09-19",
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 83,
-    "updated_at": "2026-09-18"
+    "records": 84,
+    "updated_at": "2026-09-19"
   }
 }

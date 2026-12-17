@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-kichikigisu-ex-sar",
   "history": [
     {
+      "date": "2026-12-18",
+      "low": 1380,
+      "high": 1400,
+      "avg": 1380,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 69,
+      "ask_low": 1350,
+      "ask_mid": 1675,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4958,
+      "psa10_as_of": "2026-12-16"
+    },
+    {
       "date": "2026-12-17",
       "low": 1380,
       "high": 1400,
@@ -1324,27 +1339,12 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 5525
-    },
-    {
-      "date": "2026-09-09",
-      "low": 1399,
-      "high": 1600,
-      "avg": 1524,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 66,
-      "ask_low": 1400,
-      "ask_mid": 1450,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 5500
     }
   ],
   "sales_by_day": {
     "2026-08-23": 1,
     "2026-08-20": 1,
     "2026-08-19": 2,
-    "2026-08-18": 1,
     "2026-08-26": 1,
     "2026-08-28": 2,
     "2026-08-27": 1,
@@ -1388,14 +1388,14 @@
     "2026-12-05": 1,
     "2026-12-04": 1,
     "2026-12-07": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-17": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 4,
     "2026-08-23": 4,
     "2026-08-22": 5,
     "2026-08-20": 2,
-    "2026-08-18": 1,
     "2026-08-27": 3,
     "2026-08-28": 3,
     "2026-08-29": 9,
@@ -1476,7 +1476,7 @@
     "2026-12-15": 1,
     "2026-12-16": 1
   },
-  "sales_fetched_at": "2026-12-17",
+  "sales_fetched_at": "2026-12-18",
   "psa10_archived_extremes": {
     "high": {
       "value": 13802,
@@ -1489,7 +1489,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 70,
-    "updated_at": "2026-09-08"
+    "records": 71,
+    "updated_at": "2026-09-09"
   }
 }
