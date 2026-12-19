@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-flareon-ex-sar-202",
   "history": [
     {
+      "date": "2026-12-20",
+      "low": 4999,
+      "high": 6000,
+      "avg": 5428,
+      "source": "snkrdunk",
+      "sample_count": 18,
+      "on_sale": 101,
+      "ask_low": 4500,
+      "ask_mid": 5700,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 14199,
+      "psa10_as_of": "2026-12-20"
+    },
+    {
       "date": "2026-12-19",
       "low": 4999,
       "high": 6000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 11922,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 5000,
-      "high": 7000,
-      "avg": 5927,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 133,
-      "ask_low": 4999,
-      "ask_mid": 5400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11815,
-      "psa10_as_of": "2026-09-20"
     }
   ],
   "sales_by_day": {
@@ -1435,7 +1435,8 @@
     "2026-12-13": 1,
     "2026-12-14": 2,
     "2026-12-17": 2,
-    "2026-12-18": 3
+    "2026-12-18": 3,
+    "2026-12-19": 1
   },
   "psa10_sales_by_day": {
     "2026-08-27": 6,
@@ -1447,7 +1448,6 @@
     "2026-08-23": 11,
     "2026-08-22": 4,
     "2026-08-21": 10,
-    "2026-08-20": 13,
     "2026-09-03": 6,
     "2026-09-02": 7,
     "2026-09-01": 5,
@@ -1558,9 +1558,10 @@
     "2026-12-16": 7,
     "2026-12-17": 10,
     "2026-12-18": 9,
-    "2026-12-19": 2
+    "2026-12-19": 9,
+    "2026-12-20": 1
   },
-  "sales_fetched_at": "2026-12-19",
+  "sales_fetched_at": "2026-12-20",
   "psa10_archived_extremes": {
     "high": {
       "value": 15799,
@@ -1573,7 +1574,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 22,
-    "updated_at": "2026-09-20"
+    "records": 23,
+    "updated_at": "2026-09-21"
   }
 }

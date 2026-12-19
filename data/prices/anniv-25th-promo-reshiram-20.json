@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-reshiram-20",
   "history": [
     {
+      "date": "2026-12-20",
+      "low": 5700,
+      "high": 8000,
+      "avg": 6763,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 111,
+      "ask_low": 4800,
+      "ask_mid": 6000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 21723,
+      "psa10_as_of": "2026-12-19"
+    },
+    {
       "date": "2026-12-19",
       "low": 5700,
       "high": 8000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 15361,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 8000,
-      "high": 9700,
-      "avg": 8747,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 149,
-      "ask_low": 5500,
-      "ask_mid": 6000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 15361,
-      "psa10_as_of": "2026-09-21"
     }
   ],
   "sales_by_day": {
@@ -1388,7 +1388,8 @@
     "2026-12-03": 1,
     "2026-12-13": 1,
     "2026-12-12": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 10,
@@ -1399,7 +1400,6 @@
     "2026-08-21": 16,
     "2026-08-29": 6,
     "2026-08-28": 19,
-    "2026-08-20": 12,
     "2026-09-02": 14,
     "2026-09-03": 8,
     "2026-09-01": 8,
@@ -1500,9 +1500,10 @@
     "2026-12-15": 27,
     "2026-12-16": 16,
     "2026-12-17": 8,
-    "2026-12-19": 9
+    "2026-12-19": 9,
+    "2026-12-18": 3
   },
-  "sales_fetched_at": "2026-12-19",
+  "sales_fetched_at": "2026-12-20",
   "psa10_archived_extremes": {
     "high": {
       "value": 25424,
@@ -1515,7 +1516,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 26,
-    "updated_at": "2026-09-20"
+    "records": 27,
+    "updated_at": "2026-09-21"
   }
 }

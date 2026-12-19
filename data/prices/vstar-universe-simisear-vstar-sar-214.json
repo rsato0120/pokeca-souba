@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-simisear-vstar-sar-214",
   "history": [
     {
+      "date": "2026-12-20",
+      "low": 3800,
+      "high": 4900,
+      "avg": 4324,
+      "source": "snkrdunk",
+      "sample_count": 16,
+      "on_sale": 46,
+      "ask_low": 4000,
+      "ask_mid": 4400,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 15327,
+      "psa10_as_of": "2026-12-19"
+    },
+    {
       "date": "2026-12-19",
       "low": 3800,
       "high": 4900,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 16905,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 3700,
-      "high": 4500,
-      "avg": 4225,
-      "source": "snkrdunk",
-      "sample_count": 28,
-      "on_sale": 56,
-      "ask_low": 4000,
-      "ask_mid": 4250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16973,
-      "psa10_as_of": "2026-09-21"
     }
   ],
   "sales_by_day": {
     "2026-08-24": 2,
-    "2026-08-20": 10,
     "2026-08-22": 2,
     "2026-08-21": 3,
     "2026-08-26": 4,
@@ -1418,7 +1417,6 @@
     "2026-08-24": 3,
     "2026-08-23": 2,
     "2026-08-22": 3,
-    "2026-08-20": 15,
     "2026-08-25": 3,
     "2026-08-21": 3,
     "2026-09-03": 7,
@@ -1519,10 +1517,10 @@
     "2026-12-15": 6,
     "2026-12-16": 4,
     "2026-12-17": 4,
-    "2026-12-19": 1,
-    "2026-12-18": 1
+    "2026-12-19": 2,
+    "2026-12-18": 2
   },
-  "sales_fetched_at": "2026-12-19",
+  "sales_fetched_at": "2026-12-20",
   "psa10_archived_extremes": {
     "high": {
       "value": 23717,
@@ -1530,12 +1528,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 17108,
-      "date": "2026-09-20",
+      "value": 16973,
+      "date": "2026-09-21",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 28,
-    "updated_at": "2026-09-20"
+    "records": 29,
+    "updated_at": "2026-09-21"
   }
 }

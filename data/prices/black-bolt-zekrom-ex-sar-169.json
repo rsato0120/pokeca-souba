@@ -2,6 +2,21 @@
   "card_id": "black-bolt-zekrom-ex-sar-169",
   "history": [
     {
+      "date": "2026-12-20",
+      "low": 17500,
+      "high": 26000,
+      "avg": 22063,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 67,
+      "ask_low": 11000,
+      "ask_mid": 17350,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 34362,
+      "psa10_as_of": "2026-12-20"
+    },
+    {
       "date": "2026-12-19",
       "low": 17500,
       "high": 26000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 31530,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 20000,
-      "high": 25000,
-      "avg": 22396,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 94,
-      "ask_low": 21000,
-      "ask_mid": 21450,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 31530,
-      "psa10_as_of": "2026-09-21"
     }
   ],
   "sales_by_day": {
@@ -1406,7 +1406,6 @@
     "2026-08-23": 11,
     "2026-08-22": 11,
     "2026-08-21": 3,
-    "2026-08-20": 3,
     "2026-08-26": 3,
     "2026-08-25": 1,
     "2026-08-27": 1,
@@ -1516,9 +1515,10 @@
     "2026-12-16": 3,
     "2026-12-17": 4,
     "2026-12-18": 6,
-    "2026-12-19": 7
+    "2026-12-19": 13,
+    "2026-12-20": 1
   },
-  "sales_fetched_at": "2026-12-19",
+  "sales_fetched_at": "2026-12-20",
   "psa10_archived_extremes": {
     "high": {
       "value": 49612,
@@ -1531,7 +1531,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-21",
-    "records": 58,
-    "updated_at": "2026-09-20"
+    "records": 59,
+    "updated_at": "2026-09-21"
   }
 }

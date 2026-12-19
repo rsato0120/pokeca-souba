@@ -904,13 +904,23 @@
   ],
   "psa10_history": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "low": 0,
       "high": 0,
       "psa10": 12200,
-      "psa10_as_of": "2026-12-17",
+      "psa10_as_of": "2026-12-18",
       "source": "snkrdunk",
       "sample_count": 2,
+      "price_basis": "transaction_day"
+    },
+    {
+      "date": "2026-12-17",
+      "low": 0,
+      "high": 0,
+      "psa10": 13483,
+      "psa10_as_of": "2026-12-17",
+      "source": "snkrdunk",
+      "sample_count": 6,
       "price_basis": "transaction_day"
     },
     {
@@ -1978,7 +1988,8 @@
     "2026-12-14": 8,
     "2026-12-15": 2,
     "2026-12-16": 6,
-    "2026-12-17": 8
+    "2026-12-17": 8,
+    "2026-12-18": 2
   },
-  "sales_fetched_at": "2026-12-19"
+  "sales_fetched_at": "2026-12-20"
 }

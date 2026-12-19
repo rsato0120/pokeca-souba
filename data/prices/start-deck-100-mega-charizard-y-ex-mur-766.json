@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-mega-charizard-y-ex-mur-766",
   "history": [
     {
+      "date": "2026-12-20",
+      "low": 210000,
+      "high": 370000,
+      "avg": 294000,
+      "source": "snkrdunk",
+      "sample_count": 22,
+      "on_sale": 118,
+      "ask_low": 218000,
+      "ask_mid": 220000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 885237,
+      "psa10_as_of": "2026-12-19"
+    },
+    {
       "date": "2026-12-19",
       "low": 210000,
       "high": 370000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 1077533,
       "psa10_as_of": "2026-09-22"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 410000,
-      "high": 730000,
-      "avg": 542853,
-      "source": "snkrdunk",
-      "sample_count": 28,
-      "on_sale": 120,
-      "ask_low": 289999,
-      "ask_mid": 347667,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 1141437,
-      "psa10_as_of": "2026-09-21"
     }
   ],
   "sales_by_day": {
@@ -1435,7 +1435,8 @@
     "2026-12-13": 3,
     "2026-12-16": 1,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   },
   "psa10_sales_by_day": {
     "2026-08-22": 1,
@@ -1525,9 +1526,10 @@
     "2026-12-15": 2,
     "2026-12-16": 3,
     "2026-12-18": 2,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-19": 1
   },
-  "sales_fetched_at": "2026-12-19",
+  "sales_fetched_at": "2026-12-20",
   "psa10_archived_extremes": {
     "high": {
       "value": 2176908,
@@ -1540,7 +1542,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 33,
-    "updated_at": "2026-09-20"
+    "records": 34,
+    "updated_at": "2026-09-21"
   }
 }
