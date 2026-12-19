@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-flying-pikachu-vmax-rrr-24",
   "history": [
     {
+      "date": "2026-12-19",
+      "low": 1500,
+      "high": 2600,
+      "avg": 1965,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 195,
+      "ask_low": 1000,
+      "ask_mid": 1667,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10633,
+      "psa10_as_of": "2026-12-18"
+    },
+    {
       "date": "2026-12-18",
       "low": 1000,
       "high": 2600,
@@ -1335,20 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 12460,
       "psa10_as_of": "2026-09-19"
-    },
-    {
-      "date": "2026-09-20",
-      "low": 2800,
-      "high": 3450,
-      "avg": 3005,
-      "source": "snkrdunk",
-      "sample_count": 5,
-      "on_sale": 175,
-      "ask_low": 1700,
-      "ask_mid": 2250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13033
     }
   ],
   "sales_by_day": {
@@ -1395,12 +1396,12 @@
     "2026-12-11": 1,
     "2026-12-12": 3,
     "2026-12-13": 3,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-18": 1
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
     "2026-08-23": 4,
-    "2026-08-19": 4,
     "2026-08-25": 2,
     "2026-08-26": 2,
     "2026-08-22": 4,
@@ -1509,7 +1510,7 @@
     "2026-12-17": 12,
     "2026-12-18": 3
   },
-  "sales_fetched_at": "2026-12-18",
+  "sales_fetched_at": "2026-12-19",
   "psa10_archived_extremes": {
     "high": {
       "value": 23259,
@@ -1522,7 +1523,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-21",
-    "records": 26,
-    "updated_at": "2026-09-19"
+    "records": 27,
+    "updated_at": "2026-09-20"
   }
 }

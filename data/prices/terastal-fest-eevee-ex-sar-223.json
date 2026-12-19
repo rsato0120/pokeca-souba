@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-eevee-ex-sar-223",
   "history": [
     {
+      "date": "2026-12-19",
+      "low": 3000,
+      "high": 4300,
+      "avg": 3932,
+      "source": "snkrdunk",
+      "sample_count": 17,
+      "on_sale": 78,
+      "ask_low": 2999,
+      "ask_mid": 3650,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 14885,
+      "psa10_as_of": "2026-12-19"
+    },
+    {
       "date": "2026-12-18",
       "low": 3000,
       "high": 5400,
@@ -1333,24 +1348,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 11224
-    },
-    {
-      "date": "2026-09-18",
-      "low": 4300,
-      "high": 6500,
-      "avg": 5453,
-      "source": "snkrdunk",
-      "sample_count": 16,
-      "on_sale": 127,
-      "ask_low": 4500,
-      "ask_mid": 5300,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11429
     }
   ],
   "sales_by_day": {
-    "2026-08-19": 3,
     "2026-09-01": 2,
     "2026-08-31": 3,
     "2026-09-05": 1,
@@ -1403,7 +1403,9 @@
     "2026-12-13": 1,
     "2026-12-15": 1,
     "2026-12-17": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-19": 1,
+    "2026-12-18": 1
   },
   "psa10_sales_by_day": {
     "2026-08-27": 1,
@@ -1415,7 +1417,6 @@
     "2026-08-28": 16,
     "2026-08-21": 33,
     "2026-08-20": 8,
-    "2026-08-19": 5,
     "2026-09-02": 2,
     "2026-09-01": 2,
     "2026-08-31": 2,
@@ -1525,9 +1526,10 @@
     "2026-12-15": 16,
     "2026-12-16": 8,
     "2026-12-17": 32,
-    "2026-12-18": 2
+    "2026-12-18": 20,
+    "2026-12-19": 5
   },
-  "sales_fetched_at": "2026-12-18",
+  "sales_fetched_at": "2026-12-19",
   "psa10_archived_extremes": {
     "high": {
       "value": 16708,
@@ -1535,12 +1537,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 11557,
-      "date": "2026-09-16",
+      "value": 11429,
+      "date": "2026-09-18",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 19,
-    "updated_at": "2026-09-17"
+    "records": 20,
+    "updated_at": "2026-09-18"
   }
 }

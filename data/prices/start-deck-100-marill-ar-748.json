@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-marill-ar-748",
   "history": [
     {
+      "date": "2026-12-19",
+      "low": 1000,
+      "high": 3000,
+      "avg": 1575,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 42,
+      "ask_low": 2000,
+      "ask_mid": 2087,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 7498,
+      "psa10_as_of": "2026-12-18"
+    },
+    {
       "date": "2026-12-18",
       "low": 1000,
       "high": 3000,
@@ -1335,20 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 9774,
       "psa10_as_of": "2026-09-20"
-    },
-    {
-      "date": "2026-09-20",
-      "low": 1500,
-      "high": 2400,
-      "avg": 1910,
-      "source": "snkrdunk",
-      "sample_count": 15,
-      "on_sale": 54,
-      "ask_low": 1900,
-      "ask_mid": 1950,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 9580
     }
   ],
   "sales_by_day": {
@@ -1398,7 +1399,6 @@
     "2026-08-23": 2,
     "2026-08-22": 4,
     "2026-08-21": 1,
-    "2026-08-19": 2,
     "2026-08-25": 1,
     "2026-08-31": 1,
     "2026-08-30": 1,
@@ -1454,9 +1454,10 @@
     "2026-12-11": 10,
     "2026-12-12": 1,
     "2026-12-15": 1,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-14": 1
   },
-  "sales_fetched_at": "2026-12-18",
+  "sales_fetched_at": "2026-12-19",
   "psa10_archived_extremes": {
     "high": {
       "value": 22333,
@@ -1464,12 +1465,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 9630,
-      "date": "2026-09-19",
+      "value": 9580,
+      "date": "2026-09-20",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 32,
-    "updated_at": "2026-09-19"
+    "records": 33,
+    "updated_at": "2026-09-20"
   }
 }

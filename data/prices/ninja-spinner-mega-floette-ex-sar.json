@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-mega-floette-ex-sar",
   "history": [
     {
+      "date": "2026-12-19",
+      "low": 1100,
+      "high": 1200,
+      "avg": 1128,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 45,
+      "ask_low": 1100,
+      "ask_mid": 1150,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4942,
+      "psa10_as_of": "2026-12-18"
+    },
+    {
       "date": "2026-12-18",
       "low": 1100,
       "high": 1200,
@@ -1322,20 +1337,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 8210
-    },
-    {
-      "date": "2026-09-05",
-      "low": 1600,
-      "high": 1700,
-      "avg": 1667,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 67,
-      "ask_low": 1250,
-      "ask_mid": 1375,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 9295
     }
   ],
   "sales_by_day": {
@@ -1448,9 +1449,10 @@
     "2026-12-12": 2,
     "2026-12-13": 1,
     "2026-12-16": 1,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 2
   },
-  "sales_fetched_at": "2026-12-18",
+  "sales_fetched_at": "2026-12-19",
   "psa10_archived_extremes": {
     "high": {
       "value": 25597,
@@ -1458,12 +1460,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 10654,
-      "date": "2026-09-03",
+      "value": 9295,
+      "date": "2026-09-05",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 70,
-    "updated_at": "2026-09-04"
+    "records": 71,
+    "updated_at": "2026-09-05"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-roketto-dan-no-myuutsuu-ex-sar",
   "history": [
     {
+      "date": "2026-12-19",
+      "low": 7500,
+      "high": 10000,
+      "avg": 8899,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 312,
+      "ask_low": 8000,
+      "ask_mid": 9100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18185,
+      "psa10_as_of": "2026-12-19"
+    },
+    {
       "date": "2026-12-18",
       "low": 7500,
       "high": 10000,
@@ -1335,25 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 22882,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-20",
-      "low": 11000,
-      "high": 14000,
-      "avg": 12461,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 340,
-      "ask_low": 10000,
-      "ask_mid": 11306,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 22501
     }
   ],
   "sales_by_day": {
     "2026-08-24": 5,
-    "2026-08-19": 1,
     "2026-08-22": 2,
     "2026-08-26": 2,
     "2026-08-25": 1,
@@ -1475,7 +1475,6 @@
     "2026-08-22": 25,
     "2026-08-21": 16,
     "2026-08-20": 24,
-    "2026-08-19": 18,
     "2026-09-02": 65,
     "2026-09-01": 27,
     "2026-08-31": 22,
@@ -1586,9 +1585,10 @@
     "2026-12-15": 12,
     "2026-12-16": 10,
     "2026-12-17": 18,
-    "2026-12-18": 1
+    "2026-12-18": 5,
+    "2026-12-19": 5
   },
-  "sales_fetched_at": "2026-12-18",
+  "sales_fetched_at": "2026-12-19",
   "psa10_archived_extremes": {
     "high": {
       "value": 58841,
@@ -1596,12 +1596,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 23150,
-      "date": "2026-09-19",
+      "value": 22501,
+      "date": "2026-09-20",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 84,
-    "updated_at": "2026-09-19"
+    "records": 85,
+    "updated_at": "2026-09-20"
   }
 }

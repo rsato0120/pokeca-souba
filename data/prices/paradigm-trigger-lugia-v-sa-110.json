@@ -2,6 +2,21 @@
   "card_id": "paradigm-trigger-lugia-v-sa-110",
   "history": [
     {
+      "date": "2026-12-19",
+      "low": 55000,
+      "high": 118000,
+      "avg": 82278,
+      "source": "snkrdunk",
+      "sample_count": 14,
+      "on_sale": 116,
+      "ask_low": 81000,
+      "ask_mid": 105000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 170694,
+      "psa10_as_of": "2026-12-18"
+    },
+    {
       "date": "2026-12-18",
       "low": 55000,
       "high": 95888,
@@ -1335,23 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 160993,
       "psa10_as_of": "2026-09-20"
-    },
-    {
-      "date": "2026-09-20",
-      "low": 90000,
-      "high": 143000,
-      "avg": 117582,
-      "source": "snkrdunk",
-      "sample_count": 18,
-      "on_sale": 108,
-      "ask_low": 90000,
-      "ask_mid": 107500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 158389
     }
   ],
-  "sales_fetched_at": "2026-12-18",
+  "sales_fetched_at": "2026-12-19",
   "sales_by_day": {
     "2026-08-29": 1,
     "2026-08-27": 1,
@@ -1412,7 +1413,8 @@
     "2026-12-09": 1,
     "2026-12-08": 1,
     "2026-12-10": 1,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   },
   "psa10_sales_by_day": {
     "2026-09-02": 5,
@@ -1427,7 +1429,6 @@
     "2026-08-23": 6,
     "2026-08-22": 2,
     "2026-08-21": 2,
-    "2026-08-19": 5,
     "2026-09-03": 6,
     "2026-09-04": 4,
     "2026-09-05": 8,
@@ -1530,7 +1531,7 @@
     "2026-12-15": 6,
     "2026-12-16": 4,
     "2026-12-17": 13,
-    "2026-12-18": 4
+    "2026-12-18": 11
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1539,12 +1540,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 158789,
-      "date": "2026-09-19",
+      "value": 158389,
+      "date": "2026-09-20",
       "source": "snkrdunk"
     },
     "since": "2026-09-02",
-    "records": 16,
-    "updated_at": "2026-09-19"
+    "records": 17,
+    "updated_at": "2026-09-20"
   }
 }
