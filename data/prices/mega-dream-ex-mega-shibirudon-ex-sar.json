@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-shibirudon-ex-sar",
   "history": [
     {
+      "date": "2026-12-21",
+      "low": 1000,
+      "high": 1200,
+      "avg": 1050,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 25,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4908,
+      "psa10_as_of": "2026-12-20"
+    },
+    {
       "date": "2026-12-20",
       "low": 1000,
       "high": 1200,
@@ -1118,15 +1133,6 @@
       "high": 1566,
       "avg": 1424,
       "psa10": 8521
-    },
-    {
-      "date": "2026-06-29",
-      "low": 1301,
-      "high": 1590,
-      "avg": 1445,
-      "ask_low": 980,
-      "ask_mid": 1111,
-      "psa10": 8521
     }
   ],
   "sales_by_day": {
@@ -1143,7 +1149,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
-    "2026-08-21": 1,
     "2026-08-26": 4,
     "2026-08-23": 3,
     "2026-08-29": 2,
@@ -1196,9 +1201,10 @@
     "2026-12-13": 1,
     "2026-12-12": 1,
     "2026-12-17": 4,
-    "2026-12-18": 4
+    "2026-12-18": 4,
+    "2026-12-20": 1
   },
-  "sales_fetched_at": "2026-12-20",
+  "sales_fetched_at": "2026-12-21",
   "psa10_archived_extremes": {
     "high": {
       "value": 8571,
@@ -1211,7 +1217,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 5,
-    "updated_at": "2026-06-28"
+    "records": 6,
+    "updated_at": "2026-06-29"
   }
 }

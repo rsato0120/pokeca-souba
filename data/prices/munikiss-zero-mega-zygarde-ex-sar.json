@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-mega-zygarde-ex-sar",
   "history": [
     {
+      "date": "2026-12-21",
+      "low": 2499,
+      "high": 3000,
+      "avg": 2619,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 119,
+      "ask_low": 2599,
+      "ask_mid": 3300,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5595,
+      "psa10_as_of": "2026-12-20"
+    },
+    {
       "date": "2026-12-20",
       "low": 2499,
       "high": 3000,
@@ -1335,24 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 6671,
       "psa10_as_of": "2026-09-23"
-    },
-    {
-      "date": "2026-09-22",
-      "low": 2500,
-      "high": 3500,
-      "avg": 3039,
-      "source": "snkrdunk",
-      "sample_count": 15,
-      "on_sale": 107,
-      "ask_low": 2499,
-      "ask_mid": 2750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 6697,
-      "psa10_as_of": "2026-09-21"
     }
   ],
-  "sales_fetched_at": "2026-12-20",
+  "sales_fetched_at": "2026-12-21",
   "sales_by_day": {
     "2026-08-28": 1,
     "2026-08-29": 1,
@@ -1405,7 +1405,8 @@
     "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-20": 1
   },
   "psa10_sales_by_day": {
     "2026-08-26": 4,
@@ -1413,7 +1414,6 @@
     "2026-08-24": 2,
     "2026-08-23": 1,
     "2026-08-22": 2,
-    "2026-08-21": 3,
     "2026-08-28": 6,
     "2026-08-27": 4,
     "2026-08-29": 2,
@@ -1525,7 +1525,8 @@
     "2026-12-15": 4,
     "2026-12-17": 5,
     "2026-12-19": 4,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-20": 3
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1539,7 +1540,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-30",
-    "records": 21,
-    "updated_at": "2026-09-21"
+    "records": 22,
+    "updated_at": "2026-09-22"
   }
 }

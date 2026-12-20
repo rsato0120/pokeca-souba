@@ -2,6 +2,16 @@
   "card_id": "alter-genesis-100",
   "history": [
     {
+      "date": "2026-12-20",
+      "low": 99999,
+      "high": 99999,
+      "avg": 99999,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-19",
       "low": 99999,
       "high": 99999,
@@ -534,6 +544,16 @@
   ],
   "psa10_history": [
     {
+      "date": "2026-12-21",
+      "low": 0,
+      "high": 0,
+      "psa10": 224500,
+      "psa10_as_of": "2026-12-21",
+      "source": "snkrdunk",
+      "sample_count": 2,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-20",
       "low": 0,
       "high": 0,
@@ -557,10 +577,10 @@
       "date": "2026-12-18",
       "low": 0,
       "high": 0,
-      "psa10": 233000,
+      "psa10": 238000,
       "psa10_as_of": "2026-12-18",
       "source": "snkrdunk",
-      "sample_count": 2,
+      "sample_count": 1,
       "price_basis": "transaction_day"
     },
     {
@@ -577,10 +597,10 @@
       "date": "2026-12-16",
       "low": 0,
       "high": 0,
-      "psa10": 219000,
+      "psa10": 219500,
       "psa10_as_of": "2026-12-16",
       "source": "snkrdunk",
-      "sample_count": 1,
+      "sample_count": 2,
       "price_basis": "transaction_day"
     },
     {
@@ -1422,16 +1442,6 @@
       "source": "snkrdunk",
       "sample_count": 3,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-08-06",
-      "low": 0,
-      "high": 0,
-      "psa10": 180000,
-      "psa10_as_of": "2026-08-06",
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -1487,7 +1497,8 @@
     "2023-02-26": 1,
     "2022-10-23": 1,
     "2022-10-12": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "psa10_sales_by_day": {
     "2026-11-11": 2,
@@ -1945,7 +1956,8 @@
     "2026-12-17": 4,
     "2026-12-18": 2,
     "2026-12-19": 1,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 2
   },
-  "sales_fetched_at": "2026-12-20"
+  "sales_fetched_at": "2026-12-21"
 }
