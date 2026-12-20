@@ -13,11 +13,11 @@
     },
     {
       "date": "2026-12-17",
-      "low": 15000,
+      "low": 14999,
       "high": 15000,
       "avg": 15000,
       "source": "snkrdunk",
-      "sample_count": 1,
+      "sample_count": 3,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
     },
@@ -904,30 +904,40 @@
   ],
   "psa10_history": [
     {
+      "date": "2026-12-20",
+      "low": 0,
+      "high": 0,
+      "psa10": 29000,
+      "psa10_as_of": "2026-12-20",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-19",
       "low": 0,
       "high": 0,
-      "psa10": 28850,
+      "psa10": 28911,
       "psa10_as_of": "2026-12-19",
       "source": "snkrdunk",
-      "sample_count": 10,
+      "sample_count": 9,
       "price_basis": "transaction_day"
     },
     {
       "date": "2026-12-18",
       "low": 0,
       "high": 0,
-      "psa10": 28220,
+      "psa10": 28100,
       "psa10_as_of": "2026-12-18",
       "source": "snkrdunk",
-      "sample_count": 5,
+      "sample_count": 4,
       "price_basis": "transaction_day"
     },
     {
       "date": "2026-12-17",
       "low": 0,
       "high": 0,
-      "psa10": 32110,
+      "psa10": 32283,
       "psa10_as_of": "2026-12-17",
       "source": "snkrdunk",
       "sample_count": 6,
@@ -937,10 +947,10 @@
       "date": "2026-12-16",
       "low": 0,
       "high": 0,
-      "psa10": 36606,
+      "psa10": 27980,
       "psa10_as_of": "2026-12-16",
       "source": "snkrdunk",
-      "sample_count": 9,
+      "sample_count": 2,
       "price_basis": "transaction_day"
     },
     {
@@ -1791,16 +1801,6 @@
       "psa10_as_of": "2026-09-19",
       "source": "snkrdunk",
       "sample_count": 9,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-09-18",
-      "low": 0,
-      "high": 0,
-      "psa10": 32045,
-      "psa10_as_of": "2026-09-18",
-      "source": "snkrdunk",
-      "sample_count": 11,
       "price_basis": "transaction_day"
     }
   ],
@@ -3375,7 +3375,8 @@
     "2026-12-16": 23,
     "2026-12-17": 11,
     "2026-12-18": 10,
-    "2026-12-19": 10
+    "2026-12-19": 10,
+    "2026-12-20": 1
   },
   "sales_fetched_at": "2026-12-20"
 }
