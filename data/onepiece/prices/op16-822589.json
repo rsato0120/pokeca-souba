@@ -1,6 +1,6 @@
 {
   "product_id": "op16-822589",
-  "fetched_at": "2026-12-20T18:52:29.284Z",
+  "fetched_at": "2026-12-21T07:57:30.479Z",
   "history": [
     {
       "date": "2026-12-09",
@@ -874,6 +874,15 @@
   "coverage_start": "2026-08-24",
   "complete": true,
   "psa10_history": [
+    {
+      "date": "2026-12-21",
+      "avg": 11704,
+      "low": 11111,
+      "high": 12000,
+      "source": "snkrdunk",
+      "sample_count": 39,
+      "psa10": 11704
+    },
     {
       "date": "2026-12-20",
       "avg": 11714,
@@ -1944,15 +1953,6 @@
       "source": "snkrdunk",
       "sample_count": 6,
       "psa10": 49317
-    },
-    {
-      "date": "2026-08-03",
-      "avg": 49180,
-      "low": 48000,
-      "high": 49999,
-      "source": "snkrdunk",
-      "sample_count": 5,
-      "psa10": 49180
     }
   ],
   "psa10_sales_by_day": {
@@ -1977,7 +1977,9 @@
     "2026-08-19": 6,
     "2026-08-20": 4,
     "2026-08-21": 2,
-    "2026-12-20": 2,
+    "2026-12-21": 1,
+    "2026-12-20": 1,
+    "2026-12-19": 1,
     "2026-12-14": 1,
     "2026-12-13": 3,
     "2026-12-10": 4,
@@ -2079,14 +2081,14 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 66875,
-      "date": "2026-08-02",
+      "value": 49180,
+      "date": "2026-08-03",
       "source": "snkrdunk"
     },
     "since": "2026-07-17",
-    "records": 3,
-    "updated_at": "2026-08-02"
+    "records": 4,
+    "updated_at": "2026-08-03"
   },
-  "psa10_fetched_at": "2026-12-20T19:05:05.459Z",
+  "psa10_fetched_at": "2026-12-21T08:11:29.711Z",
   "raw_archived_extremes": null
 }
