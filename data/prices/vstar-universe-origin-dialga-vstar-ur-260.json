@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-origin-dialga-vstar-ur-260",
   "history": [
     {
+      "date": "2026-12-22",
+      "low": 9800,
+      "high": 13000,
+      "avg": 10733,
+      "source": "snkrdunk",
+      "sample_count": 12,
+      "on_sale": 50,
+      "ask_low": 9000,
+      "ask_mid": 10000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 22666,
+      "psa10_as_of": "2026-12-21"
+    },
+    {
       "date": "2026-12-21",
       "low": 9800,
       "high": 13000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 26735,
       "psa10_as_of": "2026-09-22"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 8900,
-      "high": 13000,
-      "avg": 11629,
-      "source": "snkrdunk",
-      "sample_count": 21,
-      "on_sale": 62,
-      "ask_low": 11000,
-      "ask_mid": 12000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 26920,
-      "psa10_as_of": "2026-09-21"
     }
   ],
   "sales_by_day": {
-    "2026-08-22": 1,
     "2026-08-27": 1,
     "2026-08-29": 2,
     "2026-08-28": 1,
@@ -1516,9 +1515,10 @@
     "2026-12-17": 7,
     "2026-12-18": 5,
     "2026-12-19": 6,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 4
   },
-  "sales_fetched_at": "2026-12-21",
+  "sales_fetched_at": "2026-12-22",
   "psa10_archived_extremes": {
     "high": {
       "value": 27748,
@@ -1531,7 +1531,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 29,
-    "updated_at": "2026-09-20"
+    "records": 30,
+    "updated_at": "2026-09-21"
   }
 }

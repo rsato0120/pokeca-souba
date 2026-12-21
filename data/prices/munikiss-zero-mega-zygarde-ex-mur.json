@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-mega-zygarde-ex-mur",
   "history": [
     {
+      "date": "2026-12-22",
+      "low": 14799,
+      "high": 21000,
+      "avg": 18317,
+      "source": "snkrdunk",
+      "sample_count": 24,
+      "on_sale": 65,
+      "ask_low": 11500,
+      "ask_mid": 15000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 62024,
+      "psa10_as_of": "2026-12-21"
+    },
+    {
       "date": "2026-12-21",
       "low": 14799,
       "high": 20000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 37104,
       "psa10_as_of": "2026-09-23"
-    },
-    {
-      "date": "2026-09-23",
-      "low": 16000,
-      "high": 22000,
-      "avg": 19075,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 96,
-      "ask_low": 18000,
-      "ask_mid": 19999,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 37104,
-      "psa10_as_of": "2026-09-23"
     }
   ],
   "sales_by_day": {
     "2026-08-24": 1,
-    "2026-08-22": 1,
     "2026-08-25": 1,
     "2026-08-23": 1,
     "2026-08-26": 1,
@@ -1422,13 +1421,13 @@
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 4,
     "2026-08-24": 4,
     "2026-08-23": 2,
-    "2026-08-22": 2,
     "2026-08-26": 3,
     "2026-08-29": 5,
     "2026-08-28": 5,
@@ -1539,9 +1538,10 @@
     "2026-12-16": 10,
     "2026-12-17": 6,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 5
   },
-  "sales_fetched_at": "2026-12-21",
+  "sales_fetched_at": "2026-12-22",
   "psa10_archived_extremes": {
     "high": {
       "value": 67658,
@@ -1549,12 +1549,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 38046,
-      "date": "2026-09-20",
+      "value": 37104,
+      "date": "2026-09-23",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 86,
-    "updated_at": "2026-09-22"
+    "records": 87,
+    "updated_at": "2026-09-23"
   }
 }

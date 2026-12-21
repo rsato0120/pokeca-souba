@@ -2,6 +2,21 @@
   "card_id": "munikiss-zero-rosas-encouragement-sr",
   "history": [
     {
+      "date": "2026-12-22",
+      "low": 1800,
+      "high": 2100,
+      "avg": 1975,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 96,
+      "ask_low": 1500,
+      "ask_mid": 1850,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6605,
+      "psa10_as_of": "2026-12-22"
+    },
+    {
       "date": "2026-12-21",
       "low": 1800,
       "high": 2100,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 7522,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-23",
-      "low": 1200,
-      "high": 2499,
-      "avg": 1831,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 66,
-      "ask_low": 1800,
-      "ask_mid": 2000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 7522,
-      "psa10_as_of": "2026-09-21"
     }
   ],
   "sales_by_day": {
@@ -1397,7 +1397,6 @@
   "psa10_sales_by_day": {
     "2026-08-24": 1,
     "2026-08-23": 5,
-    "2026-08-22": 5,
     "2026-08-27": 1,
     "2026-08-29": 2,
     "2026-09-02": 4,
@@ -1498,9 +1497,10 @@
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 3,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-22": 1
   },
-  "sales_fetched_at": "2026-12-21",
+  "sales_fetched_at": "2026-12-22",
   "psa10_archived_extremes": {
     "high": {
       "value": 22705,
@@ -1513,7 +1513,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 84,
-    "updated_at": "2026-09-22"
+    "records": 85,
+    "updated_at": "2026-09-23"
   }
 }
