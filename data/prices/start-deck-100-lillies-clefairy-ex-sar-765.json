@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-lillies-clefairy-ex-sar-765",
   "history": [
     {
+      "date": "2026-12-23",
+      "low": 21500,
+      "high": 28000,
+      "avg": 25277,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 197,
+      "ask_low": 19800,
+      "ask_mid": 25900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 60929,
+      "psa10_as_of": "2026-12-22"
+    },
+    {
       "date": "2026-12-22",
       "low": 21000,
       "high": 28000,
@@ -1335,27 +1350,11 @@
       "on_sale_source": "snkrdunk",
       "psa10": 73527,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-24",
-      "low": 26000,
-      "high": 34999,
-      "avg": 30754,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 214,
-      "ask_low": 25500,
-      "ask_mid": 30500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 74515,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
     "2026-08-25": 7,
     "2026-08-24": 8,
-    "2026-08-23": 4,
     "2026-08-26": 12,
     "2026-08-29": 2,
     "2026-08-28": 3,
@@ -1474,11 +1473,10 @@
     "2026-12-19": 8,
     "2026-12-20": 4,
     "2026-12-21": 8,
-    "2026-12-22": 2
+    "2026-12-22": 5
   },
   "psa10_sales_by_day": {
     "2026-08-24": 3,
-    "2026-08-23": 7,
     "2026-08-25": 4,
     "2026-08-27": 1,
     "2026-08-29": 8,
@@ -1597,9 +1595,9 @@
     "2026-12-19": 8,
     "2026-12-20": 9,
     "2026-12-21": 16,
-    "2026-12-22": 1
+    "2026-12-22": 9
   },
-  "sales_fetched_at": "2026-12-22",
+  "sales_fetched_at": "2026-12-23",
   "psa10_archived_extremes": {
     "high": {
       "value": 166371,
@@ -1612,7 +1610,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 36,
-    "updated_at": "2026-09-23"
+    "records": 37,
+    "updated_at": "2026-09-24"
   }
 }

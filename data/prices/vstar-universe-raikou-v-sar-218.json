@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-raikou-v-sar-218",
   "history": [
     {
+      "date": "2026-12-23",
+      "low": 3500,
+      "high": 4180,
+      "avg": 3907,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 30,
+      "ask_low": 2880,
+      "ask_mid": 3200,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17770,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-22",
       "low": 3500,
       "high": 4180,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 13347,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-24",
-      "low": 3000,
-      "high": 4300,
-      "avg": 3944,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 31,
-      "ask_low": 3850,
-      "ask_mid": 3875,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13427,
-      "psa10_as_of": "2026-09-23"
     }
   ],
   "sales_by_day": {
@@ -1395,7 +1395,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-25": 4,
-    "2026-08-23": 2,
     "2026-08-24": 2,
     "2026-08-27": 1,
     "2026-08-26": 1,
@@ -1487,9 +1486,11 @@
     "2026-12-17": 3,
     "2026-12-18": 2,
     "2026-12-19": 1,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2026-12-23": 10,
+    "2026-12-22": 3
   },
-  "sales_fetched_at": "2026-12-22",
+  "sales_fetched_at": "2026-12-23",
   "psa10_archived_extremes": {
     "high": {
       "value": 15499,
@@ -1502,7 +1503,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 32,
-    "updated_at": "2026-09-23"
+    "records": 33,
+    "updated_at": "2026-09-24"
   }
 }

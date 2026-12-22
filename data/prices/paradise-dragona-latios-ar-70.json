@@ -2,6 +2,21 @@
   "card_id": "paradise-dragona-latios-ar-70",
   "history": [
     {
+      "date": "2026-12-23",
+      "low": 2000,
+      "high": 2500,
+      "avg": 2260,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 46,
+      "ask_low": 1300,
+      "ask_mid": 1800,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 8429,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-22",
       "low": 2000,
       "high": 2500,
@@ -1319,20 +1334,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 11446
-    },
-    {
-      "date": "2026-09-02",
-      "low": 2000,
-      "high": 3300,
-      "avg": 2627,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "on_sale": 47,
-      "ask_low": 2690,
-      "ask_mid": 2985,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12221
     }
   ],
   "sales_by_day": {
@@ -1446,10 +1447,11 @@
     "2026-12-15": 1,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-22": 1,
-    "2026-12-21": 1
+    "2026-12-22": 2,
+    "2026-12-21": 1,
+    "2026-12-23": 7
   },
-  "sales_fetched_at": "2026-12-22",
+  "sales_fetched_at": "2026-12-23",
   "psa10_archived_extremes": {
     "high": {
       "value": 12326,
@@ -1462,7 +1464,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 5,
-    "updated_at": "2026-09-01"
+    "records": 6,
+    "updated_at": "2026-09-02"
   }
 }

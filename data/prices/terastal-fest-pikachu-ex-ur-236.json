@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-pikachu-ex-ur-236",
   "history": [
     {
+      "date": "2026-12-23",
+      "low": 6500,
+      "high": 8800,
+      "avg": 7670,
+      "source": "snkrdunk",
+      "sample_count": 19,
+      "on_sale": 144,
+      "ask_low": 6000,
+      "ask_mid": 6800,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 23585,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-22",
       "low": 6650,
       "high": 8600,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 20039,
       "psa10_as_of": "2026-09-24"
-    },
-    {
-      "date": "2026-09-24",
-      "low": 6000,
-      "high": 11800,
-      "avg": 8523,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 179,
-      "ask_low": 6800,
-      "ask_mid": 7300,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 19710,
-      "psa10_as_of": "2026-09-23"
     }
   ],
   "sales_by_day": {
@@ -1417,14 +1417,14 @@
     "2026-12-17": 1,
     "2026-12-18": 1,
     "2026-12-20": 2,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2026-12-22": 3
   },
   "psa10_sales_by_day": {
     "2026-08-27": 2,
     "2026-08-26": 3,
     "2026-08-25": 3,
     "2026-08-24": 3,
-    "2026-08-23": 3,
     "2026-08-29": 7,
     "2026-08-28": 3,
     "2026-09-03": 19,
@@ -1536,9 +1536,10 @@
     "2026-12-19": 5,
     "2026-12-20": 5,
     "2026-12-21": 13,
-    "2026-12-22": 4
+    "2026-12-22": 13,
+    "2026-12-23": 1
   },
-  "sales_fetched_at": "2026-12-22",
+  "sales_fetched_at": "2026-12-23",
   "psa10_archived_extremes": {
     "high": {
       "value": 27660,
@@ -1546,12 +1547,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 19798,
-      "date": "2026-09-23",
+      "value": 19710,
+      "date": "2026-09-24",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 25,
-    "updated_at": "2026-09-23"
+    "records": 26,
+    "updated_at": "2026-09-24"
   }
 }

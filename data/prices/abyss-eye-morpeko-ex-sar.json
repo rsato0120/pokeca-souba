@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-morpeko-ex-sar",
   "history": [
     {
+      "date": "2026-12-23",
+      "low": 2000,
+      "high": 3000,
+      "avg": 2606,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 110,
+      "ask_low": 2300,
+      "ask_mid": 2450,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10956,
+      "psa10_as_of": "2026-12-21"
+    },
+    {
       "date": "2026-12-22",
       "low": 2000,
       "high": 3000,
@@ -1335,28 +1350,12 @@
       "on_sale_source": "snkrdunk",
       "psa10": 11691,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-24",
-      "low": 3000,
-      "high": 3380,
-      "avg": 3085,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 78,
-      "ask_low": 2300,
-      "ask_mid": 2900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11903,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
     "2026-08-25": 3,
     "2026-08-24": 2,
     "2026-08-26": 1,
-    "2026-08-23": 1,
     "2026-08-27": 1,
     "2026-08-29": 1,
     "2026-09-02": 3,
@@ -1498,7 +1497,7 @@
     "2026-12-20": 1,
     "2026-12-21": 1
   },
-  "sales_fetched_at": "2026-12-22",
+  "sales_fetched_at": "2026-12-23",
   "psa10_archived_extremes": {
     "high": {
       "value": 33944,
@@ -1511,7 +1510,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-20",
-    "records": 61,
-    "updated_at": "2026-09-23"
+    "records": 62,
+    "updated_at": "2026-09-24"
   }
 }

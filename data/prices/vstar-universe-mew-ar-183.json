@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-mew-ar-183",
   "history": [
     {
+      "date": "2026-12-23",
+      "low": 4000,
+      "high": 5500,
+      "avg": 4660,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 180,
+      "ask_low": 3000,
+      "ask_mid": 4250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 16932,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-22",
       "low": 4000,
       "high": 5500,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 13752,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-24",
-      "low": 4700,
-      "high": 7000,
-      "avg": 5714,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 227,
-      "ask_low": 4000,
-      "ask_mid": 5400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13746,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
-    "2026-08-23": 3,
     "2026-08-24": 1,
     "2026-08-26": 2,
     "2026-08-27": 1,
@@ -1449,12 +1448,12 @@
     "2026-12-14": 1,
     "2026-12-16": 5,
     "2026-12-20": 1,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 26,
     "2026-08-24": 7,
-    "2026-08-23": 3,
     "2026-08-26": 3,
     "2026-08-27": 35,
     "2026-08-29": 9,
@@ -1573,9 +1572,10 @@
     "2026-12-19": 11,
     "2026-12-21": 17,
     "2026-12-20": 11,
-    "2026-12-22": 1
+    "2026-12-22": 7,
+    "2026-12-23": 20
   },
-  "sales_fetched_at": "2026-12-22",
+  "sales_fetched_at": "2026-12-23",
   "psa10_archived_extremes": {
     "high": {
       "value": 22223,
@@ -1583,12 +1583,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 13754,
-      "date": "2026-09-20",
+      "value": 13746,
+      "date": "2026-09-24",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 32,
-    "updated_at": "2026-09-23"
+    "records": 33,
+    "updated_at": "2026-09-24"
   }
 }
