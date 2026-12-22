@@ -58,7 +58,18 @@ assert.equal(new Set(products.map(p => p.snkrdunk_id)).size, products.length)
 for (const set of sets) {
   if (set.id !== 'promo') assert.match(set.release_date, /^\d{4}-\d{2}-\d{2}$/)
   assert.ok(products.some(p => p.set_id === set.id))
-  if (set.id !== 'promo') assert.equal(products.filter(p => p.set_id === set.id && p.kind === 'box').length, 1)
+  if (set.id === 'st37' || set.id === 'st38') {
+    const cards = products.filter(p => p.set_id === set.id)
+    assert.equal(cards.length, 17)
+    for (let i = 1; i <= 17; i++) {
+      const no = `${set.id.toUpperCase()}-${String(i).padStart(3, '0')}`
+      const card = cards.find(p => p.card_no === no)
+      assert.ok(card && card.kind === 'card' && card.image_url, no)
+      assert.ok(card.name.includes(`-P [${no}](スタートデッキ「${set.name}」)`), no)
+    }
+  } else if (set.id !== 'promo') {
+    assert.equal(products.filter(p => p.set_id === set.id && p.kind === 'box').length, 1)
+  }
 }
 assert.ok(products.every(p => sets.some(s => s.id === p.set_id)))
 assert.equal(navItemsFor('/onepiece/cards').filter(n => isActiveTab(n, '/onepiece/cards')).length, 1)

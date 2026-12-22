@@ -46,7 +46,9 @@ export default async function Page({ params }: { params: Promise<{ productId: st
   const forecast = getOnePieceForecast(product.id)
   const psa10 = prices?.psa10_history?.[0]
   const marketId = onePieceMarketId(product.id)
-  const searchKeyword = product.kind === 'box'
+  const searchKeyword = set.id.startsWith('st') && product.card_no && onePieceRarity(product).endsWith('-P')
+    ? `ワンピースカード ${product.card_no} パラレル`
+    : product.kind === 'box'
     ? `ワンピースカード ${set.name} 未開封 BOX`
     : `ワンピースカード ${onePieceShortName(product.name)} ${product.card_no ?? ''}`.trim()
   const mercariUrl = mercariAffiliateUrl(`https://jp.mercari.com/search?keyword=${encodeURIComponent(searchKeyword)}&status=on_sale`)
