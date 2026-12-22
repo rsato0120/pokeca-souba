@@ -84,17 +84,17 @@ export function useLastVisit(current: Record<string, number>, seriesKeys: Record
 }
 
 // カード詳細用: 読むだけ（スナップショットの更新はトップページに任せる）。
-export function useVisitPrice(cardId: string, seriesKey?: string): { price: number; date: string } | null {
+export function useVisitPrice(cardId: string, seriesKey?: string, storageKey = KEY): { price: number; date: string } | null {
   const [v, setV] = useState<{ price: number; date: string } | null>(null)
 
   useEffect(() => {
-    const prev = pickPrev(read(), todayJST())
+    const prev = pickPrev(read(storageKey), todayJST())
     const price = prev?.prices[cardId]
     const next = prev && seriesKey && prev.seriesKeys?.[cardId] === seriesKey && typeof price === 'number' && price > 0
       ? { price, date: prev.date } : null
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setV(next)
-  }, [cardId, seriesKey])
+  }, [cardId, seriesKey, storageKey])
 
   return v
 }

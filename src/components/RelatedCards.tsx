@@ -1,3 +1,5 @@
+import PackImage from './PackImage'
+import { marketCardHref } from '@/lib/market-links'
 import CardImage from '@/components/CardImage'
 import Link from 'next/link'
 
@@ -22,9 +24,10 @@ export default function RelatedCards({ items }: { items: RelatedItem[] }) {
       <p className="related-head">同じカードの別バージョン</p>
       <div className="related-list">
         {items.map(it => (
-          <Link prefetch={false} key={it.id} href={`/cards/${it.id}`} className="related-item">
+          <Link prefetch={false} key={it.id} href={marketCardHref(it.id)} className="related-item">
             {it.image ? (
 
+              it.id.startsWith('onepiece-') ? <PackImage src={it.image} alt={it.name} className="related-thumb" /> :
               <CardImage src={it.image} alt={it.name} referrerPolicy="no-referrer" className="related-thumb" />
             ) : (
               <div className="related-thumb" />

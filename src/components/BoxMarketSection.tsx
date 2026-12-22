@@ -23,6 +23,7 @@ interface Props {
   msrp: number | null
   packsPerBox?: number
   packPrice?: number
+  shareText?: string
   boxId: string
   boxName: string
   mercariShareUrl?: string | null
@@ -32,7 +33,7 @@ interface Props {
 
 const labelMono: React.CSSProperties = { fontFamily: 'var(--mono)', fontSize: '11px', color: 'var(--ink-faint)', marginBottom: '4px' }
 
-export default function BoxMarketSection({ variants, mixedForChart, msrp, packsPerBox, packPrice, boxId, boxName, mercariShareUrl, children }: Props) {
+export default function BoxMarketSection({ shareText, variants, mixedForChart, msrp, packsPerBox, packPrice, boxId, boxName, mercariShareUrl, children }: Props) {
   // 初期選択はデータがある系列を優先（配列の順＝あり→なし→混在）
   const firstWithData = variants.find(v => v.history && v.history.length > 0)?.id ?? variants[0]?.id ?? 'mixed'
   const [tab, setTab] = useState<BoxVariantId>(firstWithData)
@@ -193,7 +194,7 @@ export default function BoxMarketSection({ variants, mixedForChart, msrp, packsP
 
         {children}
 
-        <XChartShare text={tweetText} title={`${boxName}（${chart?.label ?? active.label}）`} fileName={boxId} />
+        <XChartShare text={shareText ?? tweetText} title={`${boxName}（${chart?.label ?? active.label}）`} fileName={boxId} />
       </div>
 
       {/* 開封期待値も**選択中の系列**の BOX相場で計算したものを出す */}

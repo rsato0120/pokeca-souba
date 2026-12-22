@@ -8,8 +8,8 @@ import { md } from '@/components/VisitorStrip'
 //
 // トップと同じ代表値・同じ取得元の連続期間だけ比較する。
 
-export default function SinceLastVisitBadge({ cardId, mid, seriesKey }: { cardId: string; mid: number; seriesKey?: string }) {
-  const prev = useVisitPrice(cardId, seriesKey)
+export default function SinceLastVisitBadge({ cardId, mid, seriesKey, storageKey }: { cardId: string; mid: number; seriesKey?: string; storageKey?: string }) {
+  const prev = useVisitPrice(cardId, seriesKey, storageKey)
   if (!prev || mid <= 0) return null
 
   const pct = ((mid - prev.price) / prev.price) * 100
