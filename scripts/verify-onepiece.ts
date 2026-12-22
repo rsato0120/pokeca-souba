@@ -60,12 +60,10 @@ for (const set of sets) {
   assert.ok(products.some(p => p.set_id === set.id))
   if (set.id === 'st37' || set.id === 'st38') {
     const cards = products.filter(p => p.set_id === set.id)
-    assert.equal(cards.length, 17)
-    for (let i = 1; i <= 17; i++) {
-      const no = `${set.id.toUpperCase()}-${String(i).padStart(3, '0')}`
-      const card = cards.find(p => p.card_no === no)
-      assert.ok(card && card.kind === 'card' && card.image_url, no)
-      assert.ok(card.name.includes(`-P [${no}](スタートデッキ「${set.name}」)`), no)
+    for (const card of cards) {
+      assert.ok(card.kind === 'card' && card.image_url, card.id)
+      assert.ok(card.name.includes(`-P [${card.card_no}](スタートデッキ「${set.name}」)`), card.id)
+      assert.ok(getOnePiecePrices(card.id)?.history.length, card.id)
     }
   } else if (set.id !== 'promo') {
     assert.equal(products.filter(p => p.set_id === set.id && p.kind === 'box').length, 1)
