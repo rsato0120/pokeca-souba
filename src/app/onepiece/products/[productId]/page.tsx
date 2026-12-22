@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import RelatedCards from '@/components/RelatedCards'
 import OnePieceForecast from '@/components/OnePieceForecast'
 import { onePieceCardName } from '@/lib/onepiece-name'
@@ -34,11 +35,26 @@ import { computeOnePieceScore } from '@/lib/onepiece-score'
 import { getOnePieceDetailBargains } from '@/lib/detail-bargains'
 
 export const dynamicParams = false
+const productUrl = (id: string) => `https://pokeca-souba.vercel.app/onepiece/products/${id}`
+
 export function generateStaticParams() { return getOnePieceCatalog().products.map(p => ({ productId: p.id })) }
-export async function generateMetadata({ params }: { params: Promise<{ productId: string }> }) {
+export async function generateMetadata({ params }: { params: Promise<{ productId: string }> }): Promise<Metadata> {
   const { productId } = await params
-  const p = getOnePieceCatalog().products.find(p => p.id === productId)
-  return { title: `${p ? onePieceShortName(p.name) : '商品'}の相場・価格推移`, description: p ? `${p.name}のスニダン成約相場。` : undefined }
+  const product = getOnePieceCatalog().products.find(p => p.id === productId)
+  if (!product) notFound()
+
+  const title = `${onePieceShortName(product.name)}の相場・価格推移`
+  const description = `${product.name}のスニダン成約相場。`
+  const images = product.image_url ? [{ url: product.image_url, alt: product.name }] : []
+  return {
+    title,
+    description,
+    openGraph: {
+      title, description, images, url: productUrl(product.id),
+      siteName: '相場', locale: 'ja_JP', type: 'website',
+    },
+    twitter: { card: 'summary_large_image', title, description, images },
+  }
 }
 export default async function Page({ params }: { params: Promise<{ productId: string }> }) {
   const { productId } = await params
@@ -71,7 +87,7 @@ export default async function Page({ params }: { params: Promise<{ productId: st
     : `ワンピースカード ${onePieceShortName(product.name)} ${product.card_no ?? ''}`.trim()
   const mercariUrl = mercariAffiliateUrl(`https://jp.mercari.com/search?keyword=${encodeURIComponent(searchKeyword)}&status=on_sale`)
   const yen = (value: number | undefined) => value == null ? '—' : `¥${value.toLocaleString('ja-JP')}`
-  const tweetText = [onePieceShortName(product.name), latest ? `スニダン成約相場 ${yen(latest.avg)}（${latest.date}）` : '相場データを確認', `https://pokeca-souba.vercel.app/onepiece/products/${product.id}`, '#ワンピースカード #ワンピカード'].join('\n')
+  const tweetText = [onePieceShortName(product.name), latest ? `スニダン成約相場 ${yen(latest.avg)}（${latest.date}）` : '相場データを確認', productUrl(product.id), '#ワンピースカード #ワンピカード'].join('\n')
   const extremes = onePieceRawExtremes(prices)
   const investmentScore = computeOnePieceScore(prices, forecast)
   return <main className="wrap" style={product.kind === 'card' ? { maxWidth: '820px' } : undefined}>
