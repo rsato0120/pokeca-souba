@@ -1,6 +1,17 @@
 {
   "card_id": "bw-dragon-blast-mew-ex-sr-51",
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "low": 44444,
+      "high": 44444,
+      "avg": 44444,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    }
+  ],
   "psa10_history": [
     {
       "date": "2026-04-06",
@@ -83,7 +94,9 @@
       "price_basis": "transaction_day"
     }
   ],
-  "sales_by_day": {},
+  "sales_by_day": {
+    "2026-12-24": 1
+  },
   "psa10_sales_by_day": {
     "2026-04-06": 1,
     "2026-02-25": 1,
@@ -94,5 +107,5 @@
     "2024-09-25": 1,
     "2023-09-25": 1
   },
-  "sales_fetched_at": "2026-12-23"
+  "sales_fetched_at": "2026-12-24"
 }

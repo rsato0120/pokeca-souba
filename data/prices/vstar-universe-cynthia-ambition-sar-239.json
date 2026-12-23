@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-cynthia-ambition-sar-239",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 2500,
+      "high": 5980,
+      "avg": 4062,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 51,
+      "ask_low": 4000,
+      "ask_mid": 4925,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 23060,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-23",
       "low": 2500,
       "high": 5980,
@@ -1332,24 +1347,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 22039
-    },
-    {
-      "date": "2026-09-17",
-      "low": 4000,
-      "high": 4500,
-      "avg": 4454,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 62,
-      "ask_low": 4000,
-      "ask_mid": 4250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 22039
     }
   ],
   "sales_by_day": {
-    "2026-08-24": 1,
     "2026-08-28": 1,
     "2026-09-02": 1,
     "2026-08-29": 1,
@@ -1387,10 +1387,10 @@
     "2026-12-10": 1,
     "2026-12-13": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-23": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-24": 1,
     "2026-08-26": 2,
     "2026-08-25": 1,
     "2026-08-28": 2,
@@ -1464,9 +1464,9 @@
     "2026-12-17": 16,
     "2026-12-18": 13,
     "2026-12-22": 4,
-    "2026-12-23": 1
+    "2026-12-23": 11
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 24931,
@@ -1479,7 +1479,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 24,
-    "updated_at": "2026-09-16"
+    "records": 25,
+    "updated_at": "2026-09-17"
   }
 }

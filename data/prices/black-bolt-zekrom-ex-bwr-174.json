@@ -2,6 +2,21 @@
   "card_id": "black-bolt-zekrom-ex-bwr-174",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 47000,
+      "high": 70000,
+      "avg": 57717,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 65,
+      "ask_low": 38250,
+      "ask_mid": 47950,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 120366,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-23",
       "low": 47000,
       "high": 70000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 110070,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 58000,
-      "high": 76000,
-      "avg": 67174,
-      "source": "snkrdunk",
-      "sample_count": 27,
-      "on_sale": 103,
-      "ask_low": 40000,
-      "ask_mid": 46150,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 109925,
-      "psa10_as_of": "2026-09-25"
     }
   ],
   "sales_by_day": {
-    "2026-08-24": 3,
     "2026-08-25": 1,
     "2026-08-26": 1,
     "2026-08-29": 2,
@@ -1455,11 +1454,11 @@
     "2026-12-19": 1,
     "2026-12-20": 3,
     "2026-12-22": 3,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-23": 1
   },
   "psa10_sales_by_day": {
     "2026-08-25": 4,
-    "2026-08-24": 5,
     "2026-08-26": 1,
     "2026-08-27": 2,
     "2026-08-29": 6,
@@ -1577,9 +1576,9 @@
     "2026-12-20": 5,
     "2026-12-22": 17,
     "2026-12-21": 2,
-    "2026-12-23": 5
+    "2026-12-23": 20
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 130810,
@@ -1587,12 +1586,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 112332,
-      "date": "2026-09-24",
+      "value": 109925,
+      "date": "2026-09-25",
       "source": "snkrdunk"
     },
     "since": "2026-07-21",
-    "records": 62,
-    "updated_at": "2026-09-24"
+    "records": 63,
+    "updated_at": "2026-09-25"
   }
 }

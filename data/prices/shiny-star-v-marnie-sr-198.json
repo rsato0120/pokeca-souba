@@ -2,6 +2,21 @@
   "card_id": "shiny-star-v-marnie-sr-198",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 10000,
+      "high": 12500,
+      "avg": 11445,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 177,
+      "ask_low": 12000,
+      "ask_mid": 14250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 30804,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-23",
       "low": 9800,
       "high": 12500,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 28564,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 9900,
-      "high": 13800,
-      "avg": 13100,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 180,
-      "ask_low": 13500,
-      "ask_mid": 15000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 28623,
-      "psa10_as_of": "2026-09-25"
     }
   ],
   "sales_by_day": {
@@ -1397,10 +1397,11 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-24": 1,
+    "2026-12-23": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-24": 5,
     "2026-08-25": 5,
     "2026-08-26": 3,
     "2026-09-03": 4,
@@ -1511,9 +1512,9 @@
     "2026-12-20": 5,
     "2026-12-21": 10,
     "2026-12-22": 16,
-    "2026-12-23": 13
+    "2026-12-23": 23
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 37956,
@@ -1521,12 +1522,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 28710,
-      "date": "2026-09-24",
+      "value": 28623,
+      "date": "2026-09-25",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 33,
-    "updated_at": "2026-09-24"
+    "records": 34,
+    "updated_at": "2026-09-25"
   }
 }

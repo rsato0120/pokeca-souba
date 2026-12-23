@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-gengaa-ex-ma",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 2255,
+      "high": 2555,
+      "avg": 2455,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 474,
+      "ask_low": 1170,
+      "ask_mid": 1950,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6341,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-23",
       "low": 2255,
       "high": 2555,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 8617,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 1900,
-      "high": 2500,
-      "avg": 2407,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 442,
-      "ask_low": 1600,
-      "ask_mid": 2000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 8583,
-      "psa10_as_of": "2026-09-25"
     }
   ],
   "sales_by_day": {
     "2026-08-25": 15,
-    "2026-08-24": 10,
     "2026-08-26": 6,
     "2026-08-27": 9,
     "2026-08-28": 7,
@@ -1463,7 +1462,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-25": 52,
-    "2026-08-24": 16,
     "2026-08-26": 34,
     "2026-08-27": 85,
     "2026-08-29": 7,
@@ -1583,9 +1581,10 @@
     "2026-12-20": 24,
     "2026-12-21": 49,
     "2026-12-22": 37,
-    "2026-12-23": 19
+    "2026-12-23": 40,
+    "2026-12-24": 1
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 37499,
@@ -1598,7 +1597,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 87,
-    "updated_at": "2026-09-24"
+    "records": 88,
+    "updated_at": "2026-09-25"
   }
 }

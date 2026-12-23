@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-pikachu-ar-173",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 1510,
+      "high": 3500,
+      "avg": 2936,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "on_sale": 373,
+      "ask_low": 2400,
+      "ask_mid": 2800,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 13139,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-23",
       "low": 1510,
       "high": 3500,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 13007,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 3400,
-      "high": 5000,
-      "avg": 4202,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 365,
-      "ask_low": 3500,
-      "ask_mid": 4150,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12978,
-      "psa10_as_of": "2026-09-25"
     }
   ],
   "sales_by_day": {
-    "2026-08-24": 4,
     "2026-08-25": 1,
     "2026-08-26": 2,
     "2026-08-27": 2,
@@ -1437,11 +1436,11 @@
     "2026-12-13": 1,
     "2026-12-15": 1,
     "2026-12-16": 1,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 4
   },
   "psa10_sales_by_day": {
     "2026-08-25": 10,
-    "2026-08-24": 19,
     "2026-08-26": 9,
     "2026-08-27": 9,
     "2026-08-28": 15,
@@ -1561,9 +1560,10 @@
     "2026-12-20": 26,
     "2026-12-21": 6,
     "2026-12-22": 14,
-    "2026-12-23": 20
+    "2026-12-23": 32,
+    "2026-12-24": 1
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 27825,
@@ -1571,12 +1571,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 13248,
-      "date": "2026-09-15",
+      "value": 12978,
+      "date": "2026-09-25",
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 85,
-    "updated_at": "2026-09-24"
+    "records": 86,
+    "updated_at": "2026-09-25"
   }
 }

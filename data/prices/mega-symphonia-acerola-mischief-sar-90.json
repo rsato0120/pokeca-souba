@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-acerola-mischief-sar-90",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 2000,
+      "high": 3500,
+      "avg": 3312,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 142,
+      "ask_low": 2500,
+      "ask_mid": 3200,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18263,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-23",
       "low": 2000,
       "high": 3500,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 17525,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 3000,
-      "high": 3999,
-      "avg": 3464,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 166,
-      "ask_low": 3000,
-      "ask_mid": 3000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 17682,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
@@ -1461,10 +1461,10 @@
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-24": 6,
     "2026-08-25": 2,
     "2026-08-26": 2,
     "2026-08-27": 8,
@@ -1570,9 +1570,9 @@
     "2026-12-20": 1,
     "2026-12-21": 1,
     "2026-12-22": 8,
-    "2026-12-23": 14
+    "2026-12-23": 22
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 24153,
@@ -1580,12 +1580,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 18079,
-      "date": "2026-09-19",
+      "value": 17682,
+      "date": "2026-09-25",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 38,
-    "updated_at": "2026-09-24"
+    "records": 39,
+    "updated_at": "2026-09-25"
   }
 }

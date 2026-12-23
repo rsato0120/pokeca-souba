@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-simisear-vstar-sar-214",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 3800,
+      "high": 4900,
+      "avg": 4500,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 38,
+      "ask_low": 4000,
+      "ask_mid": 4400,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17355,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-23",
       "low": 3800,
       "high": 4900,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 16663,
       "psa10_as_of": "2026-09-25"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 3750,
-      "high": 4500,
-      "avg": 4269,
-      "source": "snkrdunk",
-      "sample_count": 26,
-      "on_sale": 52,
-      "ask_low": 4000,
-      "ask_mid": 4250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16663,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
-    "2026-08-24": 2,
     "2026-08-26": 4,
     "2026-08-25": 1,
     "2026-08-27": 1,
@@ -1408,10 +1407,10 @@
     "2026-12-03": 2,
     "2026-12-12": 1,
     "2026-12-13": 2,
-    "2026-12-14": 2
+    "2026-12-14": 2,
+    "2026-12-24": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-24": 3,
     "2026-08-25": 3,
     "2026-09-03": 7,
     "2026-09-02": 3,
@@ -1515,10 +1514,10 @@
     "2026-12-18": 2,
     "2026-12-20": 1,
     "2026-12-21": 2,
-    "2026-12-23": 8,
+    "2026-12-23": 10,
     "2026-12-22": 3
   },
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "psa10_archived_extremes": {
     "high": {
       "value": 23717,
@@ -1526,12 +1525,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 16770,
-      "date": "2026-09-24",
+      "value": 16663,
+      "date": "2026-09-25",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 32,
-    "updated_at": "2026-09-24"
+    "records": 33,
+    "updated_at": "2026-09-25"
   }
 }

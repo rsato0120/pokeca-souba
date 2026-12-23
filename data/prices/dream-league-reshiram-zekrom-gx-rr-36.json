@@ -2,6 +2,21 @@
   "card_id": "dream-league-reshiram-zekrom-gx-rr-36",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 3000,
+      "high": 3400,
+      "avg": 3183,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 52,
+      "ask_low": 3400,
+      "ask_mid": 3750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18342,
+      "psa10_as_of": "2026-12-23"
+    },
+    {
       "date": "2026-12-23",
       "low": 3000,
       "high": 3400,
@@ -1321,23 +1336,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 15945
-    },
-    {
-      "date": "2026-09-04",
-      "low": 4000,
-      "high": 7500,
-      "avg": 5633,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 63,
-      "ask_low": 2580,
-      "ask_mid": 4400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 15815
     }
   ],
-  "sales_fetched_at": "2026-12-23",
+  "sales_fetched_at": "2026-12-24",
   "sales_by_day": {
     "2026-08-31": 1,
     "2026-08-30": 1,
@@ -1372,7 +1373,8 @@
     "2026-12-02": 1,
     "2026-12-13": 1,
     "2026-12-14": 2,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-23": 2
   },
   "psa10_sales_by_day": {
     "2026-08-26": 1,
@@ -1475,13 +1477,13 @@
     "2026-12-18": 7,
     "2026-12-20": 3,
     "2026-12-21": 1,
-    "2026-12-23": 12,
+    "2026-12-23": 15,
     "2026-12-22": 1
   },
   "psa10_archived_extremes": {
     "high": {
-      "value": 15650,
-      "date": "2026-09-02",
+      "value": 15815,
+      "date": "2026-09-04",
       "source": "snkrdunk"
     },
     "low": {
@@ -1490,7 +1492,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-31",
-    "records": 4,
-    "updated_at": "2026-09-03"
+    "records": 5,
+    "updated_at": "2026-09-04"
   }
 }
