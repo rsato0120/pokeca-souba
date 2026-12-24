@@ -2,6 +2,16 @@
   "card_id": "wild-force-080",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 2600,
+      "high": 2600,
+      "avg": 2600,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-10",
       "low": 3000,
       "high": 3000,
@@ -890,19 +900,19 @@
       "sample_count": 1,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2025-10-17",
-      "low": 3000,
-      "high": 3200,
-      "avg": 3100,
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
     }
   ],
   "psa10_history": [
+    {
+      "date": "2026-12-24",
+      "low": 0,
+      "high": 0,
+      "psa10": 9979,
+      "psa10_as_of": "2026-12-24",
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "price_basis": "transaction_day"
+    },
     {
       "date": "2026-12-23",
       "low": 0,
@@ -917,20 +927,20 @@
       "date": "2026-12-22",
       "low": 0,
       "high": 0,
-      "psa10": 9920,
+      "psa10": 10100,
       "psa10_as_of": "2026-12-22",
       "source": "snkrdunk",
-      "sample_count": 4,
+      "sample_count": 2,
       "price_basis": "transaction_day"
     },
     {
       "date": "2026-12-21",
       "low": 0,
       "high": 0,
-      "psa10": 9490,
+      "psa10": 9657,
       "psa10_as_of": "2026-12-21",
       "source": "snkrdunk",
-      "sample_count": 1,
+      "sample_count": 3,
       "price_basis": "transaction_day"
     },
     {
@@ -1792,16 +1802,6 @@
       "source": "snkrdunk",
       "sample_count": 1,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-07-13",
-      "low": 0,
-      "high": 0,
-      "psa10": 15428,
-      "psa10_as_of": "2026-07-13",
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -1925,7 +1925,8 @@
     "2026-11-26": 1,
     "2026-11-27": 1,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-24": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 4,
@@ -2278,7 +2279,8 @@
     "2026-12-19": 1,
     "2026-12-21": 3,
     "2026-12-22": 4,
-    "2026-12-23": 4
+    "2026-12-23": 4,
+    "2026-12-24": 5
   },
   "sales_fetched_at": "2026-12-24"
 }
