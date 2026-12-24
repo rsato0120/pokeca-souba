@@ -1,30 +1,38 @@
 {
   "product_id": "st37-962444",
-  "fetched_at": "2026-12-24T07:54:30.745Z",
+  "fetched_at": "2026-12-24T20:17:35.562Z",
   "history": [
     {
+      "date": "2026-12-25",
+      "avg": 21798,
+      "low": 20600,
+      "high": 23000,
+      "source": "snkrdunk",
+      "sample_count": 34
+    },
+    {
       "date": "2026-12-24",
-      "avg": 21910,
+      "avg": 21852,
       "low": 20800,
       "high": 23000,
       "source": "snkrdunk",
-      "sample_count": 32
+      "sample_count": 33
     },
     {
       "date": "2026-12-23",
-      "avg": 21426,
-      "low": 18980,
+      "avg": 21460,
+      "low": 19111,
       "high": 26000,
       "source": "snkrdunk",
-      "sample_count": 59
+      "sample_count": 56
     },
     {
       "date": "2026-12-22",
-      "avg": 21416,
-      "low": 18888,
-      "high": 26111,
+      "avg": 21478,
+      "low": 15999,
+      "high": 26480,
       "source": "snkrdunk",
-      "sample_count": 51
+      "sample_count": 49
     },
     {
       "date": "2026-12-21",
@@ -36,7 +44,7 @@
     },
     {
       "date": "2026-12-20",
-      "avg": 21471,
+      "avg": 21553,
       "low": 14000,
       "high": 26500,
       "source": "snkrdunk",
@@ -44,21 +52,21 @@
     },
     {
       "date": "2026-12-19",
-      "avg": 20965,
+      "avg": 21034,
       "low": 14000,
       "high": 26500,
       "source": "snkrdunk",
-      "sample_count": 31
+      "sample_count": 30
     }
   ],
   "raw_archived_extremes": null,
   "sales_by_day": {
-    "2026-12-24": 4,
-    "2026-12-23": 8,
-    "2026-12-22": 5,
-    "2026-12-21": 8,
-    "2026-12-20": 7,
-    "2026-12-19": 31,
+    "2026-12-25": 1,
+    "2026-12-24": 7,
+    "2026-12-23": 7,
+    "2026-12-22": 11,
+    "2026-12-20": 8,
+    "2026-12-19": 30,
     "2026-12-18": 1
   },
   "coverage_start": "2026-12-18",
@@ -66,5 +74,5 @@
   "psa10_history": [],
   "psa10_sales_by_day": {},
   "psa10_archived_extremes": null,
-  "psa10_fetched_at": "2026-12-24T08:08:28.492Z"
+  "psa10_fetched_at": "2026-12-24T20:31:20.443Z"
 }
