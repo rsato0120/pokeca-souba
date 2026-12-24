@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-kairyuu-ex-mur",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 15555,
+      "high": 23000,
+      "avg": 20048,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 274,
+      "ask_low": 11500,
+      "ask_mid": 15028,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 55273,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-24",
       "low": 15500,
       "high": 23000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 55421,
       "psa10_as_of": "2026-09-27"
-    },
-    {
-      "date": "2026-09-26",
-      "low": 18800,
-      "high": 28000,
-      "avg": 23560,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 315,
-      "ask_low": 18000,
-      "ask_mid": 20500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 56110,
-      "psa10_as_of": "2026-09-26"
     }
   ],
   "sales_by_day": {
-    "2026-08-25": 1,
     "2026-08-27": 4,
     "2026-08-29": 3,
     "2026-08-28": 2,
@@ -1467,11 +1466,10 @@
     "2026-12-20": 4,
     "2026-12-21": 4,
     "2026-12-22": 6,
-    "2026-12-24": 1,
+    "2026-12-24": 4,
     "2026-12-23": 3
   },
   "psa10_sales_by_day": {
-    "2026-08-25": 11,
     "2026-08-26": 4,
     "2026-08-27": 2,
     "2026-08-29": 7,
@@ -1590,9 +1588,10 @@
     "2026-12-20": 15,
     "2026-12-21": 23,
     "2026-12-22": 12,
-    "2026-12-23": 9
+    "2026-12-23": 9,
+    "2026-12-24": 3
   },
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "psa10_archived_extremes": {
     "high": {
       "value": 107643,
@@ -1600,12 +1599,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 56795,
-      "date": "2026-09-25",
+      "value": 56110,
+      "date": "2026-09-26",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 88,
-    "updated_at": "2026-09-25"
+    "records": 89,
+    "updated_at": "2026-09-26"
   }
 }

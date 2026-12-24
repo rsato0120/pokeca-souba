@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-shining-magikarp-10",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 9500,
+      "high": 11200,
+      "avg": 10350,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 164,
+      "ask_low": 13000,
+      "ask_mid": 15400,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 25304,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-24",
       "low": 9500,
       "high": 11200,
@@ -1327,24 +1342,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 21630
-    },
-    {
-      "date": "2026-09-12",
-      "low": 10000,
-      "high": 17800,
-      "avg": 14220,
-      "source": "snkrdunk",
-      "sample_count": 4,
-      "on_sale": 223,
-      "ask_low": 9999,
-      "ask_mid": 11999,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 22630
     }
   ],
   "sales_by_day": {
-    "2026-08-25": 1,
     "2026-08-26": 1,
     "2026-08-29": 1,
     "2026-09-13": 2,
@@ -1383,7 +1383,6 @@
     "2026-12-24": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-25": 12,
     "2026-08-26": 4,
     "2026-08-27": 3,
     "2026-08-29": 2,
@@ -1500,9 +1499,10 @@
     "2026-12-20": 8,
     "2026-12-21": 20,
     "2026-12-22": 21,
-    "2026-12-23": 21
+    "2026-12-23": 21,
+    "2026-12-24": 12
   },
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "psa10_archived_extremes": {
     "high": {
       "value": 34351,
@@ -1510,12 +1510,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 23171,
-      "date": "2026-09-11",
+      "value": 22630,
+      "date": "2026-09-12",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 17,
-    "updated_at": "2026-09-11"
+    "records": 18,
+    "updated_at": "2026-09-12"
   }
 }

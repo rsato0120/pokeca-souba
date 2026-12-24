@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-glaceon-vstar-sar-217",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 3600,
+      "high": 4100,
+      "avg": 3782,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 110,
+      "ask_low": 4500,
+      "ask_mid": 4583,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 16096,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-24",
       "low": 3600,
       "high": 4100,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 10215,
       "psa10_as_of": "2026-09-27"
-    },
-    {
-      "date": "2026-09-26",
-      "low": 3990,
-      "high": 4064,
-      "avg": 4064,
-      "source": "snkrdunk",
-      "sample_count": 15,
-      "on_sale": 162,
-      "ask_low": 3500,
-      "ask_mid": 3500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 10373,
-      "psa10_as_of": "2026-09-26"
     }
   ],
   "sales_by_day": {
@@ -1406,7 +1406,6 @@
     "2026-12-23": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-25": 3,
     "2026-08-26": 2,
     "2026-08-27": 1,
     "2026-08-28": 3,
@@ -1521,9 +1520,9 @@
     "2026-12-21": 5,
     "2026-12-22": 24,
     "2026-12-23": 25,
-    "2026-12-24": 1
+    "2026-12-24": 6
   },
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "psa10_archived_extremes": {
     "high": {
       "value": 17026,
@@ -1536,7 +1535,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 34,
-    "updated_at": "2026-09-25"
+    "records": 35,
+    "updated_at": "2026-09-26"
   }
 }

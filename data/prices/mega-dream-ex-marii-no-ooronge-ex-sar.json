@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-marii-no-ooronge-ex-sar",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 2600,
+      "high": 3000,
+      "avg": 2691,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 163,
+      "ask_low": 2250,
+      "ask_mid": 2300,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 6506,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-24",
       "low": 2600,
       "high": 3000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 7088,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-26",
-      "low": 2500,
-      "high": 3500,
-      "avg": 3125,
-      "source": "snkrdunk",
-      "sample_count": 26,
-      "on_sale": 160,
-      "ask_low": 3000,
-      "ask_mid": 3100,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 7097,
-      "psa10_as_of": "2026-09-26"
     }
   ],
   "sales_by_day": {
-    "2026-08-25": 1,
     "2026-08-26": 1,
     "2026-08-27": 3,
     "2026-08-28": 1,
@@ -1416,7 +1415,6 @@
     "2026-12-13": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-25": 2,
     "2026-08-26": 3,
     "2026-08-27": 3,
     "2026-08-29": 12,
@@ -1535,10 +1533,11 @@
     "2026-12-20": 3,
     "2026-12-21": 10,
     "2026-12-22": 10,
-    "2026-12-24": 1,
-    "2026-12-23": 5
+    "2026-12-24": 6,
+    "2026-12-23": 5,
+    "2026-12-25": 1
   },
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "psa10_archived_extremes": {
     "high": {
       "value": 15788,
@@ -1546,12 +1545,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 7186,
-      "date": "2026-09-25",
+      "value": 7097,
+      "date": "2026-09-26",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 90,
-    "updated_at": "2026-09-25"
+    "records": 91,
+    "updated_at": "2026-09-26"
   }
 }

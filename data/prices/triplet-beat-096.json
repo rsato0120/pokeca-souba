@@ -2,6 +2,16 @@
   "card_id": "triplet-beat-096",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 7900,
+      "high": 7900,
+      "avg": 7900,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-11-16",
       "low": 7600,
       "high": 7600,
@@ -883,16 +893,6 @@
     },
     {
       "date": "2023-09-13",
-      "low": 9500,
-      "high": 9500,
-      "avg": 9500,
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2023-09-06",
       "low": 9500,
       "high": 9500,
       "avg": 9500,
@@ -2001,7 +2001,8 @@
     "2026-11-07": 1,
     "2026-11-08": 1,
     "2026-11-15": 1,
-    "2026-11-16": 1
+    "2026-11-16": 1,
+    "2026-12-24": 1
   },
   "psa10_sales_by_day": {
     "2026-10-20": 1,
@@ -2320,5 +2321,5 @@
     "2026-12-13": 1,
     "2026-12-12": 2
   },
-  "sales_fetched_at": "2026-12-24"
+  "sales_fetched_at": "2026-12-25"
 }

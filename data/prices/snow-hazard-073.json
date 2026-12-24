@@ -2,6 +2,16 @@
   "card_id": "snow-hazard-073",
   "history": [
     {
+      "date": "2026-12-24",
+      "low": 1100,
+      "high": 1100,
+      "avg": 1100,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-23",
       "low": 1100,
       "high": 1100,
@@ -243,6 +253,16 @@
     }
   ],
   "psa10_history": [
+    {
+      "date": "2026-12-25",
+      "low": 0,
+      "high": 0,
+      "psa10": 5400,
+      "psa10_as_of": "2026-12-25",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
     {
       "date": "2026-12-21",
       "low": 0,
@@ -1132,16 +1152,6 @@
       "source": "snkrdunk",
       "sample_count": 2,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2025-07-31",
-      "low": 0,
-      "high": 0,
-      "psa10": 4800,
-      "psa10_as_of": "2025-07-31",
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -1168,7 +1178,8 @@
     "2026-11-12": 1,
     "2026-11-13": 1,
     "2026-11-27": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 2,
@@ -1266,7 +1277,8 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-25": 1
   },
-  "sales_fetched_at": "2026-12-24"
+  "sales_fetched_at": "2026-12-25"
 }

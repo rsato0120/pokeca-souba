@@ -2,6 +2,21 @@
   "card_id": "clay-burst-iono-sar-96",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 29999,
+      "high": 37000,
+      "avg": 34276,
+      "source": "snkrdunk",
+      "sample_count": 19,
+      "on_sale": 201,
+      "ask_low": 30000,
+      "ask_mid": 30000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 87582,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-24",
       "low": 29000,
       "high": 37000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 70243,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-26",
-      "low": 32257,
-      "high": 45000,
-      "avg": 38156,
-      "source": "snkrdunk",
-      "sample_count": 19,
-      "on_sale": 221,
-      "ask_low": 36000,
-      "ask_mid": 36750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 70401,
-      "psa10_as_of": "2026-09-25"
     }
   ],
   "sales_by_day": {
-    "2026-08-25": 1,
     "2026-08-27": 1,
     "2026-09-02": 1,
     "2026-08-31": 1,
@@ -1414,10 +1413,9 @@
     "2026-12-19": 1,
     "2026-12-22": 1,
     "2026-12-23": 2,
-    "2026-12-24": 3
+    "2026-12-24": 5
   },
   "psa10_sales_by_day": {
-    "2026-08-25": 4,
     "2026-08-26": 5,
     "2026-08-29": 11,
     "2026-08-28": 3,
@@ -1532,9 +1530,10 @@
     "2026-12-21": 18,
     "2026-12-22": 22,
     "2026-12-23": 21,
-    "2026-12-24": 3
+    "2026-12-24": 8,
+    "2026-12-25": 1
   },
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "psa10_archived_extremes": {
     "high": {
       "value": 104522,
@@ -1542,12 +1541,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 72661,
-      "date": "2026-09-24",
+      "value": 70401,
+      "date": "2026-09-26",
       "source": "snkrdunk"
     },
     "since": "2026-08-08",
-    "records": 44,
-    "updated_at": "2026-09-25"
+    "records": 45,
+    "updated_at": "2026-09-26"
   }
 }

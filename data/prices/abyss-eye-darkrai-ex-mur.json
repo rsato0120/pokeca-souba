@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-darkrai-ex-mur",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 23000,
+      "high": 29999,
+      "avg": 26189,
+      "source": "snkrdunk",
+      "sample_count": 27,
+      "on_sale": 118,
+      "ask_low": 21000,
+      "ask_mid": 23778,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 68149,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-24",
       "low": 23000,
       "high": 29999,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 66094,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-26",
-      "low": 26400,
-      "high": 40000,
-      "avg": 36080,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 161,
-      "ask_low": 23499,
-      "ask_mid": 26400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 66224,
-      "psa10_as_of": "2026-09-26"
     }
   ],
   "sales_by_day": {
     "2026-08-26": 2,
-    "2026-08-25": 1,
     "2026-08-28": 4,
     "2026-08-29": 1,
     "2026-09-02": 1,
@@ -1447,10 +1446,10 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-22": 2,
-    "2026-12-23": 3
+    "2026-12-23": 3,
+    "2026-12-24": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-25": 4,
     "2026-08-26": 3,
     "2026-08-28": 1,
     "2026-08-27": 2,
@@ -1567,9 +1566,10 @@
     "2026-12-20": 7,
     "2026-12-21": 2,
     "2026-12-22": 10,
-    "2026-12-23": 12
+    "2026-12-23": 12,
+    "2026-12-24": 3
   },
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "psa10_archived_extremes": {
     "high": {
       "value": 356347,
@@ -1577,12 +1577,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 66682,
-      "date": "2026-09-25",
+      "value": 66224,
+      "date": "2026-09-26",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 90,
-    "updated_at": "2026-09-25"
+    "records": 91,
+    "updated_at": "2026-09-26"
   }
 }

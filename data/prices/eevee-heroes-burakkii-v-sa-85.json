@@ -2,6 +2,21 @@
   "card_id": "eevee-heroes-burakkii-v-sa-85",
   "history": [
     {
+      "date": "2026-12-25",
+      "low": 30000,
+      "high": 55000,
+      "avg": 43000,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 90,
+      "ask_low": 40000,
+      "ask_mid": 47500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 98575,
+      "psa10_as_of": "2026-12-24"
+    },
+    {
       "date": "2026-12-24",
       "low": 30000,
       "high": 55000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 78251,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-26",
-      "low": 30000,
-      "high": 60000,
-      "avg": 46625,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 117,
-      "ask_low": 30000,
-      "ask_mid": 39000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 78393,
-      "psa10_as_of": "2026-09-25"
     }
   ],
-  "sales_fetched_at": "2026-12-24",
+  "sales_fetched_at": "2026-12-25",
   "sales_by_day": {
-    "2026-08-25": 1,
     "2026-09-02": 1,
     "2026-09-09": 1,
     "2026-09-10": 2,
@@ -1400,7 +1399,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-26": 3,
-    "2026-08-25": 3,
     "2026-08-27": 3,
     "2026-08-28": 1,
     "2026-09-02": 2,
@@ -1508,7 +1506,7 @@
     "2026-12-20": 7,
     "2026-12-21": 13,
     "2026-12-22": 10,
-    "2026-12-24": 2,
+    "2026-12-24": 4,
     "2026-12-23": 3
   },
   "psa10_archived_extremes": {
@@ -1523,7 +1521,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-30",
-    "records": 25,
-    "updated_at": "2026-09-25"
+    "records": 26,
+    "updated_at": "2026-09-26"
   }
 }
