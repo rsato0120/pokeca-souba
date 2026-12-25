@@ -2,6 +2,21 @@
   "card_id": "black-bolt-zekrom-ex-sar-169",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 16500,
+      "high": 25000,
+      "avg": 20150,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 68,
+      "ask_low": 18900,
+      "ask_mid": 21950,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 39031,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-25",
       "low": 17500,
       "high": 25000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 28330,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 20000,
-      "high": 25000,
-      "avg": 22429,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 87,
-      "ask_low": 21000,
-      "ask_mid": 21000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 29278,
-      "psa10_as_of": "2026-09-27"
     }
   ],
   "sales_by_day": {
     "2026-08-27": 1,
-    "2026-08-26": 1,
     "2026-09-05": 1,
     "2026-09-08": 3,
     "2026-09-07": 1,
@@ -1400,10 +1399,10 @@
     "2026-12-04": 1,
     "2026-12-20": 1,
     "2026-12-21": 4,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-25": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-26": 3,
     "2026-08-27": 1,
     "2026-08-29": 3,
     "2026-09-03": 3,
@@ -1516,9 +1515,10 @@
     "2026-12-21": 1,
     "2026-12-22": 12,
     "2026-12-23": 13,
-    "2026-12-24": 5
+    "2026-12-24": 5,
+    "2026-12-25": 3
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 49612,
@@ -1526,12 +1526,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 29335,
-      "date": "2026-09-26",
+      "value": 29278,
+      "date": "2026-09-27",
       "source": "snkrdunk"
     },
     "since": "2026-07-21",
-    "records": 64,
-    "updated_at": "2026-09-26"
+    "records": 65,
+    "updated_at": "2026-09-27"
   }
 }

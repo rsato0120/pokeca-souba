@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-darkrai-ex-sar",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 11900,
+      "high": 13000,
+      "avg": 12379,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "on_sale": 266,
+      "ask_low": 9999,
+      "ask_mid": 13000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 26438,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-25",
       "low": 11900,
       "high": 13000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 32369,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 15500,
-      "high": 17000,
-      "avg": 16354,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 301,
-      "ask_low": 15080,
-      "ask_mid": 19245,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 32606,
-      "psa10_as_of": "2026-09-27"
     }
   ],
   "sales_by_day": {
-    "2026-08-26": 11,
     "2026-08-27": 12,
     "2026-08-28": 12,
     "2026-08-29": 5,
@@ -1473,10 +1472,10 @@
     "2026-12-21": 3,
     "2026-12-24": 1,
     "2026-12-23": 1,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-26": 18,
     "2026-08-27": 14,
     "2026-08-28": 20,
     "2026-08-29": 10,
@@ -1596,9 +1595,9 @@
     "2026-12-21": 9,
     "2026-12-23": 23,
     "2026-12-24": 11,
-    "2026-12-25": 3
+    "2026-12-25": 10
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 209409,
@@ -1611,7 +1610,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 90,
-    "updated_at": "2026-09-26"
+    "records": 91,
+    "updated_at": "2026-09-27"
   }
 }

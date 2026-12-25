@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-kecleon-ar-88",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 1000,
+      "high": 1084,
+      "avg": 1084,
+      "source": "snkrdunk",
+      "sample_count": 27,
+      "on_sale": 120,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 14782,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-25",
       "low": 1000,
       "high": 1084,
@@ -1304,24 +1319,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": null
-    },
-    {
-      "date": "2026-09-27",
-      "low": 1000,
-      "high": 1111,
-      "avg": 1111,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 126,
-      "ask_low": 1000,
-      "ask_mid": 1000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": null
     }
   ],
   "sales_by_day": {
-    "2026-08-26": 5,
     "2026-08-27": 10,
     "2026-08-29": 6,
     "2026-08-28": 2,
@@ -1393,7 +1393,7 @@
     "2026-12-24": 1,
     "2026-12-25": 1
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_sales_by_day": {
     "2026-10-28": 1,
     "2026-10-29": 1,
@@ -1414,6 +1414,7 @@
     "2026-12-08": 1,
     "2026-12-22": 1,
     "2026-12-23": 2,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "crimson-haze-eevee-ar-78",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 2400,
+      "high": 4000,
+      "avg": 3238,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 128,
+      "ask_low": 2610,
+      "ask_mid": 3000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 11402,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-25",
       "low": 2400,
       "high": 4000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 12762,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 3900,
-      "high": 6000,
-      "avg": 5253,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "on_sale": 145,
-      "ask_low": 3000,
-      "ask_mid": 4000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 12860,
-      "psa10_as_of": "2026-09-25"
     }
   ],
   "sales_by_day": {
@@ -1407,10 +1407,10 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-26": 9,
     "2026-08-29": 10,
     "2026-08-28": 13,
     "2026-09-02": 11,
@@ -1522,9 +1522,11 @@
     "2026-12-21": 4,
     "2026-12-22": 5,
     "2026-12-23": 5,
-    "2026-12-24": 8
+    "2026-12-24": 8,
+    "2026-12-26": 1,
+    "2026-12-25": 7
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 15138,
@@ -1537,7 +1539,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 28,
-    "updated_at": "2026-09-26"
+    "records": 29,
+    "updated_at": "2026-09-27"
   }
 }

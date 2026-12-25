@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-charizard-1",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 42000,
+      "high": 55500,
+      "avg": 48800,
+      "source": "snkrdunk",
+      "sample_count": 15,
+      "on_sale": 257,
+      "ask_low": 40000,
+      "ask_mid": 49800,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 95867,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-25",
       "low": 42000,
       "high": 55000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 75264,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 39999,
-      "high": 82000,
-      "avg": 61692,
-      "source": "snkrdunk",
-      "sample_count": 12,
-      "on_sale": 344,
-      "ask_low": 48000,
-      "ask_mid": 49000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 76683,
-      "psa10_as_of": "2026-09-27"
     }
   ],
   "sales_by_day": {
-    "2026-08-26": 2,
     "2026-09-03": 1,
     "2026-09-04": 1,
     "2026-09-07": 2,
@@ -1410,10 +1409,11 @@
     "2026-12-20": 2,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-26": 1,
+    "2026-12-25": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-26": 5,
     "2026-08-27": 4,
     "2026-08-29": 5,
     "2026-08-28": 6,
@@ -1531,9 +1531,10 @@
     "2026-12-21": 12,
     "2026-12-22": 14,
     "2026-12-23": 18,
-    "2026-12-24": 11
+    "2026-12-24": 11,
+    "2026-12-25": 6
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 120727,
@@ -1541,12 +1542,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 78996,
-      "date": "2026-09-26",
+      "value": 76683,
+      "date": "2026-09-27",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 32,
-    "updated_at": "2026-09-26"
+    "records": 33,
+    "updated_at": "2026-09-27"
   }
 }

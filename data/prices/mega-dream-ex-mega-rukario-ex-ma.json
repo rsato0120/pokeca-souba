@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-rukario-ex-ma",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 1000,
+      "high": 1000,
+      "avg": 1000,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 267,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 4967,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-25",
       "low": 1000,
       "high": 1000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 4722,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 1000,
-      "high": 1499,
-      "avg": 1372,
-      "source": "snkrdunk",
-      "sample_count": 15,
-      "on_sale": 205,
-      "ask_low": 1000,
-      "ask_mid": 1000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 4640,
-      "psa10_as_of": "2026-09-27"
     }
   ],
   "sales_by_day": {
     "2026-08-27": 3,
-    "2026-08-26": 1,
     "2026-08-28": 5,
     "2026-09-02": 3,
     "2026-09-01": 1,
@@ -1403,10 +1402,10 @@
     "2026-12-16": 1,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-26": 25,
     "2026-08-27": 20,
     "2026-08-29": 3,
     "2026-08-28": 1,
@@ -1527,9 +1526,10 @@
     "2026-12-22": 18,
     "2026-12-23": 8,
     "2026-12-24": 9,
-    "2026-12-25": 6
+    "2026-12-25": 11,
+    "2026-12-26": 2
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 19221,
@@ -1542,7 +1542,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 84,
-    "updated_at": "2026-09-26"
+    "records": 85,
+    "updated_at": "2026-09-27"
   }
 }

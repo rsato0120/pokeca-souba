@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-muku-sar",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 3000,
+      "high": 3400,
+      "avg": 3216,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 92,
+      "ask_low": 2500,
+      "ask_mid": 3100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 16510,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-25",
       "low": 2930,
       "high": 3400,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 12946,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 3000,
-      "high": 3500,
-      "avg": 3276,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 124,
-      "ask_low": 2999,
-      "ask_mid": 3200,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13061,
-      "psa10_as_of": "2026-09-26"
     }
   ],
   "sales_by_day": {
-    "2026-08-26": 2,
     "2026-08-27": 3,
     "2026-08-28": 3,
     "2026-09-02": 3,
@@ -1446,10 +1445,11 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-24": 4,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-26": 1,
+    "2026-12-25": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-26": 1,
     "2026-08-28": 1,
     "2026-08-29": 3,
     "2026-09-02": 7,
@@ -1523,9 +1523,10 @@
     "2026-12-14": 2,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 29999,
@@ -1538,7 +1539,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-27",
-    "records": 59,
-    "updated_at": "2026-09-26"
+    "records": 60,
+    "updated_at": "2026-09-27"
   }
 }

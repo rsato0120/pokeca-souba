@@ -2,6 +2,21 @@
   "card_id": "mega-brave-mega-venusaur-ex-sar",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 2600,
+      "high": 3300,
+      "avg": 3000,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "on_sale": 93,
+      "ask_low": 3000,
+      "ask_mid": 3100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 16432,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-25",
       "low": 2600,
       "high": 3300,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 11170,
       "psa10_as_of": "2026-09-27"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 3499,
-      "high": 4000,
-      "avg": 3718,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 89,
-      "ask_low": 3999,
-      "ask_mid": 5000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11170,
-      "psa10_as_of": "2026-09-27"
     }
   ],
   "sales_by_day": {
@@ -1574,9 +1574,10 @@
     "2026-12-21": 4,
     "2026-12-22": 26,
     "2026-12-23": 27,
-    "2026-12-24": 14
+    "2026-12-24": 14,
+    "2026-12-25": 12
   },
-  "sales_fetched_at": "2026-12-25",
+  "sales_fetched_at": "2026-12-26",
   "psa10_archived_extremes": {
     "high": {
       "value": 27133,
@@ -1589,7 +1590,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 90,
-    "updated_at": "2026-09-26"
+    "records": 91,
+    "updated_at": "2026-09-27"
   }
 }
