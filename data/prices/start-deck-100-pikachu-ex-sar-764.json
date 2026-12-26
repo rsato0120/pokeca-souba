@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-pikachu-ex-sar-764",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 79000,
+      "high": 93999,
+      "avg": 85513,
+      "source": "snkrdunk",
+      "sample_count": 35,
+      "on_sale": 295,
+      "ask_low": 55555,
+      "ask_mid": 66400,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 172325,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-26",
       "low": 73000,
       "high": 92980,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 208258,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 77777,
-      "high": 105000,
-      "avg": 94671,
-      "source": "snkrdunk",
-      "sample_count": 37,
-      "on_sale": 357,
-      "ask_low": 68686,
-      "ask_mid": 81000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 209016,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 11,
     "2026-08-29": 5,
     "2026-08-28": 9,
     "2026-09-03": 26,
@@ -1473,10 +1472,9 @@
     "2026-12-23": 9,
     "2026-12-24": 9,
     "2026-12-25": 9,
-    "2026-12-26": 1
+    "2026-12-26": 8
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 5,
     "2026-08-29": 2,
     "2026-08-28": 10,
     "2026-09-03": 9,
@@ -1597,9 +1595,9 @@
     "2026-12-23": 7,
     "2026-12-24": 11,
     "2026-12-25": 14,
-    "2026-12-26": 3
+    "2026-12-26": 15
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 432174,
@@ -1612,7 +1610,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 40,
-    "updated_at": "2026-09-27"
+    "records": 41,
+    "updated_at": "2026-09-28"
   }
 }

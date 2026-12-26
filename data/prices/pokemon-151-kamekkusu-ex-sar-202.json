@@ -2,6 +2,21 @@
   "card_id": "pokemon-151-kamekkusu-ex-sar-202",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 13000,
+      "high": 18000,
+      "avg": 16354,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 62,
+      "ask_low": 11000,
+      "ask_mid": 13333,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 33453,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-26",
       "low": 13000,
       "high": 18000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 25361,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 13000,
-      "high": 19000,
-      "avg": 15428,
-      "source": "snkrdunk",
-      "sample_count": 16,
-      "on_sale": 72,
-      "ask_low": 16000,
-      "ask_mid": 17000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 25239,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 2,
     "2026-08-28": 1,
     "2026-08-29": 1,
     "2026-09-02": 1,
@@ -1417,7 +1416,6 @@
     "2026-12-25": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 3,
     "2026-08-28": 3,
     "2026-09-02": 4,
     "2026-09-01": 4,
@@ -1521,9 +1519,10 @@
     "2026-12-22": 8,
     "2026-12-23": 17,
     "2026-12-24": 6,
-    "2026-12-25": 6
+    "2026-12-25": 6,
+    "2026-12-26": 4
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 39821,
@@ -1531,12 +1530,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 25960,
-      "date": "2026-09-20",
+      "value": 25239,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-06-28",
-    "records": 88,
-    "updated_at": "2026-09-27"
+    "records": 89,
+    "updated_at": "2026-09-28"
   }
 }

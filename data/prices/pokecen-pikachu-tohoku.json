@@ -2,6 +2,21 @@
   "card_id": "pokecen-pikachu-tohoku",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 6000,
+      "high": 9700,
+      "avg": 8189,
+      "source": "snkrdunk",
+      "sample_count": 34,
+      "on_sale": 525,
+      "ask_low": 6051,
+      "ask_mid": 7227,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 24282,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-26",
       "low": 6000,
       "high": 9700,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 27274,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 9900,
-      "high": 12000,
-      "avg": 10902,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 528,
-      "ask_low": 8900,
-      "ask_mid": 9750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 27832,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 3,
     "2026-08-29": 1,
     "2026-08-28": 2,
     "2026-09-02": 6,
@@ -1462,10 +1461,10 @@
     "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 3,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 9,
     "2026-08-29": 34,
     "2026-08-28": 41,
     "2026-09-03": 28,
@@ -1586,9 +1585,9 @@
     "2026-12-23": 20,
     "2026-12-24": 9,
     "2026-12-25": 8,
-    "2026-12-26": 3
+    "2026-12-26": 6
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 72107,
@@ -1601,7 +1600,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-26",
-    "records": 89,
-    "updated_at": "2026-09-27"
+    "records": 90,
+    "updated_at": "2026-09-28"
   }
 }

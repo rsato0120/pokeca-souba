@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-pikachu-ar-205",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 29000,
+      "high": 35000,
+      "avg": 31171,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 184,
+      "ask_low": 23000,
+      "ask_mid": 27000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 68977,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-26",
       "low": 29000,
       "high": 35000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 55016,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 25000,
-      "high": 54700,
-      "avg": 39671,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "on_sale": 233,
-      "ask_low": 25000,
-      "ask_mid": 30000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 58143,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 3,
     "2026-08-28": 1,
     "2026-09-02": 1,
     "2026-09-03": 1,
@@ -1408,10 +1407,10 @@
     "2026-12-10": 1,
     "2026-12-08": 1,
     "2026-12-24": 2,
-    "2026-12-25": 4
+    "2026-12-25": 4,
+    "2026-12-26": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 1,
     "2026-08-29": 3,
     "2026-08-28": 2,
     "2026-09-02": 2,
@@ -1528,9 +1527,11 @@
     "2026-12-22": 11,
     "2026-12-23": 9,
     "2026-12-24": 5,
-    "2026-12-25": 4
+    "2026-12-25": 4,
+    "2026-12-27": 2,
+    "2026-12-26": 3
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 93454,
@@ -1538,12 +1539,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 58241,
-      "date": "2026-09-27",
+      "value": 58143,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 36,
-    "updated_at": "2026-09-27"
+    "records": 37,
+    "updated_at": "2026-09-28"
   }
 }

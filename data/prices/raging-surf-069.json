@@ -2,6 +2,16 @@
   "card_id": "raging-surf-069",
   "history": [
     {
+      "date": "2026-12-26",
+      "low": 3300,
+      "high": 3300,
+      "avg": 3300,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-25",
       "low": 3300,
       "high": 3300,
@@ -890,19 +900,19 @@
       "sample_count": 1,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2025-07-04",
-      "low": 1000,
-      "high": 1000,
-      "avg": 1000,
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
     }
   ],
   "psa10_history": [
+    {
+      "date": "2026-12-26",
+      "low": 0,
+      "high": 0,
+      "psa10": 10800,
+      "psa10_as_of": "2026-12-26",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
     {
       "date": "2026-12-25",
       "low": 0,
@@ -1792,16 +1802,6 @@
       "source": "snkrdunk",
       "sample_count": 2,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-07-29",
-      "low": 0,
-      "high": 0,
-      "psa10": 17650,
-      "psa10_as_of": "2026-07-29",
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -1940,7 +1940,8 @@
     "2026-11-19": 5,
     "2026-11-20": 5,
     "2026-11-26": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
   "psa10_sales_by_day": {
     "2026-10-22": 1,
@@ -2329,7 +2330,8 @@
     "2026-12-22": 7,
     "2026-12-23": 5,
     "2026-12-24": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
-  "sales_fetched_at": "2026-12-26"
+  "sales_fetched_at": "2026-12-27"
 }

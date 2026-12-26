@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-gengaa-ex-ma",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 2255,
+      "high": 2555,
+      "avg": 2406,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 448,
+      "ask_low": 1170,
+      "ask_mid": 1900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 7063,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-26",
       "low": 2222,
       "high": 2555,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 7803,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 1980,
-      "high": 2500,
-      "avg": 2363,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 422,
-      "ask_low": 2000,
-      "ask_mid": 2000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 7219,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 9,
     "2026-08-28": 7,
     "2026-08-29": 1,
     "2026-09-02": 9,
@@ -1456,10 +1455,10 @@
     "2026-12-14": 1,
     "2026-12-18": 1,
     "2026-12-19": 21,
-    "2026-12-20": 20
+    "2026-12-20": 20,
+    "2026-12-26": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 85,
     "2026-08-29": 7,
     "2026-08-28": 18,
     "2026-09-03": 59,
@@ -1580,9 +1579,10 @@
     "2026-12-23": 40,
     "2026-12-24": 29,
     "2026-12-25": 87,
-    "2026-12-26": 7
+    "2026-12-26": 102,
+    "2026-12-27": 1
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 37499,
@@ -1590,12 +1590,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 7226,
-      "date": "2026-09-27",
+      "value": 7219,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 90,
-    "updated_at": "2026-09-27"
+    "records": 91,
+    "updated_at": "2026-09-28"
   }
 }

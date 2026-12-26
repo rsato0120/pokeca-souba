@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-acerola-mischief-sar-90",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 2300,
+      "high": 3500,
+      "avg": 3325,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 138,
+      "ask_low": 3199,
+      "ask_mid": 3750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18280,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-26",
       "low": 2300,
       "high": 3500,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 16541,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 3000,
-      "high": 3980,
-      "avg": 3363,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 167,
-      "ask_low": 3000,
-      "ask_mid": 3000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16685,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 4,
     "2026-08-29": 2,
     "2026-08-28": 2,
     "2026-09-02": 4,
@@ -1465,10 +1464,10 @@
     "2026-12-23": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 2
+    "2026-12-26": 2,
+    "2026-12-27": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 8,
     "2026-08-29": 1,
     "2026-08-28": 2,
     "2026-09-03": 4,
@@ -1572,9 +1571,10 @@
     "2026-12-21": 1,
     "2026-12-22": 8,
     "2026-12-23": 22,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-26": 1
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 24153,
@@ -1582,12 +1582,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 17525,
-      "date": "2026-09-26",
+      "value": 16685,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 41,
-    "updated_at": "2026-09-27"
+    "records": 42,
+    "updated_at": "2026-09-28"
   }
 }

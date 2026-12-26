@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-rizaadon-x-ex-ma",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 2000,
+      "high": 3000,
+      "avg": 2597,
+      "source": "snkrdunk",
+      "sample_count": 33,
+      "on_sale": 802,
+      "ask_low": 2300,
+      "ask_mid": 3100,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 9890,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-26",
       "low": 2000,
       "high": 3000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 11420,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 3500,
-      "high": 4472,
-      "avg": 4472,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 746,
-      "ask_low": 3456,
-      "ask_mid": 3950,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 11412,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 6,
     "2026-08-28": 7,
     "2026-08-29": 1,
     "2026-09-02": 17,
@@ -1461,13 +1460,13 @@
     "2026-12-17": 2,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-22": 1,
+    "2026-12-22": 2,
     "2026-12-23": 5,
     "2026-12-24": 5,
-    "2026-12-25": 3
+    "2026-12-25": 3,
+    "2026-12-26": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 71,
     "2026-08-28": 43,
     "2026-08-29": 54,
     "2026-09-03": 175,
@@ -1588,9 +1587,10 @@
     "2026-12-23": 49,
     "2026-12-24": 38,
     "2026-12-25": 14,
-    "2026-12-26": 6
+    "2026-12-26": 18,
+    "2026-12-27": 1
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 139860,
@@ -1598,12 +1598,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 11625,
-      "date": "2026-09-23",
+      "value": 11412,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 90,
-    "updated_at": "2026-09-27"
+    "records": 91,
+    "updated_at": "2026-09-28"
   }
 }

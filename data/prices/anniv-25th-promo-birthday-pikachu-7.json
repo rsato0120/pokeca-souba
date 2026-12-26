@@ -2,6 +2,21 @@
   "card_id": "anniv-25th-promo-birthday-pikachu-7",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 34000,
+      "high": 43000,
+      "avg": 36587,
+      "source": "snkrdunk",
+      "sample_count": 20,
+      "on_sale": 270,
+      "ask_low": 29000,
+      "ask_mid": 33990,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 87072,
+      "psa10_as_of": "2026-12-26"
+    },
+    {
       "date": "2026-12-26",
       "low": 33000,
       "high": 43000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 66297,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 45000,
-      "high": 60000,
-      "avg": 50414,
-      "source": "snkrdunk",
-      "sample_count": 21,
-      "on_sale": 317,
-      "ask_low": 32999,
-      "ask_mid": 35500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 67107,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 1,
     "2026-08-29": 1,
     "2026-08-28": 1,
     "2026-09-02": 1,
@@ -1420,12 +1419,12 @@
     "2026-12-18": 2,
     "2026-12-24": 1,
     "2026-12-26": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-27": 1
   },
   "psa10_sales_by_day": {
     "2026-08-29": 12,
     "2026-08-28": 19,
-    "2026-08-27": 1,
     "2026-09-03": 7,
     "2026-09-02": 5,
     "2026-09-01": 2,
@@ -1543,9 +1542,9 @@
     "2026-12-23": 11,
     "2026-12-24": 11,
     "2026-12-25": 14,
-    "2026-12-26": 1
+    "2026-12-26": 13
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 105721,
@@ -1558,7 +1557,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 33,
-    "updated_at": "2026-09-27"
+    "records": 34,
+    "updated_at": "2026-09-28"
   }
 }

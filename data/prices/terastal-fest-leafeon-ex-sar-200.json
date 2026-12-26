@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-leafeon-ex-sar-200",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 5000,
+      "high": 7800,
+      "avg": 6753,
+      "source": "snkrdunk",
+      "sample_count": 22,
+      "on_sale": 86,
+      "ask_low": 5800,
+      "ask_mid": 6789,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 22564,
+      "psa10_as_of": "2026-12-25"
+    },
+    {
       "date": "2026-12-26",
       "low": 5000,
       "high": 7800,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 14216,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 6500,
-      "high": 8000,
-      "avg": 7600,
-      "source": "snkrdunk",
-      "sample_count": 17,
-      "on_sale": 104,
-      "ask_low": 7000,
-      "ask_mid": 7250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 14219,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
     "2026-08-29": 1,
-    "2026-08-27": 1,
     "2026-08-28": 1,
     "2026-09-02": 1,
     "2026-09-01": 2,
@@ -1444,10 +1443,10 @@
     "2026-12-22": 1,
     "2026-12-24": 2,
     "2026-12-23": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-26": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 5,
     "2026-08-29": 20,
     "2026-08-28": 19,
     "2026-09-03": 13,
@@ -1563,7 +1562,7 @@
     "2026-12-24": 22,
     "2026-12-25": 3
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 19947,
@@ -1576,7 +1575,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 29,
-    "updated_at": "2026-09-27"
+    "records": 30,
+    "updated_at": "2026-09-28"
   }
 }

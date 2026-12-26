@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-pikachu-ex-sar",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 16000,
+      "high": 19999,
+      "avg": 18063,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 575,
+      "ask_low": 13000,
+      "ask_mid": 18225,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 43581,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-26",
       "low": 16000,
       "high": 20000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 42249,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 21900,
-      "high": 25000,
-      "avg": 23724,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 616,
-      "ask_low": 19999,
-      "ask_mid": 22250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 42148,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-27": 5,
     "2026-08-28": 2,
     "2026-08-29": 2,
     "2026-09-02": 5,
@@ -1468,10 +1467,10 @@
     "2026-12-21": 3,
     "2026-12-22": 2,
     "2026-12-24": 1,
-    "2026-12-25": 4
+    "2026-12-25": 4,
+    "2026-12-26": 4
   },
   "psa10_sales_by_day": {
-    "2026-08-27": 3,
     "2026-08-28": 55,
     "2026-08-29": 34,
     "2026-09-03": 36,
@@ -1592,9 +1591,10 @@
     "2026-12-23": 29,
     "2026-12-24": 30,
     "2026-12-25": 17,
-    "2026-12-26": 3
+    "2026-12-26": 9,
+    "2026-12-27": 3
   },
-  "sales_fetched_at": "2026-12-26",
+  "sales_fetched_at": "2026-12-27",
   "psa10_archived_extremes": {
     "high": {
       "value": 114319,
@@ -1602,12 +1602,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 42514,
-      "date": "2026-09-18",
+      "value": 42148,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 93,
-    "updated_at": "2026-09-27"
+    "records": 94,
+    "updated_at": "2026-09-28"
   }
 }
