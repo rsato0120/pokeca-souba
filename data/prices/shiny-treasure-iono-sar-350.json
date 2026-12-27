@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-iono-sar-350",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 4500,
+      "high": 6500,
+      "avg": 5561,
+      "source": "snkrdunk",
+      "sample_count": 11,
+      "on_sale": 111,
+      "ask_low": 4500,
+      "ask_mid": 5400,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 31036,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-27",
       "low": 4500,
       "high": 6500,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 28062,
       "psa10_as_of": "2026-09-24"
-    },
-    {
-      "date": "2026-09-24",
-      "low": 5500,
-      "high": 7200,
-      "avg": 6545,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "on_sale": 100,
-      "ask_low": 7000,
-      "ask_mid": 7000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 28062,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
@@ -1400,7 +1400,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-29": 11,
-    "2026-08-28": 2,
     "2026-09-02": 3,
     "2026-09-01": 6,
     "2026-08-31": 6,
@@ -1506,9 +1505,10 @@
     "2026-12-23": 22,
     "2026-12-24": 15,
     "2026-12-25": 4,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-28": 1
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 47040,
@@ -1516,12 +1516,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 28245,
-      "date": "2026-09-20",
+      "value": 28062,
+      "date": "2026-09-24",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 32,
-    "updated_at": "2026-09-23"
+    "records": 33,
+    "updated_at": "2026-09-24"
   }
 }

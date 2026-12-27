@@ -2,6 +2,21 @@
   "card_id": "inferno-x-mega-charizard-x-ex-sar",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 58000,
+      "high": 78000,
+      "avg": 69565,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 358,
+      "ask_low": 49999,
+      "ask_mid": 56750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 119206,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-27",
       "low": 58500,
       "high": 78000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 112701,
       "psa10_as_of": "2026-09-30"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 69999,
-      "high": 81200,
-      "avg": 74295,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 409,
-      "ask_low": 56000,
-      "ask_mid": 69500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 114293,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
-    "2026-08-28": 12,
     "2026-09-03": 9,
     "2026-09-02": 12,
     "2026-09-01": 9,
@@ -1473,11 +1472,10 @@
     "2026-12-24": 9,
     "2026-12-25": 3,
     "2026-12-26": 5,
-    "2026-12-27": 6
+    "2026-12-27": 10
   },
   "psa10_sales_by_day": {
     "2026-08-29": 29,
-    "2026-08-28": 20,
     "2026-09-03": 38,
     "2026-09-02": 50,
     "2026-09-01": 36,
@@ -1597,9 +1595,10 @@
     "2026-12-24": 22,
     "2026-12-25": 11,
     "2026-12-26": 9,
-    "2026-12-27": 2
+    "2026-12-27": 13,
+    "2026-12-28": 3
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 197836,
@@ -1612,7 +1611,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 93,
-    "updated_at": "2026-09-28"
+    "records": 94,
+    "updated_at": "2026-09-29"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-sylveon-ex-sar-212",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 10999,
+      "high": 13000,
+      "avg": 11805,
+      "source": "snkrdunk",
+      "sample_count": 26,
+      "on_sale": 183,
+      "ask_low": 13600,
+      "ask_mid": 13744,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 24675,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 10999,
       "high": 13000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 23859,
       "psa10_as_of": "2026-09-30"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 13000,
-      "high": 15980,
-      "avg": 14625,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 220,
-      "ask_low": 12500,
-      "ask_mid": 13250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 24388,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
@@ -1454,7 +1454,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-29": 14,
-    "2026-08-28": 18,
     "2026-09-03": 14,
     "2026-09-02": 8,
     "2026-09-01": 8,
@@ -1573,9 +1572,10 @@
     "2026-12-23": 21,
     "2026-12-24": 17,
     "2026-12-25": 18,
-    "2026-12-26": 22
+    "2026-12-26": 22,
+    "2026-12-27": 13
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 28942,
@@ -1588,7 +1588,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 30,
-    "updated_at": "2026-09-28"
+    "records": 31,
+    "updated_at": "2026-09-29"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-giratina-vstar-ur-261",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 23000,
+      "high": 31000,
+      "avg": 27828,
+      "source": "snkrdunk",
+      "sample_count": 18,
+      "on_sale": 69,
+      "ask_low": 24800,
+      "ask_mid": 27777,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 53184,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 23000,
       "high": 31000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 40415,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 27000,
-      "high": 31999,
-      "avg": 28768,
-      "source": "snkrdunk",
-      "sample_count": 23,
-      "on_sale": 120,
-      "ask_low": 29000,
-      "ask_mid": 30000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 40428,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
     "2026-08-29": 1,
-    "2026-08-28": 2,
     "2026-09-02": 1,
     "2026-09-04": 2,
     "2026-09-03": 1,
@@ -1430,7 +1429,6 @@
   },
   "psa10_sales_by_day": {
     "2026-08-29": 17,
-    "2026-08-28": 3,
     "2026-09-03": 6,
     "2026-09-02": 9,
     "2026-09-01": 7,
@@ -1548,9 +1546,9 @@
     "2026-12-24": 7,
     "2026-12-25": 6,
     "2026-12-26": 4,
-    "2026-12-27": 16
+    "2026-12-27": 19
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 52617,
@@ -1558,12 +1556,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 41703,
-      "date": "2026-09-28",
+      "value": 40428,
+      "date": "2026-09-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 37,
-    "updated_at": "2026-09-28"
+    "records": 38,
+    "updated_at": "2026-09-29"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-gengaa-ex-sar",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 26000,
+      "high": 29000,
+      "avg": 27399,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 385,
+      "ask_low": 22700,
+      "ask_mid": 24625,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 55950,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 26000,
       "high": 29000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 57621,
       "psa10_as_of": "2026-09-30"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 32800,
-      "high": 38000,
-      "avg": 34926,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 433,
-      "ask_low": 33000,
-      "ask_mid": 38666,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 58432,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
-    "2026-08-28": 4,
     "2026-08-29": 5,
     "2026-09-02": 15,
     "2026-09-01": 5,
@@ -1472,11 +1471,10 @@
     "2026-12-22": 2,
     "2026-12-24": 2,
     "2026-12-25": 1,
-    "2026-12-27": 2
+    "2026-12-27": 3
   },
   "psa10_sales_by_day": {
     "2026-08-29": 20,
-    "2026-08-28": 14,
     "2026-09-03": 47,
     "2026-09-02": 41,
     "2026-09-01": 22,
@@ -1596,9 +1594,9 @@
     "2026-12-24": 13,
     "2026-12-25": 9,
     "2026-12-26": 8,
-    "2026-12-27": 1
+    "2026-12-27": 7
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 110693,
@@ -1606,12 +1604,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 59196,
-      "date": "2026-09-24",
+      "value": 58432,
+      "date": "2026-09-29",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 93,
-    "updated_at": "2026-09-28"
+    "records": 94,
+    "updated_at": "2026-09-29"
   }
 }

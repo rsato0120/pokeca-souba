@@ -904,10 +904,20 @@
   ],
   "psa10_history": [
     {
+      "date": "2026-12-27",
+      "low": 0,
+      "high": 0,
+      "psa10": 21250,
+      "psa10_as_of": "2026-12-27",
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-26",
       "low": 0,
       "high": 0,
-      "psa10": 21682,
+      "psa10": 21169,
       "psa10_as_of": "2026-12-26",
       "source": "snkrdunk",
       "sample_count": 8,
@@ -917,10 +927,10 @@
       "date": "2026-12-25",
       "low": 0,
       "high": 0,
-      "psa10": 19355,
+      "psa10": 18688,
       "psa10_as_of": "2026-12-25",
       "source": "snkrdunk",
-      "sample_count": 11,
+      "sample_count": 8,
       "price_basis": "transaction_day"
     },
     {
@@ -937,10 +947,10 @@
       "date": "2026-12-23",
       "low": 0,
       "high": 0,
-      "psa10": 19308,
+      "psa10": 19285,
       "psa10_as_of": "2026-12-23",
       "source": "snkrdunk",
-      "sample_count": 12,
+      "sample_count": 13,
       "price_basis": "transaction_day"
     },
     {
@@ -1792,16 +1802,6 @@
       "source": "snkrdunk",
       "sample_count": 2,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-09-12",
-      "low": 0,
-      "high": 0,
-      "psa10": 17500,
-      "psa10_as_of": "2026-09-12",
-      "source": "snkrdunk",
-      "sample_count": 1,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -2526,7 +2526,8 @@
     "2026-12-23": 15,
     "2026-12-24": 9,
     "2026-12-25": 13,
-    "2026-12-26": 12
+    "2026-12-26": 12,
+    "2026-12-27": 4
   },
-  "sales_fetched_at": "2026-12-27"
+  "sales_fetched_at": "2026-12-28"
 }

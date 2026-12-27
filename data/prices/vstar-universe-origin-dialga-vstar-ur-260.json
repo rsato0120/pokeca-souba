@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-origin-dialga-vstar-ur-260",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 10000,
+      "high": 12900,
+      "avg": 11411,
+      "source": "snkrdunk",
+      "sample_count": 16,
+      "on_sale": 33,
+      "ask_low": 10899,
+      "ask_mid": 15450,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 27589,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 10499,
       "high": 12900,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 23957,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-27",
-      "low": 8500,
-      "high": 13000,
-      "avg": 11236,
-      "source": "snkrdunk",
-      "sample_count": 19,
-      "on_sale": 62,
-      "ask_low": 11500,
-      "ask_mid": 12250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 24347,
-      "psa10_as_of": "2026-09-27"
     }
   ],
   "sales_by_day": {
     "2026-08-29": 2,
-    "2026-08-28": 1,
     "2026-09-02": 1,
     "2026-09-04": 1,
     "2026-09-01": 1,
@@ -1407,11 +1406,11 @@
     "2026-12-23": 2,
     "2026-12-24": 3,
     "2026-12-25": 2,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-27": 3
   },
   "psa10_sales_by_day": {
     "2026-08-29": 16,
-    "2026-08-28": 1,
     "2026-09-02": 4,
     "2026-09-01": 6,
     "2026-08-31": 7,
@@ -1519,9 +1518,10 @@
     "2026-12-23": 27,
     "2026-12-24": 1,
     "2026-12-25": 3,
-    "2026-12-26": 4
+    "2026-12-26": 4,
+    "2026-12-27": 2
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 27748,
@@ -1529,12 +1529,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 24774,
-      "date": "2026-09-25",
+      "value": 24347,
+      "date": "2026-09-27",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 35,
-    "updated_at": "2026-09-26"
+    "records": 36,
+    "updated_at": "2026-09-27"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "tag-bolt-pikachu-zekrom-gx-sa-101",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 180000,
+      "high": 240000,
+      "avg": 205000,
+      "source": "snkrdunk",
+      "sample_count": 7,
+      "on_sale": 89,
+      "ask_low": 129999,
+      "ask_mid": 181500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 652610,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 180000,
       "high": 240000,
@@ -1332,24 +1347,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 764450
-    },
-    {
-      "date": "2026-09-17",
-      "low": 115000,
-      "high": 218000,
-      "avg": 194500,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 73,
-      "ask_low": 115000,
-      "ask_mid": 150000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 786450
     }
   ],
   "sales_by_day": {
-    "2026-08-28": 2,
     "2026-09-01": 1,
     "2026-08-31": 1,
     "2026-09-08": 2,
@@ -1400,10 +1400,9 @@
     "2026-12-22": 1,
     "2026-12-24": 1,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-28": 2,
     "2026-09-02": 1,
     "2026-09-04": 4,
     "2026-09-05": 5,
@@ -1496,9 +1495,10 @@
     "2026-12-23": 1,
     "2026-12-24": 4,
     "2026-12-25": 3,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 908585,
@@ -1511,7 +1511,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-07-18",
-    "records": 56,
-    "updated_at": "2026-09-16"
+    "records": 57,
+    "updated_at": "2026-09-17"
   }
 }

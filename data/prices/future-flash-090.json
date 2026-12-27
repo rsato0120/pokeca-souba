@@ -2,6 +2,16 @@
   "card_id": "future-flash-090",
   "history": [
     {
+      "date": "2026-12-27",
+      "low": 7000,
+      "high": 7000,
+      "avg": 7000,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-26",
       "low": 7000,
       "high": 7000,
@@ -907,10 +917,10 @@
       "date": "2026-12-23",
       "low": 0,
       "high": 0,
-      "psa10": 19450,
+      "psa10": 20800,
       "psa10_as_of": "2026-12-23",
       "source": "snkrdunk",
-      "sample_count": 2,
+      "sample_count": 3,
       "price_basis": "transaction_day"
     },
     {
@@ -1861,7 +1871,8 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-21": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 2,
@@ -2082,5 +2093,5 @@
     "2026-12-25": 3,
     "2026-12-26": 3
   },
-  "sales_fetched_at": "2026-12-27"
+  "sales_fetched_at": "2026-12-28"
 }

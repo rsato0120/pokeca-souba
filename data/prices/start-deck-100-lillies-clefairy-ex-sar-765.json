@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-lillies-clefairy-ex-sar-765",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 19800,
+      "high": 31111,
+      "avg": 27113,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 195,
+      "ask_low": 19999,
+      "ask_mid": 25500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 63820,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 21500,
       "high": 32000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 68605,
       "psa10_as_of": "2026-09-30"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 26666,
-      "high": 34000,
-      "avg": 30395,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 212,
-      "ask_low": 25000,
-      "ask_mid": 28750,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 70001,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
     "2026-08-29": 2,
-    "2026-08-28": 3,
     "2026-09-02": 12,
     "2026-09-01": 6,
     "2026-08-31": 5,
@@ -1473,11 +1472,12 @@
     "2026-12-23": 3,
     "2026-12-24": 2,
     "2026-12-25": 4,
-    "2026-12-26": 9
+    "2026-12-26": 9,
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
   "psa10_sales_by_day": {
     "2026-08-29": 8,
-    "2026-08-28": 5,
     "2026-09-02": 3,
     "2026-09-01": 2,
     "2026-08-31": 3,
@@ -1596,9 +1596,9 @@
     "2026-12-24": 12,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 166371,
@@ -1606,12 +1606,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 70143,
-      "date": "2026-09-28",
+      "value": 70001,
+      "date": "2026-09-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 41,
-    "updated_at": "2026-09-28"
+    "records": 42,
+    "updated_at": "2026-09-29"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-kairyuu-ex-mur",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 17000,
+      "high": 23000,
+      "avg": 20196,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 270,
+      "ask_low": 11500,
+      "ask_mid": 14028,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 55843,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-27",
       "low": 17000,
       "high": 23000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 54282,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 18000,
-      "high": 25000,
-      "avg": 22404,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 311,
-      "ask_low": 15000,
-      "ask_mid": 21450,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 54765,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
     "2026-08-29": 3,
-    "2026-08-28": 2,
     "2026-09-03": 5,
     "2026-09-02": 5,
     "2026-09-01": 4,
@@ -1468,11 +1467,11 @@
     "2026-12-24": 4,
     "2026-12-23": 3,
     "2026-12-25": 3,
-    "2026-12-26": 2
+    "2026-12-26": 2,
+    "2026-12-27": 1
   },
   "psa10_sales_by_day": {
     "2026-08-29": 7,
-    "2026-08-28": 8,
     "2026-09-03": 20,
     "2026-09-02": 14,
     "2026-09-01": 16,
@@ -1591,9 +1590,10 @@
     "2026-12-24": 3,
     "2026-12-26": 5,
     "2026-12-25": 3,
-    "2026-12-27": 4
+    "2026-12-27": 7,
+    "2026-12-28": 1
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 107643,
@@ -1601,12 +1601,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 55285,
-      "date": "2026-09-28",
+      "value": 54765,
+      "date": "2026-09-29",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 91,
-    "updated_at": "2026-09-28"
+    "records": 92,
+    "updated_at": "2026-09-29"
   }
 }

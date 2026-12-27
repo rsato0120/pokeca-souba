@@ -2,6 +2,21 @@
   "card_id": "crimson-haze-greninja-ex-sar-90",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 29000,
+      "high": 35000,
+      "avg": 29500,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 93,
+      "ask_low": 21000,
+      "ask_mid": 22000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 59261,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-27",
       "low": 29000,
       "high": 35000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 44918,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 26000,
-      "high": 42000,
-      "avg": 33024,
-      "source": "snkrdunk",
-      "sample_count": 5,
-      "on_sale": 103,
-      "ask_low": 19000,
-      "ask_mid": 27000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 44712,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
@@ -1401,7 +1401,6 @@
     "2026-12-21": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-28": 4,
     "2026-08-29": 2,
     "2026-09-02": 3,
     "2026-09-01": 2,
@@ -1515,9 +1514,9 @@
     "2026-12-24": 2,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 9
+    "2026-12-27": 11
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 61490,
@@ -1525,12 +1524,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 48160,
-      "date": "2026-09-26",
+      "value": 44712,
+      "date": "2026-09-29",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 24,
-    "updated_at": "2026-09-26"
+    "records": 25,
+    "updated_at": "2026-09-29"
   }
 }

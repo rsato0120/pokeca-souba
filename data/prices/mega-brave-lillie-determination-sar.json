@@ -2,6 +2,21 @@
   "card_id": "mega-brave-lillie-determination-sar",
   "history": [
     {
+      "date": "2026-12-28",
+      "low": 10500,
+      "high": 15500,
+      "avg": 13610,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 413,
+      "ask_low": 9000,
+      "ask_mid": 11000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 43458,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-27",
       "low": 13000,
       "high": 15500,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 44985,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-29",
-      "low": 14000,
-      "high": 16000,
-      "avg": 15020,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 408,
-      "ask_low": 12400,
-      "ask_mid": 12900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 44762,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
-    "2026-08-28": 5,
     "2026-08-29": 6,
     "2026-09-03": 13,
     "2026-09-02": 15,
@@ -1474,10 +1473,10 @@
     "2026-12-24": 3,
     "2026-12-25": 6,
     "2026-12-26": 3,
-    "2026-12-27": 1
+    "2026-12-27": 3,
+    "2026-12-28": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-28": 5,
     "2026-09-02": 9,
     "2026-09-01": 6,
     "2026-08-29": 3,
@@ -1596,9 +1595,10 @@
     "2026-12-24": 1,
     "2026-12-25": 3,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 2,
+    "2026-12-28": 1
   },
-  "sales_fetched_at": "2026-12-27",
+  "sales_fetched_at": "2026-12-28",
   "psa10_archived_extremes": {
     "high": {
       "value": 91184,
@@ -1606,12 +1606,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 45030,
-      "date": "2026-09-28",
+      "value": 44762,
+      "date": "2026-09-29",
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 93,
-    "updated_at": "2026-09-28"
+    "records": 94,
+    "updated_at": "2026-09-29"
   }
 }
