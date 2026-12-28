@@ -1,6 +1,6 @@
 {
   "product_id": "op05-135440",
-  "fetched_at": "2026-12-27T19:13:57.834Z",
+  "fetched_at": "2026-12-28T08:55:41.430Z",
   "history": [
     {
       "date": "2026-11-07",
@@ -770,6 +770,15 @@
   "complete": true,
   "psa10_history": [
     {
+      "date": "2026-12-28",
+      "avg": 9559,
+      "low": 9200,
+      "high": 9900,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "psa10": 9559
+    },
+    {
       "date": "2026-12-27",
       "avg": 9647,
       "low": 9400,
@@ -780,30 +789,30 @@
     },
     {
       "date": "2026-12-26",
-      "avg": 9931,
-      "low": 9600,
+      "avg": 9891,
+      "low": 9500,
       "high": 10000,
       "source": "snkrdunk",
-      "sample_count": 32,
-      "psa10": 9931
+      "sample_count": 34,
+      "psa10": 9891
     },
     {
       "date": "2026-12-25",
-      "avg": 9937,
+      "avg": 9939,
       "low": 9600,
-      "high": 10300,
+      "high": 10000,
       "source": "snkrdunk",
-      "sample_count": 30,
-      "psa10": 9937
+      "sample_count": 31,
+      "psa10": 9939
     },
     {
       "date": "2026-12-24",
-      "avg": 10244,
+      "avg": 10236,
       "low": 9700,
       "high": 10800,
       "source": "snkrdunk",
-      "sample_count": 32,
-      "psa10": 10244
+      "sample_count": 33,
+      "psa10": 10236
     },
     {
       "date": "2026-12-23",
@@ -1839,15 +1848,6 @@
       "source": "snkrdunk",
       "sample_count": 5,
       "psa10": 21440
-    },
-    {
-      "date": "2026-08-29",
-      "avg": 21550,
-      "low": 21000,
-      "high": 22300,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "psa10": 21550
     }
   ],
   "psa10_sales_by_day": {
@@ -1947,10 +1947,11 @@
     "2026-08-28": 5,
     "2026-08-29": 2,
     "2026-08-30": 3,
-    "2026-12-27": 7,
-    "2026-12-26": 2,
+    "2026-12-28": 3,
+    "2026-12-27": 5,
+    "2026-12-26": 3,
     "2026-12-25": 7,
-    "2026-12-24": 2,
+    "2026-12-24": 3,
     "2026-12-23": 5,
     "2026-12-22": 1,
     "2026-12-21": 5,
@@ -2073,9 +2074,9 @@
       "source": "snkrdunk"
     },
     "since": "2026-05-18",
-    "records": 94,
-    "updated_at": "2026-08-28"
+    "records": 95,
+    "updated_at": "2026-08-29"
   },
-  "psa10_fetched_at": "2026-12-27T19:24:11.728Z",
+  "psa10_fetched_at": "2026-12-28T09:13:26.238Z",
   "raw_archived_extremes": null
 }
