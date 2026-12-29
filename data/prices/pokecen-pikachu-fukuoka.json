@@ -2,6 +2,21 @@
   "card_id": "pokecen-pikachu-fukuoka",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 9300,
+      "high": 10752,
+      "avg": 9820,
+      "source": "snkrdunk",
+      "sample_count": 25,
+      "on_sale": 426,
+      "ask_low": 6500,
+      "ask_mid": 7375,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 20726,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-28",
       "low": 9200,
       "high": 10800,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 21447,
       "psa10_as_of": "2026-10-01"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 8400,
-      "high": 12500,
-      "avg": 10592,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 454,
-      "ask_low": 11500,
-      "ask_mid": 12250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 21807,
-      "psa10_as_of": "2026-09-30"
     }
   ],
   "sales_by_day": {
-    "2026-08-29": 1,
     "2026-09-03": 5,
     "2026-09-02": 8,
     "2026-09-01": 9,
@@ -1457,7 +1456,6 @@
     "2026-12-27": 2
   },
   "psa10_sales_by_day": {
-    "2026-08-29": 14,
     "2026-09-03": 108,
     "2026-09-02": 104,
     "2026-09-01": 48,
@@ -1578,9 +1576,9 @@
     "2026-12-25": 9,
     "2026-12-26": 8,
     "2026-12-27": 25,
-    "2026-12-28": 1
+    "2026-12-28": 22
   },
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 73750,
@@ -1588,12 +1586,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 22163,
-      "date": "2026-09-29",
+      "value": 21807,
+      "date": "2026-09-30",
       "source": "snkrdunk"
     },
     "since": "2026-06-26",
-    "records": 91,
-    "updated_at": "2026-09-29"
+    "records": 92,
+    "updated_at": "2026-09-30"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "mega-symphonia-acerola-mischief-sar-90",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 2000,
+      "high": 3500,
+      "avg": 3286,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 133,
+      "ask_low": 3199,
+      "ask_mid": 3750,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 19445,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-28",
       "low": 2000,
       "high": 3500,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 14719,
       "psa10_as_of": "2026-10-01"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 2999,
-      "high": 3650,
-      "avg": 3275,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 161,
-      "ask_low": 3000,
-      "ask_mid": 3200,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 15190,
-      "psa10_as_of": "2026-09-30"
     }
   ],
   "sales_by_day": {
-    "2026-08-29": 2,
     "2026-09-02": 4,
     "2026-09-01": 3,
     "2026-09-03": 2,
@@ -1464,10 +1463,10 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 3
+    "2026-12-27": 3,
+    "2026-12-28": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-29": 1,
     "2026-09-03": 4,
     "2026-09-02": 6,
     "2026-09-01": 6,
@@ -1571,9 +1570,10 @@
     "2026-12-23": 22,
     "2026-12-24": 2,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 10
   },
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 24153,
@@ -1581,12 +1581,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 16541,
-      "date": "2026-09-29",
+      "value": 15190,
+      "date": "2026-09-30",
       "source": "snkrdunk"
     },
     "since": "2026-08-14",
-    "records": 43,
-    "updated_at": "2026-09-29"
+    "records": 44,
+    "updated_at": "2026-09-30"
   }
 }

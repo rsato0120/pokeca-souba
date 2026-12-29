@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-pikachu-ex-sar-764",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 72000,
+      "high": 94800,
+      "avg": 85224,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 293,
+      "ask_low": 63000,
+      "ask_mid": 74500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 172503,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-28",
       "low": 78000,
       "high": 94800,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 205442,
       "psa10_as_of": "2026-10-01"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 76543,
-      "high": 105555,
-      "avg": 95862,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 350,
-      "ask_low": 68686,
-      "ask_mid": 75250,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 206155,
-      "psa10_as_of": "2026-09-30"
     }
   ],
   "sales_by_day": {
-    "2026-08-29": 5,
     "2026-09-03": 26,
     "2026-09-02": 20,
     "2026-09-01": 10,
@@ -1473,10 +1472,10 @@
     "2026-12-25": 9,
     "2026-12-26": 8,
     "2026-12-27": 10,
-    "2026-12-28": 2
+    "2026-12-28": 7,
+    "2026-12-29": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-29": 2,
     "2026-09-03": 9,
     "2026-09-02": 13,
     "2026-09-01": 9,
@@ -1597,9 +1596,9 @@
     "2026-12-25": 14,
     "2026-12-26": 15,
     "2026-12-27": 6,
-    "2026-12-28": 5
+    "2026-12-28": 9
   },
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 432174,
@@ -1607,12 +1606,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 208258,
-      "date": "2026-09-29",
+      "value": 206155,
+      "date": "2026-09-30",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 42,
-    "updated_at": "2026-09-29"
+    "records": 43,
+    "updated_at": "2026-09-30"
   }
 }

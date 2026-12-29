@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-pikachu-ex-sar",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 16000,
+      "high": 20000,
+      "avg": 18485,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 579,
+      "ask_low": 13000,
+      "ask_mid": 18225,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 41910,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-28",
       "low": 16000,
       "high": 20777,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 41350,
       "psa10_as_of": "2026-10-01"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 21800,
-      "high": 25000,
-      "avg": 22877,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 625,
-      "ask_low": 18999,
-      "ask_mid": 21900,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 41675,
-      "psa10_as_of": "2026-09-30"
     }
   ],
   "sales_by_day": {
-    "2026-08-29": 2,
     "2026-09-02": 5,
     "2026-09-01": 6,
     "2026-08-31": 6,
@@ -1469,10 +1468,10 @@
     "2026-12-25": 4,
     "2026-12-26": 4,
     "2026-12-27": 1,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-29": 1
   },
   "psa10_sales_by_day": {
-    "2026-08-29": 34,
     "2026-09-03": 36,
     "2026-09-02": 20,
     "2026-09-01": 16,
@@ -1593,9 +1592,10 @@
     "2026-12-25": 17,
     "2026-12-26": 9,
     "2026-12-27": 17,
-    "2026-12-28": 13
+    "2026-12-28": 21,
+    "2026-12-29": 1
   },
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "psa10_archived_extremes": {
     "high": {
       "value": 114319,
@@ -1603,12 +1603,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 42148,
-      "date": "2026-09-28",
+      "value": 41675,
+      "date": "2026-09-30",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 95,
-    "updated_at": "2026-09-29"
+    "records": 96,
+    "updated_at": "2026-09-30"
   }
 }

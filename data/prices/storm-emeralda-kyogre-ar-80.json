@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-kyogre-ar-80",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 1000,
+      "high": 2500,
+      "avg": 1563,
+      "source": "snkrdunk",
+      "sample_count": 19,
+      "on_sale": 97,
+      "ask_low": 1000,
+      "ask_mid": 1000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 17872,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-28",
       "low": 1000,
       "high": 2500,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 35000,
       "psa10_as_of": "2026-09-28"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 1000,
-      "high": 1178,
-      "avg": 1178,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 95,
-      "ask_low": 1000,
-      "ask_mid": 1000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 35000,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
-    "2026-08-29": 8,
     "2026-09-02": 9,
     "2026-09-01": 12,
     "2026-08-31": 13,
@@ -1439,9 +1438,10 @@
     "2026-12-11": 1,
     "2026-12-16": 1,
     "2026-12-17": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "psa10_sales_by_day": {
     "2026-09-28": 1,
     "2026-09-29": 1,
@@ -1466,7 +1466,8 @@
     "2026-12-08": 2,
     "2026-12-20": 1,
     "2026-12-21": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1480,7 +1481,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-09-28",
-    "records": 2,
-    "updated_at": "2026-09-29"
+    "records": 3,
+    "updated_at": "2026-09-30"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "30th-celebration-142",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 14700,
+      "high": 15900,
+      "avg": 15327,
+      "source": "snkrdunk",
+      "sample_count": 39,
+      "on_sale": 457,
+      "ask_low": 13000,
+      "ask_mid": 15000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 34106,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-28",
       "low": 13999,
       "high": 16423,
@@ -1335,24 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 21000,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 19500,
-      "high": 21850,
-      "avg": 20359,
-      "source": "snkrdunk",
-      "sample_count": 105,
-      "on_sale": 244,
-      "ask_low": 17999,
-      "ask_mid": 18000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 21000,
-      "psa10_as_of": "2026-09-27"
     }
   ],
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "sales_by_day": {
     "2026-09-16": 464,
     "2026-09-15": 54,
@@ -1459,7 +1459,8 @@
     "2026-12-25": 37,
     "2026-12-26": 37,
     "2026-12-27": 34,
-    "2026-12-28": 17
+    "2026-12-28": 36,
+    "2026-12-29": 3
   },
   "psa10_sales_by_day": {
     "2026-09-21": 1,
@@ -1534,7 +1535,8 @@
     "2026-12-25": 56,
     "2026-12-26": 35,
     "2026-12-27": 39,
-    "2026-12-28": 51
+    "2026-12-28": 80,
+    "2026-12-29": 4
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1548,7 +1550,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-09-21",
-    "records": 9,
-    "updated_at": "2026-09-29"
+    "records": 10,
+    "updated_at": "2026-09-30"
   }
 }

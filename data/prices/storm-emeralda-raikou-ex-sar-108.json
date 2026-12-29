@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-raikou-ex-sar-108",
   "history": [
     {
+      "date": "2026-12-29",
+      "low": 3000,
+      "high": 4100,
+      "avg": 3634,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "on_sale": 57,
+      "ask_low": 3000,
+      "ask_mid": 3600,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 20064,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-28",
       "low": 3500,
       "high": 4150,
@@ -1315,24 +1330,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": null
-    },
-    {
-      "date": "2026-09-30",
-      "low": 3499,
-      "high": 4000,
-      "avg": 3683,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 63,
-      "ask_low": 3799,
-      "ask_mid": 4150,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": null
     }
   ],
   "sales_by_day": {
-    "2026-08-29": 2,
     "2026-09-02": 7,
     "2026-09-01": 4,
     "2026-08-31": 5,
@@ -1448,9 +1448,10 @@
     "2026-12-23": 3,
     "2026-12-22": 1,
     "2026-12-24": 1,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 3
   },
-  "sales_fetched_at": "2026-12-28",
+  "sales_fetched_at": "2026-12-29",
   "psa10_sales_by_day": {
     "2026-10-20": 1,
     "2026-10-21": 3,
@@ -1494,6 +1495,7 @@
     "2026-12-18": 2,
     "2026-12-23": 5,
     "2026-12-24": 1,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 2
   }
 }
