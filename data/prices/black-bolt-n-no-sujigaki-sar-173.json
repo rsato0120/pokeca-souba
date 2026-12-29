@@ -2,6 +2,21 @@
   "card_id": "black-bolt-n-no-sujigaki-sar-173",
   "history": [
     {
+      "date": "2026-12-30",
+      "low": 4400,
+      "high": 4672,
+      "avg": 4672,
+      "source": "snkrdunk",
+      "sample_count": 6,
+      "on_sale": 44,
+      "ask_low": 4000,
+      "ask_mid": 5250,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 23500,
+      "psa10_as_of": "2026-12-27"
+    },
+    {
       "date": "2026-12-29",
       "low": 4400,
       "high": 4648,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 16932,
       "psa10_as_of": "2026-09-26"
-    },
-    {
-      "date": "2026-09-25",
-      "low": 4700,
-      "high": 4900,
-      "avg": 4820,
-      "source": "snkrdunk",
-      "sample_count": 5,
-      "on_sale": 59,
-      "ask_low": 4200,
-      "ask_mid": 4400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 17147,
-      "psa10_as_of": "2026-09-24"
     }
   ],
   "sales_by_day": {
@@ -1453,7 +1453,7 @@
     "2026-12-25": 2,
     "2026-12-27": 5
   },
-  "sales_fetched_at": "2026-12-29",
+  "sales_fetched_at": "2026-12-30",
   "psa10_archived_extremes": {
     "high": {
       "value": 22002,
@@ -1461,12 +1461,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 17377,
-      "date": "2026-09-24",
+      "value": 17147,
+      "date": "2026-09-25",
       "source": "snkrdunk"
     },
     "since": "2026-07-21",
-    "records": 61,
-    "updated_at": "2026-09-24"
+    "records": 62,
+    "updated_at": "2026-09-25"
   }
 }

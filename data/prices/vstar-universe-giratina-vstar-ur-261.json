@@ -2,6 +2,21 @@
   "card_id": "vstar-universe-giratina-vstar-ur-261",
   "history": [
     {
+      "date": "2026-12-30",
+      "low": 23000,
+      "high": 32000,
+      "avg": 28071,
+      "source": "snkrdunk",
+      "sample_count": 17,
+      "on_sale": 78,
+      "ask_low": 27000,
+      "ask_mid": 29500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 52712,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-29",
       "low": 23000,
       "high": 32000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 39797,
       "psa10_as_of": "2026-10-02"
-    },
-    {
-      "date": "2026-10-01",
-      "low": 27000,
-      "high": 31800,
-      "avg": 28303,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 112,
-      "ask_low": 29000,
-      "ask_mid": 30000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 39706,
-      "psa10_as_of": "2026-10-01"
     }
   ],
   "sales_by_day": {
@@ -1425,14 +1425,14 @@
     "2026-12-24": 1,
     "2026-12-25": 2,
     "2026-12-26": 1,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-29": 2
   },
   "psa10_sales_by_day": {
     "2026-09-03": 6,
     "2026-09-02": 9,
     "2026-09-01": 7,
     "2026-08-31": 8,
-    "2026-08-30": 6,
     "2026-09-04": 6,
     "2026-09-05": 4,
     "2026-09-08": 7,
@@ -1546,9 +1546,10 @@
     "2026-12-25": 6,
     "2026-12-26": 4,
     "2026-12-27": 19,
-    "2026-12-28": 16
+    "2026-12-28": 16,
+    "2026-12-29": 3
   },
-  "sales_fetched_at": "2026-12-29",
+  "sales_fetched_at": "2026-12-30",
   "psa10_archived_extremes": {
     "high": {
       "value": 52617,
@@ -1556,12 +1557,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 40415,
-      "date": "2026-09-30",
+      "value": 39706,
+      "date": "2026-10-01",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 39,
-    "updated_at": "2026-09-30"
+    "records": 40,
+    "updated_at": "2026-10-01"
   }
 }

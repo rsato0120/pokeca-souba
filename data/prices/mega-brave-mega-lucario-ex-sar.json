@@ -2,6 +2,21 @@
   "card_id": "mega-brave-mega-lucario-ex-sar",
   "history": [
     {
+      "date": "2026-12-30",
+      "low": 4700,
+      "high": 5500,
+      "avg": 5072,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "on_sale": 167,
+      "ask_low": 4700,
+      "ask_mid": 5000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 14543,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-29",
       "low": 4700,
       "high": 5500,
@@ -1335,28 +1350,12 @@
       "on_sale_source": "snkrdunk",
       "psa10": 16688,
       "psa10_as_of": "2026-10-01"
-    },
-    {
-      "date": "2026-10-01",
-      "low": 5900,
-      "high": 6200,
-      "avg": 5993,
-      "source": "snkrdunk",
-      "sample_count": 32,
-      "on_sale": 178,
-      "ask_low": 5800,
-      "ask_mid": 5850,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 16651,
-      "psa10_as_of": "2026-09-30"
     }
   ],
   "sales_by_day": {
     "2026-09-02": 4,
     "2026-09-01": 3,
     "2026-08-31": 3,
-    "2026-08-30": 4,
     "2026-09-03": 3,
     "2026-09-04": 3,
     "2026-09-05": 3,
@@ -1474,7 +1473,6 @@
     "2026-09-02": 24,
     "2026-09-01": 15,
     "2026-08-31": 18,
-    "2026-08-30": 18,
     "2026-09-03": 16,
     "2026-09-04": 7,
     "2026-09-05": 7,
@@ -1591,9 +1589,10 @@
     "2026-12-25": 8,
     "2026-12-26": 14,
     "2026-12-27": 21,
-    "2026-12-28": 21
+    "2026-12-28": 21,
+    "2026-12-29": 15
   },
-  "sales_fetched_at": "2026-12-29",
+  "sales_fetched_at": "2026-12-30",
   "psa10_archived_extremes": {
     "high": {
       "value": 25094,
@@ -1606,7 +1605,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-24",
-    "records": 94,
-    "updated_at": "2026-09-30"
+    "records": 95,
+    "updated_at": "2026-10-01"
   }
 }

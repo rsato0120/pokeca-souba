@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-n-no-zoroaaku-ex-sar",
   "history": [
     {
+      "date": "2026-12-30",
+      "low": 4500,
+      "high": 5800,
+      "avg": 5238,
+      "source": "snkrdunk",
+      "sample_count": 18,
+      "on_sale": 90,
+      "ask_low": 5800,
+      "ask_mid": 5800,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 14113,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-29",
       "low": 4500,
       "high": 5888,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 10742,
       "psa10_as_of": "2026-10-02"
-    },
-    {
-      "date": "2026-10-01",
-      "low": 5150,
-      "high": 6000,
-      "avg": 5519,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 131,
-      "ask_low": 5400,
-      "ask_mid": 5600,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 10794,
-      "psa10_as_of": "2026-10-01"
     }
   ],
   "sales_by_day": {
@@ -1435,13 +1435,12 @@
     "2026-12-18": 1,
     "2026-12-27": 4,
     "2026-12-29": 1,
-    "2026-12-28": 1
+    "2026-12-28": 4
   },
   "psa10_sales_by_day": {
     "2026-09-02": 18,
     "2026-09-01": 10,
     "2026-08-31": 12,
-    "2026-08-30": 13,
     "2026-09-03": 25,
     "2026-09-04": 17,
     "2026-09-05": 14,
@@ -1559,9 +1558,9 @@
     "2026-12-27": 12,
     "2026-12-26": 11,
     "2026-12-28": 20,
-    "2026-12-29": 1
+    "2026-12-29": 20
   },
-  "sales_fetched_at": "2026-12-29",
+  "sales_fetched_at": "2026-12-30",
   "psa10_archived_extremes": {
     "high": {
       "value": 21487,
@@ -1569,12 +1568,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 10944,
-      "date": "2026-09-30",
+      "value": 10794,
+      "date": "2026-10-01",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 95,
-    "updated_at": "2026-09-30"
+    "records": 96,
+    "updated_at": "2026-10-01"
   }
 }
