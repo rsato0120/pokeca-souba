@@ -1,6 +1,6 @@
 {
   "product_id": "op05-135442",
-  "fetched_at": "2026-12-29T09:01:01.373Z",
+  "fetched_at": "2026-12-29T21:40:47.120Z",
   "history": [
     {
       "date": "2026-10-10",
@@ -218,13 +218,31 @@
   "complete": true,
   "psa10_history": [
     {
-      "date": "2026-12-28",
-      "avg": 34802,
+      "date": "2026-12-30",
+      "avg": 34429,
+      "low": 32000,
+      "high": 36900,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": 34429
+    },
+    {
+      "date": "2026-12-29",
+      "avg": 34657,
       "low": 32500,
-      "high": 36999,
+      "high": 36900,
       "source": "snkrdunk",
       "sample_count": 31,
-      "psa10": 34802
+      "psa10": 34657
+    },
+    {
+      "date": "2026-12-28",
+      "avg": 34779,
+      "low": 32000,
+      "high": 37000,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": 34779
     },
     {
       "date": "2026-12-27",
@@ -1278,24 +1296,6 @@
       "source": "snkrdunk",
       "sample_count": 10,
       "psa10": 60005
-    },
-    {
-      "date": "2026-05-26",
-      "avg": 59265,
-      "low": 53000,
-      "high": 65000,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "psa10": 59265
-    },
-    {
-      "date": "2026-05-25",
-      "avg": 50607,
-      "low": 47990,
-      "high": 53000,
-      "source": "snkrdunk",
-      "sample_count": 10,
-      "psa10": 50607
     }
   ],
   "psa10_sales_by_day": {
@@ -1356,8 +1356,9 @@
     "2026-08-20": 1,
     "2026-08-27": 1,
     "2026-08-30": 2,
+    "2026-12-30": 1,
+    "2026-12-29": 3,
     "2026-12-28": 1,
-    "2026-12-27": 1,
     "2026-12-26": 1,
     "2026-12-23": 3,
     "2026-12-22": 3,
@@ -1409,8 +1410,8 @@
   },
   "psa10_archived_extremes": {
     "high": {
-      "value": 49833,
-      "date": "2026-05-21",
+      "value": 59265,
+      "date": "2026-05-26",
       "source": "snkrdunk"
     },
     "low": {
@@ -1419,9 +1420,9 @@
       "source": "snkrdunk"
     },
     "since": "2026-05-19",
-    "records": 4,
-    "updated_at": "2026-05-24"
+    "records": 6,
+    "updated_at": "2026-05-26"
   },
-  "psa10_fetched_at": "2026-12-29T09:14:48.639Z",
+  "psa10_fetched_at": "2026-12-29T21:54:12.878Z",
   "raw_archived_extremes": null
 }
