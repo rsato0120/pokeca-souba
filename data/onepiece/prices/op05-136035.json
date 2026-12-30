@@ -1,7 +1,15 @@
 {
   "product_id": "op05-136035",
-  "fetched_at": "2026-12-29T21:40:34.720Z",
+  "fetched_at": "2026-12-30T08:44:33.072Z",
   "history": [
+    {
+      "date": "2026-12-30",
+      "avg": 42775,
+      "low": 39000,
+      "high": 47000,
+      "source": "snkrdunk",
+      "sample_count": 17
+    },
     {
       "date": "2026-12-29",
       "avg": 43098,
@@ -953,14 +961,6 @@
       "high": 55556,
       "source": "snkrdunk",
       "sample_count": 4
-    },
-    {
-      "date": "2026-05-24",
-      "avg": 51660,
-      "low": 51500,
-      "high": 51980,
-      "source": "snkrdunk",
-      "sample_count": 3
     }
   ],
   "sales_by_day": {
@@ -1022,6 +1022,7 @@
     "2026-08-28": 2,
     "2026-08-29": 1,
     "2026-08-30": 1,
+    "2026-12-30": 1,
     "2026-12-29": 1,
     "2026-12-21": 1,
     "2026-12-14": 1,
@@ -1067,8 +1068,8 @@
   "complete": true,
   "raw_archived_extremes": {
     "high": {
-      "value": 50624,
-      "date": "2026-05-21",
+      "value": 51660,
+      "date": "2026-05-24",
       "source": "snkrdunk"
     },
     "low": {
@@ -1077,7 +1078,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-05-15",
-    "records": 5,
-    "updated_at": "2026-05-23"
+    "records": 6,
+    "updated_at": "2026-05-24"
   }
 }
