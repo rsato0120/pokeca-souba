@@ -2,6 +2,21 @@
   "card_id": "vmax-climax-rayquaza-vmax-csr-252",
   "history": [
     {
+      "date": "2026-12-31",
+      "low": 9000,
+      "high": 15000,
+      "avg": 13438,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 127,
+      "ask_low": 8900,
+      "ask_mid": 14167,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 35500,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-30",
       "low": 9000,
       "high": 15000,
@@ -1327,24 +1342,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 30793
-    },
-    {
-      "date": "2026-09-12",
-      "low": 15000,
-      "high": 23000,
-      "avg": 18562,
-      "source": "snkrdunk",
-      "sample_count": 13,
-      "on_sale": 192,
-      "ask_low": 13000,
-      "ask_mid": 14500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 31785
     }
   ],
   "sales_by_day": {
-    "2026-08-31": 1,
     "2026-09-03": 1,
     "2026-09-04": 2,
     "2026-09-05": 1,
@@ -1376,12 +1376,12 @@
     "2026-12-23": 1,
     "2026-12-26": 1,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-30": 1
   },
   "psa10_sales_by_day": {
     "2026-09-02": 22,
     "2026-09-01": 17,
-    "2026-08-31": 4,
     "2026-09-03": 12,
     "2026-09-04": 6,
     "2026-09-05": 1,
@@ -1495,7 +1495,7 @@
     "2026-12-28": 5,
     "2026-12-29": 5
   },
-  "sales_fetched_at": "2026-12-30",
+  "sales_fetched_at": "2026-12-31",
   "psa10_archived_extremes": {
     "high": {
       "value": 62059,
@@ -1508,7 +1508,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 20,
-    "updated_at": "2026-09-11"
+    "records": 21,
+    "updated_at": "2026-09-12"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "shiny-treasure-mimikyu-ar-341",
   "history": [
     {
+      "date": "2026-12-31",
+      "low": 3300,
+      "high": 5000,
+      "avg": 4035,
+      "source": "snkrdunk",
+      "sample_count": 8,
+      "on_sale": 22,
+      "ask_low": 2200,
+      "ask_mid": 2640,
+      "ask_source": "mercari",
+      "on_sale_source": "snkrdunk",
+      "psa10": 13764,
+      "psa10_as_of": "2026-12-30"
+    },
+    {
       "date": "2026-12-30",
       "low": 3300,
       "high": 5000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 13557,
       "psa10_as_of": "2026-09-30"
-    },
-    {
-      "date": "2026-09-30",
-      "low": 1700,
-      "high": 3500,
-      "avg": 2575,
-      "source": "snkrdunk",
-      "sample_count": 4,
-      "on_sale": 29,
-      "ask_low": 3400,
-      "ask_mid": 3450,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 13422,
-      "psa10_as_of": "2026-09-29"
     }
   ],
   "sales_by_day": {
     "2026-09-01": 1,
-    "2026-08-31": 1,
     "2026-09-11": 1,
     "2026-09-12": 1,
     "2026-09-23": 1,
@@ -1395,7 +1394,6 @@
   "psa10_sales_by_day": {
     "2026-09-02": 3,
     "2026-09-01": 11,
-    "2026-08-31": 10,
     "2026-09-05": 1,
     "2026-09-06": 1,
     "2026-09-09": 1,
@@ -1484,9 +1482,10 @@
     "2026-12-26": 4,
     "2026-12-27": 6,
     "2026-12-28": 4,
-    "2026-12-29": 3
+    "2026-12-29": 3,
+    "2026-12-30": 1
   },
-  "sales_fetched_at": "2026-12-30",
+  "sales_fetched_at": "2026-12-31",
   "psa10_archived_extremes": {
     "high": {
       "value": 14525,
@@ -1499,7 +1498,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 38,
-    "updated_at": "2026-09-29"
+    "records": 39,
+    "updated_at": "2026-09-30"
   }
 }

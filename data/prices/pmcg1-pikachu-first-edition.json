@@ -2,6 +2,16 @@
   "card_id": "pmcg1-pikachu-first-edition",
   "history": [
     {
+      "date": "2026-12-30",
+      "low": 87000,
+      "high": 90000,
+      "avg": 88500,
+      "source": "snkrdunk",
+      "sample_count": 2,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-26",
       "low": 50000,
       "high": 50000,
@@ -208,7 +218,8 @@
     "2026-11-17": 1,
     "2026-11-18": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-30": 2
   },
   "psa10_sales_by_day": {
     "2026-08-14": 1,
@@ -217,5 +228,5 @@
     "2025-07-10": 1,
     "2025-06-25": 1
   },
-  "sales_fetched_at": "2026-12-30"
+  "sales_fetched_at": "2026-12-31"
 }
