@@ -2,6 +2,17 @@
   "card_id": "box-white_flare",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 20600,
+      "high": 21499,
+      "avg": 21000,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "psa10": null,
+      "on_sale": 258,
+      "on_sale_source": "snkrdunk"
+    },
+    {
       "date": "2026-12-30",
       "low": 20600,
       "high": 21499,
@@ -1031,23 +1042,9 @@
       "ask_low": 10700,
       "ask_mid": 19900,
       "psa10": null
-    },
-    {
-      "date": "2026-09-19",
-      "low": 20698,
-      "high": 22000,
-      "avg": 21349,
-      "source": "mercari",
-      "sold_total": 2262,
-      "oldest_sale_days": 47,
-      "on_sale": 45,
-      "ask_low": 11111,
-      "ask_mid": 19999,
-      "psa10": null
     }
   ],
   "sales_by_day": {
-    "2026-09-01": 12,
     "2026-09-02": 22,
     "2026-09-03": 23,
     "2026-09-05": 24,
@@ -1166,7 +1163,8 @@
     "2026-12-27": 3,
     "2026-12-29": 21,
     "2026-12-28": 4,
-    "2026-12-30": 20
+    "2026-12-30": 20,
+    "2026-12-31": 1
   },
-  "sales_fetched_at": "2026-12-31"
+  "sales_fetched_at": "2027-01-01"
 }

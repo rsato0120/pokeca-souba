@@ -2,6 +2,21 @@
   "card_id": "inferno-x-oricorio-ex-sar",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 2000,
+      "high": 4000,
+      "avg": 3908,
+      "source": "snkrdunk",
+      "sample_count": 13,
+      "on_sale": 191,
+      "ask_low": 2299,
+      "ask_mid": 3150,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10246,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 2000,
       "high": 4000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 9335,
       "psa10_as_of": "2026-10-04"
-    },
-    {
-      "date": "2026-10-03",
-      "low": 3500,
-      "high": 4053,
-      "avg": 4053,
-      "source": "snkrdunk",
-      "sample_count": 22,
-      "on_sale": 211,
-      "ask_low": 3200,
-      "ask_mid": 3350,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 9393,
-      "psa10_as_of": "2026-10-03"
     }
   ],
   "sales_by_day": {
@@ -1422,11 +1422,11 @@
     "2026-12-19": 1,
     "2026-12-23": 1,
     "2026-12-24": 1,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 1
   },
   "psa10_sales_by_day": {
     "2026-09-02": 10,
-    "2026-09-01": 8,
     "2026-09-03": 11,
     "2026-09-04": 16,
     "2026-09-05": 15,
@@ -1544,9 +1544,9 @@
     "2026-12-28": 13,
     "2026-12-29": 12,
     "2026-12-30": 2,
-    "2026-12-31": 2
+    "2026-12-31": 5
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 24781,
@@ -1554,12 +1554,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 9425,
-      "date": "2026-09-15",
+      "value": 9393,
+      "date": "2026-10-03",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 95,
-    "updated_at": "2026-10-02"
+    "records": 96,
+    "updated_at": "2026-10-03"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "30th-premium-deck-044",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 6900,
+      "high": 9800,
+      "avg": 8599,
+      "source": "snkrdunk",
+      "sample_count": 35,
+      "on_sale": 211,
+      "ask_low": 6999,
+      "ask_mid": 8500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 27670,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 6880,
       "high": 9800,
@@ -1328,23 +1343,9 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": null
-    },
-    {
-      "date": "2026-10-03",
-      "low": 10500,
-      "high": 13499,
-      "avg": 12089,
-      "source": "snkrdunk",
-      "sample_count": 48,
-      "on_sale": 106,
-      "ask_low": 10399,
-      "ask_mid": 10400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": null
     }
   ],
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "sales_by_day": {
     "2026-09-16": 91,
     "2026-09-15": 4,
@@ -1453,7 +1454,8 @@
     "2026-12-28": 9,
     "2026-12-29": 13,
     "2026-12-30": 10,
-    "2026-12-31": 3
+    "2026-12-31": 7,
+    "2027-01-01": 1
   },
   "psa10_sales_by_day": {
     "2026-10-11": 1,
@@ -1526,6 +1528,6 @@
     "2026-12-28": 79,
     "2026-12-29": 81,
     "2026-12-30": 27,
-    "2026-12-31": 18
+    "2026-12-31": 25
   }
 }

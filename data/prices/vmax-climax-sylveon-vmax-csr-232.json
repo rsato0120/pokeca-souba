@@ -2,6 +2,21 @@
   "card_id": "vmax-climax-sylveon-vmax-csr-232",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 5500,
+      "high": 8700,
+      "avg": 7043,
+      "source": "snkrdunk",
+      "sample_count": 7,
+      "on_sale": 36,
+      "ask_low": 8000,
+      "ask_mid": 8500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 37399,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 5500,
       "high": 8700,
@@ -1302,17 +1317,6 @@
       "ask_low": 7999,
       "ask_mid": 9999,
       "psa10": 28624
-    },
-    {
-      "date": "2026-08-24",
-      "low": 9090,
-      "high": 11110,
-      "avg": 10100,
-      "source": "snkrdunk",
-      "sample_count": 9,
-      "ask_low": 7999,
-      "ask_mid": 9999,
-      "psa10": 30407
     }
   ],
   "sales_by_day": {
@@ -1341,11 +1345,11 @@
     "2026-12-26": 1,
     "2026-12-27": 1,
     "2026-12-29": 1,
-    "2026-12-30": 2
+    "2026-12-30": 2,
+    "2026-12-31": 2
   },
   "psa10_sales_by_day": {
     "2026-09-02": 2,
-    "2026-09-01": 1,
     "2026-09-03": 8,
     "2026-09-04": 6,
     "2026-09-05": 5,
@@ -1442,7 +1446,7 @@
     "2026-12-30": 11,
     "2026-12-31": 3
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 30816,
@@ -1450,12 +1454,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 30533,
-      "date": "2026-08-22",
+      "value": 30407,
+      "date": "2026-08-24",
       "source": "snkrdunk"
     },
     "since": "2026-08-19",
-    "records": 4,
-    "updated_at": "2026-08-22"
+    "records": 5,
+    "updated_at": "2026-08-24"
   }
 }

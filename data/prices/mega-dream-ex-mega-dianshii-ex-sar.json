@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-mega-dianshii-ex-sar",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 1950,
+      "high": 3000,
+      "avg": 2342,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 45,
+      "ask_low": 1999,
+      "ask_mid": 2349,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5025,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 1950,
       "high": 3000,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 6182,
       "psa10_as_of": "2026-10-03"
-    },
-    {
-      "date": "2026-10-03",
-      "low": 1600,
-      "high": 2000,
-      "avg": 1824,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "on_sale": 56,
-      "ask_low": 1700,
-      "ask_mid": 2200,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 6205,
-      "psa10_as_of": "2026-10-02"
     }
   ],
   "sales_by_day": {
-    "2026-09-01": 1,
     "2026-09-05": 1,
     "2026-09-11": 1,
     "2026-09-13": 2,
@@ -1397,7 +1396,6 @@
   "psa10_sales_by_day": {
     "2026-09-03": 3,
     "2026-09-02": 4,
-    "2026-09-01": 1,
     "2026-09-04": 8,
     "2026-09-05": 14,
     "2026-09-07": 1,
@@ -1486,7 +1484,7 @@
     "2026-12-29": 3,
     "2026-12-31": 1
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 12216,
@@ -1499,7 +1497,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 97,
-    "updated_at": "2026-10-02"
+    "records": 98,
+    "updated_at": "2026-10-03"
   }
 }

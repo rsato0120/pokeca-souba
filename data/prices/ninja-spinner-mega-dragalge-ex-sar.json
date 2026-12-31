@@ -2,6 +2,21 @@
   "card_id": "ninja-spinner-mega-dragalge-ex-sar",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 1000,
+      "high": 1180,
+      "avg": 1076,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 38,
+      "ask_low": 1000,
+      "ask_mid": 1349,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 5190,
+      "psa10_as_of": "2026-12-29"
+    },
+    {
       "date": "2026-12-31",
       "low": 1000,
       "high": 1180,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 10124,
       "psa10_as_of": "2026-09-20"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 1500,
-      "high": 1950,
-      "avg": 1710,
-      "source": "snkrdunk",
-      "sample_count": 19,
-      "on_sale": 35,
-      "ask_low": 1400,
-      "ask_mid": 1400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 10124,
-      "psa10_as_of": "2026-09-20"
     }
   ],
   "sales_by_day": {
-    "2026-09-01": 8,
     "2026-09-08": 1,
     "2026-09-09": 1,
     "2026-09-12": 1,
@@ -1386,7 +1385,6 @@
   },
   "psa10_sales_by_day": {
     "2026-09-02": 3,
-    "2026-09-01": 1,
     "2026-09-03": 2,
     "2026-09-05": 2,
     "2026-09-07": 1,
@@ -1471,7 +1469,7 @@
     "2026-12-28": 1,
     "2026-12-29": 1
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 22657,
@@ -1484,7 +1482,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 83,
-    "updated_at": "2026-09-20"
+    "records": 84,
+    "updated_at": "2026-09-21"
   }
 }

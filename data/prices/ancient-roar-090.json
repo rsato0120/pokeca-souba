@@ -2,6 +2,16 @@
   "card_id": "ancient-roar-090",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 5100,
+      "high": 5100,
+      "avg": 5100,
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-10-26",
       "low": 4500,
       "high": 5000,
@@ -888,16 +898,6 @@
       "avg": 15750,
       "source": "snkrdunk",
       "sample_count": 4,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
-    },
-    {
-      "date": "2023-11-19",
-      "low": 17000,
-      "high": 17000,
-      "avg": 17000,
-      "source": "snkrdunk",
-      "sample_count": 1,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
     }
@@ -1915,7 +1915,8 @@
     "2023-10-28": 8,
     "2023-10-27": 13,
     "2026-10-25": 2,
-    "2026-10-26": 2
+    "2026-10-26": 2,
+    "2027-01-01": 1
   },
   "psa10_sales_by_day": {
     "2026-10-24": 1,
@@ -2257,5 +2258,5 @@
     "2026-12-23": 1,
     "2026-12-24": 1
   },
-  "sales_fetched_at": "2026-12-31"
+  "sales_fetched_at": "2027-01-01"
 }

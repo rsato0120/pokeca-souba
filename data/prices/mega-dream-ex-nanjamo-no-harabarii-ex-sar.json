@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-nanjamo-no-harabarii-ex-sar",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 2500,
+      "high": 2800,
+      "avg": 2576,
+      "source": "snkrdunk",
+      "sample_count": 10,
+      "on_sale": 118,
+      "ask_low": 2250,
+      "ask_mid": 2500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 8805,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 2500,
       "high": 2800,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 6653,
       "psa10_as_of": "2026-10-04"
-    },
-    {
-      "date": "2026-10-03",
-      "low": 3000,
-      "high": 3980,
-      "avg": 3370,
-      "source": "snkrdunk",
-      "sample_count": 14,
-      "on_sale": 156,
-      "ask_low": 2500,
-      "ask_mid": 2500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 6696,
-      "psa10_as_of": "2026-10-03"
     }
   ],
   "sales_by_day": {
     "2026-09-02": 3,
-    "2026-09-01": 2,
     "2026-09-03": 1,
     "2026-09-07": 1,
     "2026-09-08": 1,
@@ -1416,7 +1415,6 @@
   },
   "psa10_sales_by_day": {
     "2026-09-02": 7,
-    "2026-09-01": 27,
     "2026-09-03": 4,
     "2026-09-04": 7,
     "2026-09-05": 15,
@@ -1533,9 +1531,9 @@
     "2026-12-28": 14,
     "2026-12-29": 16,
     "2026-12-30": 17,
-    "2026-12-31": 1
+    "2026-12-31": 5
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 23149,
@@ -1548,7 +1546,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 97,
-    "updated_at": "2026-10-02"
+    "records": 98,
+    "updated_at": "2026-10-03"
   }
 }

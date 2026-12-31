@@ -2,6 +2,21 @@
   "card_id": "soukuu-stream-rayquaza-v-sa-76",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 99800,
+      "high": 104980,
+      "avg": 101618,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 74,
+      "ask_low": 150000,
+      "ask_mid": 150000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 212123,
+      "psa10_as_of": "2026-12-28"
+    },
+    {
       "date": "2026-12-31",
       "low": 99800,
       "high": 104980,
@@ -1321,20 +1336,6 @@
       "ask_source": "snkrdunk",
       "on_sale_source": "snkrdunk",
       "psa10": 176250
-    },
-    {
-      "date": "2026-09-04",
-      "low": 119999,
-      "high": 180000,
-      "avg": 138571,
-      "source": "snkrdunk",
-      "sample_count": 7,
-      "on_sale": 81,
-      "ask_low": 120000,
-      "ask_mid": 137500,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 169269
     }
   ],
   "sales_by_day": {
@@ -1364,7 +1365,6 @@
   },
   "psa10_sales_by_day": {
     "2026-09-02": 8,
-    "2026-09-01": 2,
     "2026-09-04": 8,
     "2026-09-03": 11,
     "2026-09-05": 5,
@@ -1462,7 +1462,7 @@
     "2026-12-28": 2,
     "2026-12-27": 1
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 288314,
@@ -1470,12 +1470,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 190534,
-      "date": "2026-09-03",
+      "value": 169269,
+      "date": "2026-09-04",
       "source": "snkrdunk"
     },
     "since": "2026-07-02",
-    "records": 62,
-    "updated_at": "2026-09-03"
+    "records": 63,
+    "updated_at": "2026-09-04"
   }
 }

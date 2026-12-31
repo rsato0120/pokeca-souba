@@ -2,6 +2,21 @@
   "card_id": "eevee-heroes-sandaasu-v-sa-79",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 14000,
+      "high": 20000,
+      "avg": 16698,
+      "source": "snkrdunk",
+      "sample_count": 5,
+      "on_sale": 50,
+      "ask_low": 13500,
+      "ask_mid": 14500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 44963,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 14000,
       "high": 20000,
@@ -1308,22 +1323,9 @@
       "ask_low": 12222,
       "ask_mid": 15478,
       "psa10": null
-    },
-    {
-      "date": "2026-08-15",
-      "low": 11980,
-      "high": 14500,
-      "avg": 13511,
-      "source": "mercari",
-      "sample_count": 20,
-      "sold_total": 392,
-      "oldest_sale_days": 89,
-      "ask_low": 12222,
-      "ask_mid": 15478,
-      "psa10": null
     }
   ],
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "sales_by_day": {
     "2026-09-08": 2,
     "2026-09-07": 1,
@@ -1444,6 +1446,6 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 8,
-    "2026-12-31": 1
+    "2026-12-31": 8
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "mega-dream-ex-pikachu-ex-sar",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 16000,
+      "high": 20777,
+      "avg": 18294,
+      "source": "snkrdunk",
+      "sample_count": 34,
+      "on_sale": 561,
+      "ask_low": 13000,
+      "ask_mid": 18444,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 43803,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 16000,
       "high": 20777,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 39867,
       "psa10_as_of": "2026-10-04"
-    },
-    {
-      "date": "2026-10-03",
-      "low": 21900,
-      "high": 25000,
-      "avg": 23273,
-      "source": "snkrdunk",
-      "sample_count": 31,
-      "on_sale": 609,
-      "ask_low": 16000,
-      "ask_mid": 21000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 39573,
-      "psa10_as_of": "2026-10-03"
     }
   ],
   "sales_by_day": {
     "2026-09-02": 5,
-    "2026-09-01": 6,
     "2026-09-03": 8,
     "2026-09-04": 9,
     "2026-09-05": 7,
@@ -1469,12 +1468,12 @@
     "2026-12-28": 2,
     "2026-12-29": 3,
     "2026-12-30": 4,
-    "2026-12-31": 1
+    "2026-12-31": 4,
+    "2027-01-01": 1
   },
   "psa10_sales_by_day": {
     "2026-09-03": 36,
     "2026-09-02": 20,
-    "2026-09-01": 16,
     "2026-09-04": 63,
     "2026-09-05": 43,
     "2026-09-08": 15,
@@ -1593,9 +1592,9 @@
     "2026-12-28": 21,
     "2026-12-29": 25,
     "2026-12-30": 24,
-    "2026-12-31": 21
+    "2026-12-31": 23
   },
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "psa10_archived_extremes": {
     "high": {
       "value": 114319,
@@ -1603,12 +1602,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 39844,
-      "date": "2026-10-02",
+      "value": 39573,
+      "date": "2026-10-03",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 98,
-    "updated_at": "2026-10-02"
+    "records": 99,
+    "updated_at": "2026-10-03"
   }
 }

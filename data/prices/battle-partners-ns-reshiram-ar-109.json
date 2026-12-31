@@ -2,6 +2,21 @@
   "card_id": "battle-partners-ns-reshiram-ar-109",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 1300,
+      "high": 2000,
+      "avg": 1712,
+      "source": "snkrdunk",
+      "sample_count": 12,
+      "on_sale": 86,
+      "ask_low": 1800,
+      "ask_mid": 1899,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 9931,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2026-12-31",
       "low": 1300,
       "high": 2000,
@@ -1335,27 +1350,11 @@
       "on_sale_source": "snkrdunk",
       "psa10": 7696,
       "psa10_as_of": "2026-10-04"
-    },
-    {
-      "date": "2026-10-03",
-      "low": 1000,
-      "high": 2222,
-      "avg": 1838,
-      "source": "snkrdunk",
-      "sample_count": 21,
-      "on_sale": 97,
-      "ask_low": 1800,
-      "ask_mid": 1956,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 7662,
-      "psa10_as_of": "2026-10-02"
     }
   ],
-  "sales_fetched_at": "2026-12-31",
+  "sales_fetched_at": "2027-01-01",
   "sales_by_day": {
     "2026-09-03": 1,
-    "2026-09-01": 1,
     "2026-09-04": 1,
     "2026-09-05": 1,
     "2026-09-08": 1,
@@ -1426,7 +1425,6 @@
   "psa10_sales_by_day": {
     "2026-09-03": 3,
     "2026-09-02": 5,
-    "2026-09-01": 6,
     "2026-09-04": 7,
     "2026-09-05": 8,
     "2026-09-08": 16,
@@ -1536,7 +1534,8 @@
     "2026-12-27": 5,
     "2026-12-29": 20,
     "2026-12-28": 12,
-    "2026-12-30": 15
+    "2026-12-30": 15,
+    "2026-12-31": 10
   },
   "psa10_archived_extremes": {
     "high": {
@@ -1550,7 +1549,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-09-03",
-    "records": 28,
-    "updated_at": "2026-10-02"
+    "records": 29,
+    "updated_at": "2026-10-03"
   }
 }

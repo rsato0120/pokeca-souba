@@ -2,6 +2,17 @@
   "card_id": "box-inferno_x",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 14700,
+      "high": 15725,
+      "avg": 14900,
+      "source": "snkrdunk",
+      "sample_count": 30,
+      "psa10": null,
+      "on_sale": 1090,
+      "on_sale_source": "snkrdunk"
+    },
+    {
       "date": "2026-12-31",
       "low": 14600,
       "high": 15000,
@@ -978,21 +989,9 @@
       "oldest_sale_days": 10,
       "on_sale": 140,
       "psa10": null
-    },
-    {
-      "date": "2026-10-03",
-      "low": 16335,
-      "high": 17000,
-      "avg": 16668,
-      "source": "mercari",
-      "sold_total": 10829,
-      "oldest_sale_days": 11,
-      "on_sale": 135,
-      "psa10": null
     }
   ],
   "sales_by_day": {
-    "2026-09-01": 60,
     "2026-09-02": 123,
     "2026-09-03": 135,
     "2026-09-04": 77,
@@ -1113,7 +1112,8 @@
     "2026-12-28": 54,
     "2026-12-29": 41,
     "2026-12-30": 41,
-    "2026-12-31": 11
+    "2026-12-31": 45,
+    "2027-01-01": 3
   },
-  "sales_fetched_at": "2026-12-31"
+  "sales_fetched_at": "2027-01-01"
 }
