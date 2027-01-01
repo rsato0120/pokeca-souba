@@ -2,6 +2,21 @@
   "card_id": "start-deck-100-pikachu-ex-sar-764",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 74000,
+      "high": 94999,
+      "avg": 85651,
+      "source": "snkrdunk",
+      "sample_count": 32,
+      "on_sale": 297,
+      "ask_low": 65000,
+      "ask_mid": 77000,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 176102,
+      "psa10_as_of": "2027-01-01"
+    },
+    {
       "date": "2027-01-01",
       "low": 74000,
       "high": 95000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 190318,
       "psa10_as_of": "2026-10-05"
-    },
-    {
-      "date": "2026-10-04",
-      "low": 75000,
-      "high": 103000,
-      "avg": 90980,
-      "source": "snkrdunk",
-      "sample_count": 36,
-      "on_sale": 364,
-      "ask_low": 66000,
-      "ask_mid": 75111,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 185048,
-      "psa10_as_of": "2026-10-04"
     }
   ],
   "sales_by_day": {
     "2026-09-03": 26,
-    "2026-09-02": 20,
     "2026-09-04": 23,
     "2026-09-05": 16,
     "2026-09-08": 23,
@@ -1473,11 +1472,11 @@
     "2026-12-29": 9,
     "2026-12-30": 10,
     "2026-12-31": 5,
-    "2027-01-01": 3
+    "2027-01-01": 5,
+    "2027-01-02": 1
   },
   "psa10_sales_by_day": {
     "2026-09-03": 9,
-    "2026-09-02": 13,
     "2026-09-04": 13,
     "2026-09-05": 3,
     "2026-09-08": 8,
@@ -1597,9 +1596,9 @@
     "2026-12-30": 11,
     "2026-12-29": 6,
     "2026-12-31": 11,
-    "2027-01-01": 1
+    "2027-01-01": 7
   },
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 432174,
@@ -1607,12 +1606,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 190186,
-      "date": "2026-10-03",
+      "value": 185048,
+      "date": "2026-10-04",
       "source": "snkrdunk"
     },
     "since": "2026-08-15",
-    "records": 46,
-    "updated_at": "2026-10-03"
+    "records": 47,
+    "updated_at": "2026-10-04"
   }
 }

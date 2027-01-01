@@ -2,6 +2,16 @@
   "card_id": "violet-ex-082",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 1800,
+      "high": 2700,
+      "avg": 2250,
+      "source": "snkrdunk",
+      "sample_count": 2,
+      "oldest_sale_days": 0,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-13",
       "low": 1200,
       "high": 1200,
@@ -890,27 +900,27 @@
       "sample_count": 4,
       "oldest_sale_days": 0,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2025-06-21",
-      "low": 1100,
-      "high": 1400,
-      "avg": 1250,
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "oldest_sale_days": 0,
-      "price_basis": "transaction_day"
     }
   ],
   "psa10_history": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "low": 0,
       "high": 0,
       "psa10": 7786,
-      "psa10_as_of": "2026-12-31",
+      "psa10_as_of": "2027-01-01",
       "source": "snkrdunk",
       "sample_count": 8,
+      "price_basis": "transaction_day"
+    },
+    {
+      "date": "2026-12-31",
+      "low": 0,
+      "high": 0,
+      "psa10": 6833,
+      "psa10_as_of": "2026-12-31",
+      "source": "snkrdunk",
+      "sample_count": 3,
       "price_basis": "transaction_day"
     },
     {
@@ -1792,16 +1802,6 @@
       "source": "snkrdunk",
       "sample_count": 1,
       "price_basis": "transaction_day"
-    },
-    {
-      "date": "2026-08-25",
-      "low": 0,
-      "high": 0,
-      "psa10": 10350,
-      "psa10_as_of": "2026-08-25",
-      "source": "snkrdunk",
-      "sample_count": 2,
-      "price_basis": "transaction_day"
     }
   ],
   "sales_by_day": {
@@ -1907,7 +1907,8 @@
     "2026-12-08": 2,
     "2026-12-09": 1,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2027-01-02": 2
   },
   "psa10_sales_by_day": {
     "2026-10-24": 2,
@@ -2197,7 +2198,8 @@
     "2026-12-28": 2,
     "2026-12-29": 2,
     "2026-12-30": 3,
-    "2026-12-31": 11
+    "2026-12-31": 11,
+    "2027-01-01": 8
   },
-  "sales_fetched_at": "2027-01-01"
+  "sales_fetched_at": "2027-01-02"
 }

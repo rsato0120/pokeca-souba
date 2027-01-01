@@ -2,6 +2,21 @@
   "card_id": "tag-all-stars-mewtwo-mew-gx-rr-52",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 2500,
+      "high": 5200,
+      "avg": 3915,
+      "source": "snkrdunk",
+      "sample_count": 4,
+      "on_sale": 109,
+      "ask_low": 3000,
+      "ask_mid": 3500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 18655,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2027-01-01",
       "low": 2500,
       "high": 5200,
@@ -1335,24 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 17727,
       "psa10_as_of": "2026-09-21"
-    },
-    {
-      "date": "2026-09-21",
-      "low": 3000,
-      "high": 9000,
-      "avg": 5950,
-      "source": "snkrdunk",
-      "sample_count": 8,
-      "on_sale": 114,
-      "ask_low": 3300,
-      "ask_mid": 4000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 17727,
-      "psa10_as_of": "2026-09-21"
     }
   ],
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "sales_by_day": {
     "2026-09-05": 1,
     "2026-09-06": 1,
@@ -1392,7 +1392,6 @@
   },
   "psa10_sales_by_day": {
     "2026-09-03": 13,
-    "2026-09-02": 3,
     "2026-09-04": 15,
     "2026-09-05": 5,
     "2026-09-08": 6,
@@ -1514,7 +1513,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-31",
-    "records": 19,
-    "updated_at": "2026-09-20"
+    "records": 20,
+    "updated_at": "2026-09-21"
   }
 }

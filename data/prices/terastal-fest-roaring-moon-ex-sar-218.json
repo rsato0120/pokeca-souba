@@ -2,6 +2,21 @@
   "card_id": "terastal-fest-roaring-moon-ex-sar-218",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 1300,
+      "high": 3500,
+      "avg": 2589,
+      "source": "snkrdunk",
+      "sample_count": 9,
+      "on_sale": 143,
+      "ask_low": 2499,
+      "ask_mid": 2699,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 10911,
+      "psa10_as_of": "2027-01-01"
+    },
+    {
       "date": "2027-01-01",
       "low": 1300,
       "high": 3500,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 8848,
       "psa10_as_of": "2026-10-05"
-    },
-    {
-      "date": "2026-10-04",
-      "low": 2500,
-      "high": 3000,
-      "avg": 2620,
-      "source": "snkrdunk",
-      "sample_count": 6,
-      "on_sale": 131,
-      "ask_low": 2799,
-      "ask_mid": 2849,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 8737,
-      "psa10_as_of": "2026-10-03"
     }
   ],
   "sales_by_day": {
@@ -1392,10 +1392,10 @@
     "2026-12-23": 1,
     "2026-12-26": 1,
     "2026-12-27": 1,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
   },
   "psa10_sales_by_day": {
-    "2026-09-02": 6,
     "2026-09-04": 4,
     "2026-09-03": 4,
     "2026-09-05": 8,
@@ -1508,9 +1508,9 @@
     "2026-12-29": 25,
     "2026-12-31": 7,
     "2026-12-30": 14,
-    "2027-01-01": 1
+    "2027-01-01": 3
   },
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 12841,
@@ -1523,7 +1523,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-08-29",
-    "records": 34,
-    "updated_at": "2026-10-03"
+    "records": 35,
+    "updated_at": "2026-10-04"
   }
 }

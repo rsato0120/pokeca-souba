@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-mega-rayquaza-ex-sar-110",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 19800,
+      "high": 24000,
+      "avg": 21824,
+      "source": "snkrdunk",
+      "sample_count": 33,
+      "on_sale": 267,
+      "ask_low": 15500,
+      "ask_mid": 18900,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 48850,
+      "psa10_as_of": "2027-01-02"
+    },
+    {
       "date": "2027-01-01",
       "low": 17500,
       "high": 24000,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 70955,
       "psa10_as_of": "2026-10-05"
-    },
-    {
-      "date": "2026-10-04",
-      "low": 25000,
-      "high": 30000,
-      "avg": 28673,
-      "source": "snkrdunk",
-      "sample_count": 53,
-      "on_sale": 246,
-      "ask_low": 22000,
-      "ask_mid": 23000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 74362,
-      "psa10_as_of": "2026-10-04"
     }
   ],
   "sales_by_day": {
     "2026-09-03": 39,
-    "2026-09-02": 32,
     "2026-09-04": 34,
     "2026-09-05": 35,
     "2026-09-08": 48,
@@ -1474,10 +1473,10 @@
     "2026-12-29": 15,
     "2026-12-30": 16,
     "2026-12-31": 14,
-    "2027-01-01": 13
+    "2027-01-01": 19,
+    "2027-01-02": 3
   },
   "psa10_sales_by_day": {
-    "2026-09-02": 18,
     "2026-09-03": 15,
     "2026-09-04": 8,
     "2026-09-05": 13,
@@ -1598,9 +1597,10 @@
     "2026-12-30": 3,
     "2026-12-29": 7,
     "2026-12-31": 8,
-    "2027-01-01": 11
+    "2027-01-01": 21,
+    "2027-01-02": 3
   },
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 265000,
@@ -1608,12 +1608,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 76922,
-      "date": "2026-10-03",
+      "value": 74362,
+      "date": "2026-10-04",
       "source": "snkrdunk"
     },
     "since": "2026-08-22",
-    "records": 39,
-    "updated_at": "2026-10-03"
+    "records": 40,
+    "updated_at": "2026-10-04"
   }
 }

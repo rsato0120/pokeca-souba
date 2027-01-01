@@ -3,6 +3,16 @@
   "history": [],
   "psa10_history": [
     {
+      "date": "2027-01-01",
+      "low": 0,
+      "high": 0,
+      "psa10": 4500,
+      "psa10_as_of": "2027-01-01",
+      "source": "snkrdunk",
+      "sample_count": 1,
+      "price_basis": "transaction_day"
+    },
+    {
       "date": "2026-12-31",
       "low": 0,
       "high": 0,
@@ -444,7 +454,8 @@
     "2026-12-06": 1,
     "2026-12-25": 1,
     "2026-12-26": 1,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
   },
-  "sales_fetched_at": "2027-01-01"
+  "sales_fetched_at": "2027-01-02"
 }

@@ -2,6 +2,21 @@
   "card_id": "storm-emeralda-mega-rayquaza-ex-sr-95",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 1999,
+      "high": 2500,
+      "avg": 2266,
+      "source": "snkrdunk",
+      "sample_count": 31,
+      "on_sale": 71,
+      "ask_low": 1480,
+      "ask_mid": 2200,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 20591,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2027-01-01",
       "low": 1999,
       "high": 2700,
@@ -1335,26 +1350,10 @@
       "on_sale_source": "snkrdunk",
       "psa10": 34900,
       "psa10_as_of": "2026-10-03"
-    },
-    {
-      "date": "2026-10-04",
-      "low": 1800,
-      "high": 2500,
-      "avg": 2121,
-      "source": "snkrdunk",
-      "sample_count": 30,
-      "on_sale": 97,
-      "ask_low": 2300,
-      "ask_mid": 2350,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 34900,
-      "psa10_as_of": "2026-10-03"
     }
   ],
   "sales_by_day": {
     "2026-09-03": 7,
-    "2026-09-02": 12,
     "2026-09-05": 10,
     "2026-09-04": 5,
     "2026-09-08": 13,
@@ -1472,9 +1471,9 @@
     "2026-12-29": 5,
     "2026-12-30": 10,
     "2026-12-31": 6,
-    "2027-01-01": 1
+    "2027-01-01": 4
   },
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "psa10_sales_by_day": {
     "2026-10-01": 1,
     "2026-10-02": 2,
@@ -1539,7 +1538,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-10-02",
-    "records": 2,
-    "updated_at": "2026-10-03"
+    "records": 3,
+    "updated_at": "2026-10-04"
   }
 }

@@ -2,6 +2,21 @@
   "card_id": "abyss-eye-darkrai-ex-mur",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 23000,
+      "high": 29999,
+      "avg": 26199,
+      "source": "snkrdunk",
+      "sample_count": 23,
+      "on_sale": 120,
+      "ask_low": 19000,
+      "ask_mid": 22500,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 77626,
+      "psa10_as_of": "2027-01-01"
+    },
+    {
       "date": "2027-01-01",
       "low": 23000,
       "high": 29999,
@@ -1335,25 +1350,9 @@
       "on_sale_source": "snkrdunk",
       "psa10": 58385,
       "psa10_as_of": "2026-10-05"
-    },
-    {
-      "date": "2026-10-04",
-      "low": 25000,
-      "high": 39999,
-      "avg": 33238,
-      "source": "snkrdunk",
-      "sample_count": 33,
-      "on_sale": 149,
-      "ask_low": 26400,
-      "ask_mid": 29400,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 58359,
-      "psa10_as_of": "2026-10-04"
     }
   ],
   "sales_by_day": {
-    "2026-09-02": 1,
     "2026-09-03": 1,
     "2026-09-04": 1,
     "2026-09-07": 1,
@@ -1445,11 +1444,11 @@
     "2026-12-24": 2,
     "2026-12-25": 2,
     "2026-12-26": 1,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 3
   },
   "psa10_sales_by_day": {
     "2026-09-03": 2,
-    "2026-09-02": 4,
     "2026-09-04": 2,
     "2026-09-05": 3,
     "2026-09-07": 1,
@@ -1565,9 +1564,10 @@
     "2026-12-28": 4,
     "2026-12-29": 2,
     "2026-12-30": 2,
-    "2026-12-31": 4
+    "2026-12-31": 4,
+    "2027-01-01": 4
   },
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 356347,
@@ -1575,12 +1575,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 59008,
-      "date": "2026-10-03",
+      "value": 58359,
+      "date": "2026-10-04",
       "source": "snkrdunk"
     },
     "since": "2026-06-23",
-    "records": 98,
-    "updated_at": "2026-10-03"
+    "records": 99,
+    "updated_at": "2026-10-04"
   }
 }

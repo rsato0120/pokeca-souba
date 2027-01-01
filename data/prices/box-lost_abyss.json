@@ -2,6 +2,19 @@
   "card_id": "box-lost_abyss",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 42360,
+      "high": 44500,
+      "avg": 43430,
+      "source": "mercari",
+      "sold_total": 209,
+      "oldest_sale_days": 21,
+      "on_sale": 48,
+      "ask_low": 38700,
+      "ask_mid": 49900,
+      "psa10": null
+    },
+    {
       "date": "2027-01-01",
       "low": 42360,
       "high": 44500,
@@ -1157,23 +1170,9 @@
       "ask_low": 39999,
       "ask_mid": 52344,
       "psa10": null
-    },
-    {
-      "date": "2026-10-04",
-      "low": 47200,
-      "high": 51000,
-      "avg": 49100,
-      "source": "mercari",
-      "sold_total": 215,
-      "oldest_sale_days": 90,
-      "on_sale": 29,
-      "ask_low": 39999,
-      "ask_mid": 51800,
-      "psa10": null
     }
   ],
   "sales_by_day": {
-    "2026-09-02": 10,
     "2026-09-03": 11,
     "2026-09-04": 2,
     "2026-09-05": 2,
@@ -1283,7 +1282,8 @@
     "2026-12-25": 9,
     "2026-12-26": 4,
     "2026-12-28": 2,
-    "2026-12-29": 2
+    "2026-12-29": 2,
+    "2027-01-02": 1
   },
-  "sales_fetched_at": "2027-01-01"
+  "sales_fetched_at": "2027-01-02"
 }

@@ -2,6 +2,21 @@
   "card_id": "paradise-dragona-lucias-appeal-sar-91",
   "history": [
     {
+      "date": "2027-01-02",
+      "low": 15000,
+      "high": 19000,
+      "avg": 16361,
+      "source": "snkrdunk",
+      "sample_count": 18,
+      "on_sale": 70,
+      "ask_low": 16800,
+      "ask_mid": 16800,
+      "ask_source": "snkrdunk",
+      "on_sale_source": "snkrdunk",
+      "psa10": 41904,
+      "psa10_as_of": "2026-12-31"
+    },
+    {
       "date": "2027-01-01",
       "low": 15000,
       "high": 19000,
@@ -1335,21 +1350,6 @@
       "on_sale_source": "snkrdunk",
       "psa10": 35520,
       "psa10_as_of": "2026-09-29"
-    },
-    {
-      "date": "2026-09-28",
-      "low": 13000,
-      "high": 22000,
-      "avg": 16860,
-      "source": "snkrdunk",
-      "sample_count": 5,
-      "on_sale": 78,
-      "ask_low": 17000,
-      "ask_mid": 19000,
-      "ask_source": "snkrdunk",
-      "on_sale_source": "snkrdunk",
-      "psa10": 36703,
-      "psa10_as_of": "2026-09-28"
     }
   ],
   "sales_by_day": {
@@ -1409,7 +1409,6 @@
     "2026-12-30": 4
   },
   "psa10_sales_by_day": {
-    "2026-09-02": 1,
     "2026-09-03": 12,
     "2026-09-04": 13,
     "2026-09-05": 4,
@@ -1519,7 +1518,7 @@
     "2026-12-30": 15,
     "2026-12-31": 11
   },
-  "sales_fetched_at": "2027-01-01",
+  "sales_fetched_at": "2027-01-02",
   "psa10_archived_extremes": {
     "high": {
       "value": 40910,
@@ -1527,12 +1526,12 @@
       "source": "snkrdunk"
     },
     "low": {
-      "value": 37306,
-      "date": "2026-09-27",
+      "value": 36703,
+      "date": "2026-09-28",
       "source": "snkrdunk"
     },
     "since": "2026-08-27",
-    "records": 29,
-    "updated_at": "2026-09-27"
+    "records": 30,
+    "updated_at": "2026-09-28"
   }
 }
