@@ -1,30 +1,38 @@
 {
   "product_id": "op17-864495",
-  "fetched_at": "2027-01-01T08:57:15.213Z",
+  "fetched_at": "2027-01-01T21:35:46.942Z",
   "history": [
     {
-      "date": "2027-01-01",
-      "avg": 8226,
-      "low": 8000,
-      "high": 8490,
+      "date": "2027-01-02",
+      "avg": 8217,
+      "low": 8050,
+      "high": 8333,
       "source": "snkrdunk",
       "sample_count": 46
     },
     {
-      "date": "2026-12-31",
-      "avg": 8219,
+      "date": "2027-01-01",
+      "avg": 8223,
       "low": 8000,
+      "high": 8333,
+      "source": "snkrdunk",
+      "sample_count": 44
+    },
+    {
+      "date": "2026-12-31",
+      "avg": 8248,
+      "low": 8080,
       "high": 8500,
       "source": "snkrdunk",
-      "sample_count": 30
+      "sample_count": 42
     },
     {
       "date": "2026-12-30",
-      "avg": 8291,
+      "avg": 8265,
       "low": 8099,
-      "high": 8500,
+      "high": 8495,
       "source": "snkrdunk",
-      "sample_count": 39
+      "sample_count": 40
     },
     {
       "date": "2026-12-29",
@@ -36,11 +44,11 @@
     },
     {
       "date": "2026-12-28",
-      "avg": 8255,
-      "low": 8150,
-      "high": 8366,
+      "avg": 8282,
+      "low": 8180,
+      "high": 8367,
       "source": "snkrdunk",
-      "sample_count": 44
+      "sample_count": 51
     },
     {
       "date": "2026-12-27",
@@ -953,14 +961,6 @@
       "high": 16950,
       "source": "snkrdunk",
       "sample_count": 52
-    },
-    {
-      "date": "2026-09-04",
-      "avg": 16325,
-      "low": 16000,
-      "high": 16500,
-      "source": "snkrdunk",
-      "sample_count": 44
     }
   ],
   "sales_by_day": {
@@ -984,24 +984,23 @@
     "2026-10-28": 14,
     "2026-11-09": 17,
     "2026-11-25": 27,
-    "2027-01-01": 16,
-    "2026-12-31": 30,
-    "2026-12-30": 20,
-    "2026-12-29": 19,
-    "2026-12-28": 11,
+    "2027-01-02": 2,
+    "2027-01-01": 44,
+    "2026-12-31": 20,
+    "2026-12-30": 22,
+    "2026-12-28": 18,
     "2026-12-27": 33,
     "2026-12-26": 20,
     "2026-12-25": 18,
     "2026-12-24": 21,
-    "2026-12-23": 24,
-    "2026-12-22": 21
+    "2026-12-23": 24
   },
-  "coverage_start": "2026-12-22",
+  "coverage_start": "2026-12-23",
   "complete": false,
   "raw_archived_extremes": {
     "high": {
-      "value": 16292,
-      "date": "2026-09-02",
+      "value": 16325,
+      "date": "2026-09-04",
       "source": "snkrdunk"
     },
     "low": {
@@ -1010,7 +1009,7 @@
       "source": "snkrdunk"
     },
     "since": "2026-09-01",
-    "records": 3,
-    "updated_at": "2026-09-03"
+    "records": 4,
+    "updated_at": "2026-09-04"
   }
 }
