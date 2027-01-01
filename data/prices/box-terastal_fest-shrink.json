@@ -2,6 +2,17 @@
   "card_id": "box-terastal_fest-shrink",
   "history": [
     {
+      "date": "2027-01-01",
+      "low": 17650,
+      "high": 18000,
+      "avg": 17777,
+      "source": "snkrdunk",
+      "sample_count": 21,
+      "psa10": null,
+      "on_sale": 700,
+      "on_sale_source": "snkrdunk"
+    },
+    {
       "date": "2026-12-31",
       "low": 17000,
       "high": 17800,
@@ -979,17 +990,6 @@
       "oldest_sale_days": 44,
       "on_sale": 60,
       "psa10": null
-    },
-    {
-      "date": "2026-09-29",
-      "low": 17637,
-      "high": 19000,
-      "avg": 18319,
-      "source": "mercari",
-      "sold_total": 2098,
-      "oldest_sale_days": 43,
-      "on_sale": 60,
-      "psa10": null
     }
   ],
   "sales_by_day": {
@@ -1113,7 +1113,8 @@
     "2026-12-28": 105,
     "2026-12-29": 128,
     "2026-12-30": 61,
-    "2026-12-31": 35
+    "2026-12-31": 35,
+    "2027-01-01": 2
   },
   "sales_fetched_at": "2027-01-01"
 }
